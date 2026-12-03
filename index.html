@@ -245,7 +245,7 @@
         const btnHomeApp = document.getElementById('btn-home-app');
         const btnFaq = document.getElementById('btn-faq');
         const btnSurvey = document.getElementById('btn-survey');
-
+        
         const tabHome = document.getElementById('tab-home');
         const tabApp = document.getElementById('tab-app');
 
@@ -589,6 +589,12 @@
         const btnHomeTogglePlay = document.getElementById('btn-home-toggle-play');
 
         // Sincronizza lo stato visivo del tasto play/pause in interact con il player di listen
+        btnHomeTogglePlay.innerHTML = '⏳';
+        btnInteractTogglePlay.innerHTML = '⏳';
+
+        btnHomeTogglePlay.disabled = true;
+        btnInteractTogglePlay.disabled = true;
+
         listenAudioPlayer.addEventListener('play', () => {
             if (!FIRST_START) {
                 sendVxVyToWebPd(0,0); 
@@ -596,6 +602,8 @@
                 applyCurrentInteraction();
             }
             FIRST_START = true;
+            btnHomeTogglePlay.disabled = false;
+            btnInteractTogglePlay.disabled = false;
             btnInteractTogglePlay.innerHTML = pauseSvg;
             btnInteractTogglePlay.title = "Pause Audio";
             btnHomeTogglePlay.innerHTML = pauseSvg;
