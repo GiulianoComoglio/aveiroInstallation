@@ -312,10 +312,10 @@
                 tabStart.style.display = 'none';
                 tabStart.classList.remove('active');
                 motherDiv.classList.add('active');
-                startApp()
+                initApp().then(() => startApp())
                 .catch(error => {
                     console.error('Initialization error:', error);
-                })
+                });
             }
         })
 
