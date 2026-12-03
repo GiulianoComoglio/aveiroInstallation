@@ -1327,13 +1327,12 @@
             }
         });
         setTimeout(() => alert([
-          'ctx: ' + audioContext.state,
-          'paused: ' + listenAudioPlayer.paused,
-          'time: ' + listenAudioPlayer.currentTime.toFixed(1),
-          'error: ' + (listenAudioPlayer.error ? listenAudioPlayer.error.code + ' ' + listenAudioPlayer.error.message : 'nessuno'),
-          'webm: ' + (listenAudioPlayer.canPlayType('audio/webm; codecs="opus"') || 'no'),
-          'mp4: ' + (listenAudioPlayer.canPlayType('audio/mp4') || 'no'),
-          'muted: ' + listenAudioPlayer.muted + ', volume: ' + listenAudioPlayer.volume
+            "sampleRate:", audioContext.sampleRate,
+            "baseLatency:", audioContext.baseLatency,
+            "contextState:", audioContext.state,
+            "playbackRate:", listenAudioPlayer.playbackRate,
+            "duration:  ", listenAudioPlayer.duration,
+            "readyState:", listenAudioPlayer.readyState
         ].join('\n')), 10000);        
     </script>
 </body>
