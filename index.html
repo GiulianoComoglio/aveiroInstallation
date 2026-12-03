@@ -1332,7 +1332,15 @@
             "contextState:", audioContext.state,
             "playbackRate:", listenAudioPlayer.playbackRate,
             "duration:  ", listenAudioPlayer.duration,
-            "readyState:", listenAudioPlayer.readyState
+            "readyState:", listenAudioPlayer.readyState,
+            "src:", listenAudioPlayer.currentSrc,
+            "paused:", listenAudioPlayer.paused,
+            "currentTime:", listenAudioPlayer.currentTime,
+            "duration:", listenAudioPlayer.duration,
+            "readyState:", listenAudioPlayer.readyState,
+            "networkState:", listenAudioPlayer.networkState,
+            "error:", listenAudioPlayer.error?.message,
+            "playbackRate:", listenAudioPlayer.playbackRate
         ].join('\n')), 10000);        
     </script>
 </body>
