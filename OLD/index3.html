@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio Platform - WebPd</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Runtime di WebPd -->
+    <script src="webpd-runtime.js"></script>
+    <script stc="patch.js"></script>
+  </head>
+  <body>
+    <div class="mother-div">
+      <div class="button-wrapper">
+        <button id="btn-listen">listen</button>
+        <button id="btn-record">record</button>
+        <button id="btn-interact">interact</button>
+      </div>
+
+      <div id="tab-listen" class="tab-content active">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 5px;">
+          <div id="rec-meta" style="font-weight: bold;">Loading metadata...</div>
+          <button id="btn-refresh-archive" class="refresh-btn" title="Refresh archive">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.73-5.73"/></svg>
+          </button>
+        </div>
+        <div class="wide-div">
+          <div class="carousel-container">
+            <button id="carousel-prev" class="carousel-btn" title="Previous recording">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="11 17 6 12 11 7"/><polyline points="18 17 13 12 18 7"/></svg>
+            </button>
+            <div class="carousel-content">
+              <div id="listen-status" style="font-size: 14px; margin-bottom: 8px;">Connecting to archive...</div>
+              <audio id="listen-audio-player" controls crossorigin="anonymous"></audio>
+            </div>
+            <button id="carousel-next" class="carousel-btn" title="Next recording">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="13 17 18 12 13 7"/><polyline points="6 17 11 12 6 7"/></svg>
+            </button>
+          </div>
+        </div>
+        <div id="son-meta" style="font-size: 13px; color: #666;">Audio archive carouseled playback</div>
+      </div>
+      
+      <div id="tab-record" class="tab-content">
+        <div id="record-main">
+          <div class="record-controls">
+            <button id="btn-rec" class="icon-btn" title="Rec" aria-label="Rec">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="#e53935"><circle cx="12" cy="12" r="8"/></svg>
+            </button>
+            <button id="btn-rec-toggle-play" class="icon-btn" title="Play / Pause" aria-label="Play / Pause" disabled>
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="#333333"><polygon points="8,5 19,12 8,19"/></svg>
+            </button>
+            <button id="btn-redo" class="icon-btn" title="Stop" aria-label="Stop" disabled>
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="#333333"><rect x="6" y="6" width="12" height="12"/></svg>
+            </button>
+            <button id="btn-record-open-upload" class="upload-btn" title="Upload" aria-label="Upload" disabled>
+              <span>upload</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            </button>
+          </div>
+          <div id="record-status" class="status-text">Ready to record (max 15s)</div>
+        </div>
+
+        <div id="record-subtab-upload" class="subtab-upload">
+          <input type="text" id="record-nickname" placeholder="your name or nickname" />
+          <div class="subtab-buttons">
+            <button id="btn-record-confirm-upload" class="upload-btn">
+              <span>upload</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            </button>
+            <button id="btn-record-back" class="back-btn">go back</button>
+          </div>
+          <div id="upload-status" class="status-text"></div>
+        </div>
+
+        <div id="record-subtab-delete" class="subtab-upload">
+          <div style="font-size: 16px; font-weight: bold; margin-bottom: 5px;">Delete audio?</div>
+          <div class="subtab-buttons">
+            <button id="btn-confirm-delete" class="upload-btn" style="border-color: #e53935; color: #e53935;">Delete</button>
+            <button id="btn-keep-delete" class="back-btn">Keep</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="tab-interact" class="tab-content">
+        <div id="interact-main" style="display: flex; flex-direction: column; align-items: center; gap: 15px;">
+          <div class="interact-container">
+            <div class="triangle-graph" id="graph-1">
+              <svg viewBox="0 0 100 100" preserveAspectRatio="none"><polygon points="0,0 100,0 50,100" fill="#cccccc" /></svg>
+              <div class="triangle-cursor"></div>
+            </div>
+            <div class="triangle-graph" id="graph-2">
+              <svg viewBox="0 0 100 100" preserveAspectRatio="none"><polygon points="0,0 100,0 50,100" fill="#cccccc" /></svg>
+              <div class="triangle-cursor"></div>
+            </div>
+            <div class="triangle-graph" id="graph-3">
+              <svg viewBox="0 0 100 100" preserveAspectRatio="none"><polygon points="0,0 100,0 50,100" fill="#cccccc" /></svg>
+              <div class="triangle-cursor"></div>
+            </div>
+          </div>
+          
+          <!-- PANNELLO DI DEBUG IN TEMPO REALE -->
+          <div id="debug-panel" style="width: 100%; max-width: 400px; background: #f4f4f4; border: 1px solid #ccc; padding: 10px; font-family: monospace; font-size: 12px; border-radius: 4px; text-align: left;">
+            <div><b>[DEBUG] Status:</b> <span id="dbg-status">Not initialized</span></div>
+            <div><b>[DEBUG] Graph-1 Vx:</b> <span id="dbg-vx">0.500</span></div>
+            <div><b>[DEBUG] Graph-1 Vy:</b> <span id="dbg-vy">0.330</span></div>
+            <div><b>[DEBUG] WebPd Log:</b></div>
+            <div id="dbg-log" style="height: 40px; overflow-y: auto; background: #fff; border: 1px solid #ddd; padding: 4px; margin-top: 4px; color: #333;">-</div>
+          </div>
+
+          <div style="display: flex; gap: 15px; align-items: center;">
+            <button id="btn-interact-toggle-play" class="icon-btn" title="Play / Pause Audio" aria-label="Play / Pause Audio">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="#333333"><polygon points="8,5 19,12 8,19"/></svg>
+            </button>
+            <button id="btn-interact-open-upload" class="upload-btn" title="Upload" aria-label="Upload">
+              <span>upload</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div id="interact-subtab-upload" class="subtab-upload">
+          <input type="text" id="interact-nickname" placeholder="your name or nickname" />
+          <div class="subtab-buttons">
+            <button id="btn-interact-confirm-upload" class="upload-btn">
+              <span>upload</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            </button>
+            <button id="btn-interact-back" class="back-btn">go back</button>
+          </div>
+          <div id="interact-upload-status" class="status-text"></div>
+        </div>
+      </div>
+    </div>
+    
+    <script>
+      const GAS_URL = 'https://script.google.com/macros/s/AKfycbxs1OOgVTMAvnqt1f3U_O421RZJdf-aSH8hAwsedIHNgmQ-TBRvOdZiHqTbjhLgSpWF/exec';
+
+      const btnListen = document.getElementById('btn-listen');
+      const btnRecord = document.getElementById('btn-record');
+      const btnInteract = document.getElementById('btn-interact');
+
+      const tabListen = document.getElementById('tab-listen');
+      const tabRecord = document.getElementById('tab-record');
+      const tabInteract = document.getElementById('tab-interact');
+
+      const recordMain = document.getElementById('record-main');
+      const recordSubtab = document.getElementById('record-subtab-upload');
+      const recordSubtabDelete = document.getElementById('record-subtab-delete');
+      const btnRecordOpenUpload = document.getElementById('btn-record-open-upload');
+      const btnRecordBack = document.getElementById('btn-record-back');
+
+      const interactMain = document.getElementById('interact-main');
+      const interactSubtab = document.getElementById('interact-subtab-upload');
+      const btnInteractOpenUpload = document.getElementById('btn-interact-open-upload');
+      const btnInteractBack = document.getElementById('btn-interact-back');
+
+      const listenAudioPlayer = document.getElementById('listen-audio-player');
+      
+      // Elementi Debug UI
+      const dbgStatus = document.getElementById('dbg-status');
+      const dbgVx = document.getElementById('dbg-vx');
+      const dbgVy = document.getElementById('dbg-vy');
+      const dbgLog = document.getElementById('dbg-log');
+
+      function logDebugMsg(msg) {
+        console.log(msg);
+        dbgLog.textContent = msg;
+      }
+
+      // --- WEBPD AUDIO ENGINE SETUP ---
+      let audioContext = null;
+      let webpdNode = null;
+      let mediaElementSource = null;
+      let isWebPdInitialized = false;
+
+      // Mappatura ID dei nodi floatatom nella patch (Vx, Vy, METRO)
+      const PATCH_NODES = {
+        VX: 'n_0_2',     // floatatom (279, 45)
+        VY: 'n_0_1',     // floatatom (419, 45)
+        METRO: 'n_0_0'   // floatatom (579, 179)
+      };
+
+      const sendMsgToWebPd = (nodeId, portletId, message) => {
+        if (webpdNode && webpdNode.port) {
+          webpdNode.port.postMessage({
+            type: 'io:messageReceiver',
+            payload: { nodeId, portletId, message }
+          });
+        }
+      };
+
+async function ensureWebPdEngine() {
+        if (typeof WebPdRuntime.initialize === 'function') {
+          webpdNode = await WebPdRuntime.initialize({
+            audioContext: audioContext,
+            patchCode: patchCode,
+            // Specifica il percorso esatto del file worklet se richiesto dal tuo bundle:
+            workletUrl: './webpd-worklet.js', // Oppure controlla quale file .js accessorio è stato generato
+            channelCount: { in: 2, out: 2 }
+          });
+        }
+        try {
+          dbgStatus.textContent = "Initializing AudioContext & WebPd...";
+          audioContext = new (window.AudioContext || window.webkitAudioContext)();
+          
+          const response = await fetch('patch.js');
+          const patchCode = await response.text();
+
+          // Tentativo di inizializzazione standard con WebPdRuntime
+          if (typeof WebPdRuntime.initialize === 'function') {
+            // Alcune versioni richiedono di passare audioContext e la patch all'interno di un oggetto di configurazione
+            webpdNode = await WebPdRuntime.initialize({
+              audioContext: audioContext,
+              patch: patchCode
+            });
+          } else if (typeof WebPdRuntime.run === 'function') {
+            webpdNode = await WebPdRuntime.run(audioContext, patchCode);
+          } else {
+            throw new Error("Nessuna funzione di avvio valida trovata in WebPdRuntime.");
+          }
+
+          // Se il nodo audio è stato creato con successo, lo colleghiamo al player del carousel e alle casse
+          if (webpdNode) {
+            mediaElementSource = audioContext.createMediaElementSource(listenAudioPlayer);
+            mediaElementSource.connect(webpdNode);
+            webpdNode.connect(audioContext.destination);
+          } else {
+            throw new Error("WebPdRuntime non ha restituito un nodo audio valido.");
+          }
+
+          // Invio coordinate iniziali del grafo 1
+          const g1 = document.getElementById('graph-1');
+          const initVx = parseFloat(g1.dataset.x || 0.5);
+          const initVy = parseFloat(g1.dataset.y || 0.33);
+          
+          sendMsgToWebPd(PATCH_NODES.VX, '0', [initVx]);
+          sendMsgToWebPd(PATCH_NODES.VY, '0', [initVy]);
+
+          isWebPdInitialized = true;
+          dbgStatus.textContent = "WebPd Running & Routed to Carousel!";
+          logDebugMsg("WebPd audio engine successfully initialized.");
+        } catch (err) {
+          dbgStatus.textContent = "Init Error: " + err.message;
+          logDebugMsg("Init Exception: " + err);
+        }
+      }
+      
+      listenAudioPlayer.addEventListener('play', () => {
+        ensureWebPdEngine();
+        btnInteractTogglePlay.innerHTML = pauseSvg;
+        btnInteractTogglePlay.title = "Pause Audio";
+      });
+
+      const playSvg = `<svg width="24" height="24" viewBox="0 0 24 24" fill="#333333"><polygon points="8,5 19,12 8,19"/></svg>`;
+      const pauseSvg = `<svg width="24" height="24" viewBox="0 0 24 24" fill="#333333"><rect x="6" y="5" width="4" height="14"/><rect x="14" y="5" width="4" height="14"/></svg>`;
+      const stopSquareSvg = `<svg width="24" height="24" viewBox="0 0 24 24" fill="#333333"><rect x="6" y="6" width="12" height="12"/></svg>`;
+      const trashCanSvg = `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#e53935" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><line x1="10" y1="11" x2="10" y2="17"/><line x1="14" y1="11" x2="14" y2="17"/></svg>`;
+
+      function resetSubtabs() {
+        recordMain.classList.remove('hidden');
+        recordSubtab.classList.remove('active');
+        recordSubtabDelete.classList.remove('active');
+        interactMain.classList.remove('hidden');
+        interactSubtab.classList.remove('active');
+        document.getElementById('upload-status').textContent = '';
+        document.getElementById('interact-upload-status').textContent = '';
+      }
+
+      function hideAllTabsExceptListen() {
+        tabListen.classList.remove('active');
+        tabRecord.classList.remove('active');
+        tabInteract.classList.remove('active');
+        resetSubtabs();
+      }
+
+      function hideAllTabs() {
+        hideAllTabsExceptListen();
+        if (listenAudioPlayer && !listenAudioPlayer.paused) {
+          listenAudioPlayer.pause();
+        }
+      }
+
+      btnListen.addEventListener('click', () => { 
+        hideAllTabsExceptListen(); 
+        tabListen.classList.add('active'); 
+        if (audioList.length === 0) {
+          initListenTab();
+        }
+      });
+      
+      btnRecord.addEventListener('click', () => { 
+        hideAllTabs(); 
+        tabRecord.classList.add('active'); 
+      });
+
+      btnInteract.addEventListener('click', () => { 
+        hideAllTabsExceptListen(); 
+        tabInteract.classList.add('active'); 
+        ensureWebPdEngine();
+      });
+
+      btnRecordOpenUpload.addEventListener('click', () => {
+        if (audioPlayer && !audioPlayer.paused) audioPlayer.pause();
+        recordMain.classList.add('hidden');
+        recordSubtab.classList.add('active');
+        document.getElementById('upload-status').textContent = '';
+      });
+      btnRecordBack.addEventListener('click', () => { recordSubtab.classList.remove('active'); recordMain.classList.remove('hidden'); });
+
+      btnInteractOpenUpload.addEventListener('click', () => {
+        interactMain.classList.add('hidden');
+        interactSubtab.classList.add('active');
+        document.getElementById('interact-upload-status').textContent = '';
+      });
+      btnInteractBack.addEventListener('click', () => { interactSubtab.classList.remove('active'); interactMain.classList.remove('hidden'); });
+
+      // --- TAB LISTEN ---
+      let audioList = [];
+      let currentIndex = 0;
+      let isListenLoading = false;
+      let preloadedCache = {};
+      
+      const recMeta = document.getElementById('rec-meta');
+      const listenStatus = document.getElementById('listen-status');
+      const btnPrev = document.getElementById('carousel-prev');
+      const btnNext = document.getElementById('carousel-next');
+      const btnRefreshArchive = document.getElementById('btn-refresh-archive');
+      const btnInteractTogglePlay = document.getElementById('btn-interact-toggle-play');
+
+      listenAudioPlayer.addEventListener('pause', () => {
+        btnInteractTogglePlay.innerHTML = playSvg;
+        btnInteractTogglePlay.title = "Play Audio";
+      });
+
+      btnInteractTogglePlay.addEventListener('click', () => {
+        if (audioList.length === 0) return;
+        ensureWebPdEngine();
+        if (listenAudioPlayer.paused) {
+          listenAudioPlayer.play().catch(e => console.log("Play error:", e));
+        } else {
+          listenAudioPlayer.pause();
+        }
+      });
+
+      const hourglassSvg = `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 22h14"/><path d="M5 2h14"/><path d="M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22"/><path d="M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2"/></svg>`;
+      const leftArrowSvg = `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="11 17 6 12 11 7"/><polyline points="18 17 13 12 18 7"/></svg>`;
+      const rightArrowSvg = `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="13 17 18 12 13 7"/><polyline points="6 17 11 12 6 7"/></svg>`;
+
+      function initListenTab(forceReset = false) {
+        recMeta.textContent = "Fetching audio archive...";
+        listenStatus.textContent = "Loading file list...";
+        btnRefreshArchive.disabled = true;
+        
+        fetch(GAS_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify({ action: 'get_audio_list' })
+        })
+        .then(res => res.json())
+        .then(data => {
+          btnRefreshArchive.disabled = false;
+          if (data.success) {
+            audioList = data.files;
+            if (audioList.length === 0) {
+              recMeta.textContent = "No recordings found";
+              listenStatus.textContent = "Archive is empty.";
+              return;
+            }
+            if (forceReset || currentIndex >= audioList.length) {
+              currentIndex = 0;
+            }
+            loadAndPlayIndex(currentIndex);
+          } else {
+            recMeta.textContent = "Error loading archive";
+            listenStatus.textContent = data.error;
+          }
+        })
+        .catch(err => {
+          btnRefreshArchive.disabled = false;
+          recMeta.textContent = "Network error";
+          listenStatus.textContent = err.message;
+        });
+      }
+
+      btnRefreshArchive.addEventListener('click', () => {
+        if (isListenLoading) return;
+        preloadedCache = {};
+        initListenTab(false);
+      });
+
+      function fetchAudioBlob(fileId) {
+        if (preloadedCache[fileId]) {
+          return Promise.resolve(preloadedCache[fileId]);
+        }
+        return fetch(GAS_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify({ action: 'get_audio_blob', fileId: fileId })
+        })
+        .then(res => res.json())
+        .then(data => {
+          if (data.success) {
+            preloadedCache[fileId] = data.base64;
+            return data.base64;
+          }
+          throw new Error(data.error || 'Failed to fetch blob');
+        });
+      }
+
+      function preloadNextAudio() {
+        if (audioList.length <= 1) return;
+        const nextIndex = (currentIndex + 1) % audioList.length;
+        const nextFile = audioList[nextIndex];
+        if (!preloadedCache[nextFile.id]) {
+          fetchAudioBlob(nextFile.id).catch(err => console.log("Preload error:", err));
+        }
+      }
+
+      function loadAndPlayIndex(index, triggeredBtn = null) {
+        if (audioList.length === 0) return;
+        isListenLoading = true;
+        btnPrev.disabled = true;
+        btnNext.disabled = true;
+        btnRefreshArchive.disabled = true;
+
+        if (triggeredBtn) {
+          triggeredBtn.innerHTML = hourglassSvg;
+        }
+
+        const fileObj = audioList[index];
+        recMeta.textContent = `User: ${fileObj.nickname} | Date: ${fileObj.datetime}`;
+        listenStatus.textContent = `Loading (${index + 1}/${audioList.length}): ${fileObj.name}`;
+
+        fetchAudioBlob(fileObj.id)
+          .then(base64Data => {
+            isListenLoading = false;
+            btnPrev.disabled = false;
+            btnNext.disabled = false;
+            btnRefreshArchive.disabled = false;
+
+            if (triggeredBtn === btnPrev) btnPrev.innerHTML = leftArrowSvg;
+            if (triggeredBtn === btnNext) btnNext.innerHTML = rightArrowSvg;
+
+            listenAudioPlayer.src = base64Data;
+            listenStatus.textContent = `Playing: ${fileObj.name}`;
+            listenAudioPlayer.play().catch(e => console.log("Auto-play prevented:", e));
+
+            preloadNextAudio();
+          })
+          .catch(err => {
+            isListenLoading = false;
+            btnPrev.disabled = false;
+            btnNext.disabled = false;
+            btnRefreshArchive.disabled = false;
+            if (triggeredBtn === btnPrev) btnPrev.innerHTML = leftArrowSvg;
+            if (triggeredBtn === btnNext) btnNext.innerHTML = rightArrowSvg;
+            listenStatus.textContent = "Error loading audio file.";
+          });
+      }
+
+      listenAudioPlayer.addEventListener('ended', () => {
+        if (audioList.length === 0) return;
+        currentIndex = (currentIndex + 1) % audioList.length;
+        loadAndPlayIndex(currentIndex);
+      });
+
+      btnPrev.addEventListener('click', () => {
+        if (isListenLoading || audioList.length === 0) return;
+        currentIndex = (currentIndex - 1 + audioList.length) % audioList.length;
+        loadAndPlayIndex(currentIndex, btnPrev);
+      });
+
+      btnNext.addEventListener('click', () => {
+        if (isListenLoading || audioList.length === 0) return;
+        currentIndex = (currentIndex + 1) % audioList.length;
+        loadAndPlayIndex(currentIndex, btnNext);
+      });
+
+      // --- RECORD LOGIC ---
+      const btnRec = document.getElementById('btn-rec');
+      const btnRecTogglePlay = document.getElementById('btn-rec-toggle-play');
+      const btnRedo = document.getElementById('btn-redo');
+      const recordStatus = document.getElementById('record-status');
+      const btnRecordConfirmUpload = document.getElementById('btn-record-confirm-upload');
+      const btnConfirmDelete = document.getElementById('btn-confirm-delete');
+      const btnKeepDelete = document.getElementById('btn-keep-delete');
+
+      let mediaRecorder = null;
+      let audioStream = null;
+      let audioChunks = [];
+      let recordedBlob = null;
+      let recordedMimeType = '';
+      let audioUrl = null;
+      let audioPlayer = null;
+
+      let timerInterval = null;
+      let elapsedMs = 0;
+      let lastTick = 0;
+      const MAX_DURATION_MS = 15000;
+
+      let stopButtonState = 0;
+
+      function startTimer() {
+        lastTick = Date.now();
+        timerInterval = setInterval(() => {
+          const now = Date.now();
+          elapsedMs += (now - lastTick);
+          lastTick = now;
+          const remaining = Math.max(0, (MAX_DURATION_MS - elapsedMs) / 1000);
+          recordStatus.textContent = `Recording... ${remaining.toFixed(1)}s left`;
+          if (elapsedMs >= MAX_DURATION_MS) {
+            stopRecordingAction();
+            stopButtonState = 2;
+            btnRedo.innerHTML = trashCanSvg;
+            btnRedo.title = "Delete audio";
+          }
+        }, 100);
+      }
+
+      function stopTimer() {
+        if (timerInterval) { clearInterval(timerInterval); timerInterval = null; }
+      }
+
+      function stopRecordingAction() {
+        stopTimer();
+        if (mediaRecorder && mediaRecorder.state !== 'inactive') {
+          mediaRecorder.stop();
+        }
+        if (audioStream) {
+          audioStream.getTracks().forEach(t => t.stop());
+          audioStream = null;
+        }
+      }
+
+      function resetRecordingState() {
+        stopTimer();
+        elapsedMs = 0;
+        if (audioPlayer) { audioPlayer.pause(); audioPlayer = null; }
+        if (audioUrl) { URL.revokeObjectURL(audioUrl); audioUrl = null; }
+        if (mediaRecorder && mediaRecorder.state !== 'inactive') {
+          mediaRecorder.stop();
+        }
+        if (audioStream) {
+          audioStream.getTracks().forEach(t => t.stop());
+          audioStream = null;
+        }
+        audioChunks = [];
+        recordedBlob = null;
+        stopButtonState = 0;
+        btnRedo.innerHTML = stopSquareSvg;
+        btnRedo.title = "Stop";
+
+        btnRec.classList.remove('recording-active');
+        btnRec.disabled = false;
+        btnRecTogglePlay.disabled = true;
+        btnRecTogglePlay.innerHTML = playSvg;
+        btnRedo.disabled = true;
+        btnRecordOpenUpload.disabled = true;
+        recordStatus.textContent = 'Ready to record (max 15s)';
+      }
+
+      btnRec.addEventListener('click', async () => {
+        if (mediaRecorder && mediaRecorder.state === 'paused') {
+          mediaRecorder.resume();
+          startTimer();
+          btnRec.classList.add('recording-active');
+          btnRec.disabled = true;
+          btnRecTogglePlay.disabled = true;
+          btnRecTogglePlay.innerHTML = playSvg;
+          return;
+        }
+
+        resetRecordingState();
+
+        try {
+          audioStream = await navigator.mediaDevices.getUserMedia({ audio: { channelCount: 1 } });
+          const mimeTypes = ['audio/webm;codecs=opus', 'audio/webm', 'audio/ogg;codecs=opus', 'audio/mp4'];
+          recordedMimeType = mimeTypes.find(type => MediaRecorder.isTypeSupported(type)) || '';
+
+          mediaRecorder = recordedMimeType ? new MediaRecorder(audioStream, { mimeType: recordedMimeType }) : new MediaRecorder(audioStream);
+          audioChunks = [];
+
+          mediaRecorder.ondataavailable = (e) => { if (e.data && e.data.size > 0) audioChunks.push(e.data); };
+
+          mediaRecorder.onstop = () => {
+            btnRec.classList.remove('recording-active');
+            recordedMimeType = mediaRecorder.mimeType || recordedMimeType || 'audio/webm';
+            recordedBlob = new Blob(audioChunks, { type: recordedMimeType });
+            audioUrl = URL.createObjectURL(recordedBlob);
+            audioPlayer = new Audio(audioUrl);
+
+            audioPlayer.onplay = () => {
+              btnRecTogglePlay.innerHTML = pauseSvg;
+              btnRecTogglePlay.title = "Pause";
+            };
+            audioPlayer.onpause = audioPlayer.onended = () => {
+              btnRecTogglePlay.innerHTML = playSvg;
+              btnRecTogglePlay.title = "Play";
+              recordStatus.textContent = `Recorded (${(elapsedMs / 1000).toFixed(1)}s). Ready to listen or upload.`;
+            };
+
+            btnRecTogglePlay.disabled = false;
+            btnRecTogglePlay.innerHTML = playSvg;
+            btnRedo.disabled = false;
+            btnRecordOpenUpload.disabled = false;
+            recordStatus.textContent = `Recorded (${(elapsedMs / 1000).toFixed(1)}s). Ready to listen or upload.`;
+          };
+
+          mediaRecorder.start(100);
+          elapsedMs = 0;
+          startTimer();
+
+          btnRec.classList.add('recording-active');
+          btnRec.disabled = true;
+          btnRecTogglePlay.disabled = true;
+          btnRedo.disabled = false;
+          btnRecordOpenUpload.disabled = true;
+          stopButtonState = 0;
+          btnRedo.innerHTML = stopSquareSvg;
+          btnRedo.title = "Stop";
+        } catch (err) {
+          console.error("Mic error:", err);
+          recordStatus.textContent = 'Microphone access denied or unavailable.';
+        }
+      });
+
+      btnRecTogglePlay.addEventListener('click', () => {
+        if (mediaRecorder && mediaRecorder.state === 'recording') {
+          mediaRecorder.pause();
+          stopTimer();
+          btnRec.classList.remove('recording-active');
+          btnRec.disabled = true;
+          btnRecTogglePlay.innerHTML = playSvg;
+          btnRecTogglePlay.title = "Resume recording";
+          recordStatus.textContent = `Paused at ${(elapsedMs / 1000).toFixed(1)}s.`;
+          return;
+        }
+        if (audioPlayer) {
+          if (audioPlayer.paused) {
+            audioPlayer.play();
+            recordStatus.textContent = 'Playing...';
+          } else {
+            audioPlayer.pause();
+            recordStatus.textContent = 'Playback paused.';
+          }
+        }
+      });
+
+      btnRedo.addEventListener('click', () => {
+        if (mediaRecorder && (mediaRecorder.state === 'recording' || mediaRecorder.state === 'paused')) {
+          stopRecordingAction();
+          stopButtonState = 2;
+          btnRedo.innerHTML = trashCanSvg;
+          btnRedo.title = "Delete audio";
+          btnRecTogglePlay.disabled = true;
+          return;
+        }
+
+        if (stopButtonState === 2) {
+          if (audioPlayer && !audioPlayer.paused) audioPlayer.pause();
+          recordMain.classList.add('hidden');
+          recordSubtabDelete.classList.add('active');
+        }
+      });
+
+      btnKeepDelete.addEventListener('click', () => {
+        recordSubtabDelete.classList.remove('active');
+        recordMain.classList.remove('hidden');
+      });
+
+      btnConfirmDelete.addEventListener('click', () => {
+        recordSubtabDelete.classList.remove('active');
+        recordMain.classList.remove('hidden');
+        resetRecordingState();
+      });
+
+      btnRecordConfirmUpload.addEventListener('click', () => {
+        if (!recordedBlob) return;
+
+        const nickname = document.getElementById('record-nickname').value;
+        const uploadStatus = document.getElementById('upload-status');
+
+        btnRecordConfirmUpload.disabled = true;
+        btnRecordBack.disabled = true;
+        uploadStatus.textContent = 'Uploading to Google Drive...';
+
+        const reader = new FileReader();
+        reader.onloadend = function() {
+          const payload = {
+            action: 'upload_audio',
+            base64Data: reader.result,
+            mimeType: recordedMimeType,
+            nickname: nickname
+          };
+
+          fetch(GAS_URL, {
+            method: 'POST',
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify(payload)
+          })
+          .then(res => res.json())
+          .then(result => {
+            btnRecordConfirmUpload.disabled = false;
+            btnRecordBack.disabled = false;
+            if (result.success) {
+              uploadStatus.textContent = 'Upload completed successfully!';
+              setTimeout(() => {
+                resetSubtabs();
+                resetRecordingState();
+                document.getElementById('record-nickname').value = '';
+                preloadedCache = {};
+                audioList = [];
+              }, 1500);
+            } else {
+              uploadStatus.textContent = 'Error: ' + result.error;
+            }
+          })
+          .catch(err => {
+            btnRecordConfirmUpload.disabled = false;
+            btnRecordBack.disabled = false;
+            uploadStatus.textContent = 'Network error: ' + err.message;
+          });
+        };
+        reader.readAsDataURL(recordedBlob);
+      });
+
+      // --- INTERACT (TRIANGLE 1 -> Vx & Vy WEBPD) ---
+      const graphs = document.querySelectorAll('.triangle-graph');
+      
+      graphs.forEach(graph => {
+        const cursor = graph.querySelector('.triangle-cursor');
+        let isDragging = false;
+
+        function updateCursor(e) {
+          const rect = graph.getBoundingClientRect();
+          let nx = (e.clientX - rect.left) / rect.width;
+          let ny = (e.clientY - rect.top) / rect.height;
+          ny = Math.max(0, Math.min(1, ny));
+
+          const minX = 0.5 * ny;
+          const maxX = 1 - 0.5 * ny;
+          nx = Math.max(minX, Math.min(maxX, nx));
+
+          let localVx = (maxX - minX) > 0 ? (nx - minX) / (maxX - minX) : 0.5;
+          let localVy = ny;
+
+          graph.dataset.x = localVx.toFixed(3);
+          graph.dataset.y = localVy.toFixed(3);
+
+          cursor.style.left = (nx * 100) + '%';
+          cursor.style.top = (ny * 100) + '%';
+
+          // Aggiorna UI Debug
+          if (graph.id === 'graph-1') {
+            dbgVx.textContent = localVx.toFixed(3);
+            dbgVy.textContent = localVy.toFixed(3);
+          }
+
+          // Invia a WebPd usando gli ID corretti dei floatatom
+          if (graph.id === 'graph-1' && isWebPdInitialized) {
+            sendMsgToWebPd(PATCH_NODES.VX, '0', [localVx]);
+            sendMsgToWebPd(PATCH_NODES.VY, '0', [localVy]);
+          }
+        }
+
+        graph.dataset.x = "0.500";
+        graph.dataset.y = "0.330";
+
+        graph.addEventListener('pointerdown', (e) => { 
+          ensureWebPdEngine();
+          isDragging = true; 
+          graph.setPointerCapture(e.pointerId); 
+          updateCursor(e); 
+        });
+        graph.addEventListener('pointermove', (e) => { if (isDragging) updateCursor(e); });
+        graph.addEventListener('pointerup', (e) => { isDragging = false; graph.releasePointerCapture(e.pointerId); });
+      });
+
+      const btnInteractConfirmUpload = document.getElementById('btn-interact-confirm-upload');
+      btnInteractConfirmUpload.addEventListener('click', () => {
+        const nickname = document.getElementById('interact-nickname').value;
+        const interactUploadStatus = document.getElementById('interact-upload-status');
+
+        btnInteractConfirmUpload.disabled = true;
+        btnInteractBack.disabled = true;
+        interactUploadStatus.textContent = 'Saving coordinates to sheet...';
+
+        const g1 = document.getElementById('graph-1');
+        const g2 = document.getElementById('graph-2');
+        const g3 = document.getElementById('graph-3');
+
+        const payload = {
+          action: 'upload_interact',
+          nickname: nickname,
+          coords: {
+            x1: parseFloat(g1.dataset.x),
+            y1: parseFloat(g1.dataset.y),
+            x2: parseFloat(g2.dataset.x),
+            y2: parseFloat(g2.dataset.y),
+            x3: parseFloat(g3.dataset.x),
+            y3: parseFloat(g3.dataset.y)
+          }
+        };
+
+        fetch(GAS_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(payload)
+        })
+        .then(res => res.json())
+        .then(result => {
+          btnInteractConfirmUpload.disabled = false;
+          btnInteractBack.disabled = false;
+          if (result.success) {
+            interactUploadStatus.textContent = 'Coordinates saved successfully!';
+            setTimeout(() => {
+              resetSubtabs();
+              document.getElementById('interact-nickname').value = '';
+            }, 1500);
+          } else {
+            interactUploadStatus.textContent = 'Error: ' + result.error;
+          }
+        })
+        .catch(err => {
+          btnInteractConfirmUpload.disabled = false;
+          btnInteractBack.disabled = false;
+          interactUploadStatus.textContent = 'Network error: ' + err.message;
+        });
+      });
+
+      window.addEventListener('DOMContentLoaded', () => {
+        if (tabListen.classList.contains('active')) {
+          initListenTab();
+        }
+      });
+    </script>
+  </body>
+</html>
