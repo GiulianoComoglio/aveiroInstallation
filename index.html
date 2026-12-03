@@ -1341,7 +1341,26 @@
             "networkState:", listenAudioPlayer.networkState,
             "error:", listenAudioPlayer.error?.message,
             "playbackRate:", listenAudioPlayer.playbackRate
-        ].join('\n')), 10000);        
+        ].join('\n')), 10000);    
+        [
+            "loadstart",
+            "loadedmetadata",
+            "loadeddata",
+            "canplay",
+            "playing",
+            "waiting",
+            "stalled",
+            "error"
+            ].forEach(event => {
+            listenAudioPlayer.addEventListener(event, () => {
+                console.log(
+                event,
+                "readyState:", listenAudioPlayer.readyState,
+                "duration:", listenAudioPlayer.duration,
+                "time:", listenAudioPlayer.currentTime
+                );
+            });
+            });
     </script>
 </body>
 
