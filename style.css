@@ -150,11 +150,8 @@ a:visited {
   box-shadow:  0px 0px 1vw 2vw #00000030; 
 }
 
-.navigation-buttons-wrapper button:hover {
-  background-color: #d2dee5;
-}
-.navigation-buttons-wrapper button:hover p {
-  color: #2e3332;
+.navigation-buttons-wrapper button {
+  cursor: pointer;
 }
 
 .tab-content {
