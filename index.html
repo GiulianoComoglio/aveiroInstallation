@@ -727,9 +727,10 @@
                     if (triggeredBtn === btnNext) btnNext.innerHTML = rightArrowSvg;
 
                     listenAudioPlayer.src = base64Data;
-                    console.log("Audio source:", base64Data.substring(0, 100));
-                    console.log("Audio type:", listenAudioPlayer.currentSrc);
                     listenAudioPlayer.play().catch(e => console.log("Auto-play prevented:", e));
+                    
+                    // console.log("Audio source:", base64Data.substring(0, 100));
+                    // console.log("Audio type:", listenAudioPlayer.currentSrc);
 
                     preloadNextAudio();
                 })
@@ -1328,21 +1329,21 @@
                 initListenTab();
             }
         });
-        setTimeout(() => alert([
-            "paused:", listenAudioPlayer.paused,
-            "currentTime:", listenAudioPlayer.currentTime,
-            "duration:", listenAudioPlayer.duration,
-            "readyState:", listenAudioPlayer.readyState,
-            "networkState:", listenAudioPlayer.networkState,
-            "error:", listenAudioPlayer.error?.message,
-            "playbackRate:", listenAudioPlayer.playbackRate,
-            "readyState:", listenAudioPlayer.readyState,
-            "duration:", listenAudioPlayer.duration,
-            "time:", listenAudioPlayer.currentTime,
-            "ctx rate:", audioContext.sampleRate, 
-            "verb buff rate:", verbNode.buffer?.sampleRate, 
-            "listen audio src:", listenAudioPlayer.src.slice(0, 40)
-        ].join('\n')), 10000);    
+        // setTimeout(() => alert([
+        //     "paused:", listenAudioPlayer.paused,
+        //     "currentTime:", listenAudioPlayer.currentTime,
+        //     "duration:", listenAudioPlayer.duration,
+        //     "readyState:", listenAudioPlayer.readyState,
+        //     "networkState:", listenAudioPlayer.networkState,
+        //     "error:", listenAudioPlayer.error?.message,
+        //     "playbackRate:", listenAudioPlayer.playbackRate,
+        //     "readyState:", listenAudioPlayer.readyState,
+        //     "duration:", listenAudioPlayer.duration,
+        //     "time:", listenAudioPlayer.currentTime,
+        //     "ctx rate:", audioContext.sampleRate, 
+        //     "verb buff rate:", verbNode.buffer?.sampleRate, 
+        //     "listen audio src:", listenAudioPlayer.src.slice(0, 40)
+        // ].join('\n')), 10000);    
     </script>
 </body>
 

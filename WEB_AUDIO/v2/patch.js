@@ -770,7 +770,7 @@ function NT_lop_t_setFreq(state, freq) {
 
 
 
-        const N_n_16_58_state = {
+        const N_n_16_55_state = {
                                 busName: "Ax",
                             }
 const N_n_2_52_state = {
@@ -1175,7 +1175,7 @@ const N_n_9_84_state = {
 stringInputs: new Map(),
 outputs: new Array(1),
                             }
-const N_n_16_59_state = {
+const N_n_16_56_state = {
                                 busName: "Ay",
                             }
 const N_n_2_62_state = {
@@ -1492,7 +1492,7 @@ const N_n_9_95_state = {
 const N_n_9_96_state = {
                                 value: 0,
                             }
-const N_n_16_92_state = {
+const N_n_16_87_state = {
                                 value: 0,
                             }
 const N_n_16_3_state = {
@@ -1514,25 +1514,25 @@ const N_n_16_10_state = {
                                 leftOp: 0,
 rightOp: 0,
                             }
-const N_n_16_14_state = {
+const N_n_16_13_state = {
                                 leftOp: 0,
 rightOp: 0,
                             }
-const N_n_16_15_state = {
+const N_n_16_14_state = {
                                 floatValues: [0,0,0],
 stringValues: ["","",""],
                             }
-const N_n_16_85_state = {
+const N_n_16_80_state = {
                                 msgSpecs: [],
                             }
-const N_n_16_75_state = {
+const N_n_16_70_state = {
                                 points: [],
 lineSegments: [],
 currentValue: 0,
 nextDurationSamp: 0,
 nextDelaySamp: 0,
                             }
-const N_n_16_17_state = {
+const N_n_16_16_state = {
                                 leftOp: 0,
 rightOp: 0,
                             }
@@ -1540,44 +1540,23 @@ const N_n_16_11_state = {
                                 leftOp: 0,
 rightOp: 0,
                             }
-const N_n_16_90_state = {
+const N_n_16_85_state = {
                                 value: 0,
-                            }
-const N_n_16_73_state = {
-                                busName: "METRO_1",
-                            }
-const N_n_16_93_state = {
-                                value: 0,
-                            }
-const N_n_16_20_state = {
-                                minValue: 0,
-maxValue: 1,
                             }
 const N_n_16_68_state = {
-                                busName: "Ay_2",
+                                busName: "METRO_1",
                             }
-const N_n_16_13_state = {
-                                leftOp: 0,
-rightOp: 0,
-                            }
-const N_n_16_4_state = {
-                                leftOp: 0,
-rightOp: 0,
-                            }
-const N_n_16_66_state = {
-                                floatInputs: new Map(),
-stringInputs: new Map(),
-outputs: new Array(1),
+const N_n_16_89_state = {
+                                value: 0,
                             }
 const N_n_16_6_state = {
                                 leftOp: 0,
 rightOp: 0,
                             }
-const N_n_16_41_state = {
-                                leftOp: 0,
-rightOp: 0,
+const N_n_16_86_state = {
+                                value: 0,
                             }
-const N_n_16_35_state = {
+const N_n_16_33_state = {
                                 rate: 0,
 sampleRatio: 1,
 skedId: G_sked_ID_NULL,
@@ -1585,10 +1564,14 @@ realNextTick: -1,
 snd0: function (m) {},
 tickCallback: function () {},
                             }
-const N_n_16_34_state = {
+const N_n_16_32_state = {
                                 maxValue: 0,
                             }
-const N_n_16_43_state = {
+const N_n_16_41_state = {
+                                leftOp: 0,
+rightOp: 0,
+                            }
+const N_n_16_39_state = {
                                 leftOp: 0,
 rightOp: 0,
                             }
@@ -1596,55 +1579,76 @@ const N_n_16_42_state = {
                                 leftOp: 0,
 rightOp: 0,
                             }
-const N_n_16_45_state = {
+const N_n_16_43_state = {
                                 floatValues: [0,0,0],
 stringValues: ["","",""],
                             }
-const N_n_16_86_state = {
+const N_n_16_81_state = {
                                 msgSpecs: [],
                             }
-const N_n_16_76_state = {
+const N_n_16_71_state = {
                                 points: [],
 lineSegments: [],
 currentValue: 0,
 nextDurationSamp: 0,
 nextDelaySamp: 0,
                             }
-const N_n_16_89_state = {
+const N_n_16_45_state = {
+                                leftOp: 0,
+rightOp: 0,
+                            }
+const N_n_16_40_state = {
+                                leftOp: 0,
+rightOp: 0,
+                            }
+const N_n_16_84_state = {
                                 value: 0,
                             }
-const N_n_16_74_state = {
+const N_n_16_69_state = {
                                 busName: "METRO_2",
                             }
-const N_n_16_44_state = {
-                                leftOp: 0,
-rightOp: 0,
-                            }
-const N_n_16_47_state = {
-                                leftOp: 0,
-rightOp: 0,
-                            }
-const N_n_16_37_state = {
-                                leftOp: 0,
-rightOp: 0,
-                            }
-const N_n_16_94_state = {
+const N_n_16_83_state = {
                                 value: 0,
                             }
-const N_n_16_91_state = {
-                                value: 0,
+const N_n_16_35_state = {
+                                leftOp: 0,
+rightOp: 0,
                             }
 const N_n_16_88_state = {
                                 value: 0,
                             }
-const N_n_16_87_state = {
+const N_n_16_19_state = {
+                                minValue: 0,
+maxValue: 1,
+                            }
+const N_n_16_63_state = {
+                                busName: "Ay_2",
+                            }
+const N_n_16_94_state = {
+                                leftOp: 0,
+rightOp: 0,
+                            }
+const N_n_16_4_state = {
+                                leftOp: 0,
+rightOp: 0,
+                            }
+const N_n_16_61_state = {
+                                floatInputs: new Map(),
+stringInputs: new Map(),
+outputs: new Array(1),
+                            }
+const N_n_16_82_state = {
                                 busName: "Ay_1",
+                            }
+const N_n_16_17_state = {
+                                leftOp: 0,
+rightOp: 0,
                             }
 const N_n_16_18_state = {
                                 leftOp: 0,
 rightOp: 0,
                             }
-const N_n_16_19_state = {
+const N_n_16_20_state = {
                                 leftOp: 0,
 rightOp: 0,
                             }
@@ -1652,7 +1656,11 @@ const N_n_16_21_state = {
                                 leftOp: 0,
 rightOp: 0,
                             }
-const N_n_16_22_state = {
+const N_n_16_46_state = {
+                                leftOp: 0,
+rightOp: 0,
+                            }
+const N_n_16_47_state = {
                                 leftOp: 0,
 rightOp: 0,
                             }
@@ -1664,58 +1672,50 @@ const N_n_16_49_state = {
                                 leftOp: 0,
 rightOp: 0,
                             }
-const N_n_16_50_state = {
+const N_n_16_24_state = {
                                 leftOp: 0,
 rightOp: 0,
                             }
-const N_n_16_51_state = {
+const N_n_16_25_state = {
                                 leftOp: 0,
 rightOp: 0,
                             }
-const N_n_16_26_state = {
+const N_n_16_72_state = {
+                                msgSpecs: [],
+                            }
+const N_n_16_73_state = {
+                                currentLine: NT_line_t_defaultLine,
+currentValue: 0,
+nextDurationSamp: 0,
+                            }
+const N_n_16_74_state = {
+                                msgSpecs: [],
+                            }
+const N_n_16_75_state = {
+                                currentLine: NT_line_t_defaultLine,
+currentValue: 0,
+nextDurationSamp: 0,
+                            }
+const N_n_16_52_state = {
                                 leftOp: 0,
 rightOp: 0,
                             }
-const N_n_16_27_state = {
+const N_n_16_53_state = {
                                 leftOp: 0,
 rightOp: 0,
+                            }
+const N_n_16_76_state = {
+                                msgSpecs: [],
                             }
 const N_n_16_77_state = {
-                                msgSpecs: [],
+                                currentLine: NT_line_t_defaultLine,
+currentValue: 0,
+nextDurationSamp: 0,
                             }
 const N_n_16_78_state = {
-                                currentLine: NT_line_t_defaultLine,
-currentValue: 0,
-nextDurationSamp: 0,
+                                msgSpecs: [],
                             }
 const N_n_16_79_state = {
-                                msgSpecs: [],
-                            }
-const N_n_16_80_state = {
-                                currentLine: NT_line_t_defaultLine,
-currentValue: 0,
-nextDurationSamp: 0,
-                            }
-const N_n_16_54_state = {
-                                leftOp: 0,
-rightOp: 0,
-                            }
-const N_n_16_55_state = {
-                                leftOp: 0,
-rightOp: 0,
-                            }
-const N_n_16_81_state = {
-                                msgSpecs: [],
-                            }
-const N_n_16_82_state = {
-                                currentLine: NT_line_t_defaultLine,
-currentValue: 0,
-nextDurationSamp: 0,
-                            }
-const N_n_16_83_state = {
-                                msgSpecs: [],
-                            }
-const N_n_16_84_state = {
                                 currentLine: NT_line_t_defaultLine,
 currentValue: 0,
 nextDurationSamp: 0,
@@ -1860,12 +1860,12 @@ maxValue: 1,
         
 
 
-function N_n_16_58_rcvs_0(m) {
+function N_n_16_55_rcvs_0(m) {
                             
-            G_msgBuses_publish(N_n_16_58_state.busName, m)
+            G_msgBuses_publish(N_n_16_55_state.busName, m)
             return
         
-                            throw new Error('Node "n_16_58", inlet "0", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_16_55", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
 function N_n_ioSnd_n_0_0_0_rcvs_0(m) {
@@ -1880,7 +1880,7 @@ function N_n_ioSnd_n_0_0_0_rcvs_0(m) {
 
 function N_n_0_16_rcvs_0(m) {
                             
-            N_n_16_59_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+            N_n_16_56_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
 N_n_1_10_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
             return
         
@@ -4330,12 +4330,12 @@ function N_n_9_84_rcvs_0(m) {
                             throw new Error('Node "n_9_84", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
-function N_n_16_59_rcvs_0(m) {
+function N_n_16_56_rcvs_0(m) {
                             
-            G_msgBuses_publish(N_n_16_59_state.busName, m)
+            G_msgBuses_publish(N_n_16_56_state.busName, m)
             return
         
-                            throw new Error('Node "n_16_59", inlet "0", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_16_56", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
 function N_n_ioSnd_n_0_1_0_rcvs_0(m) {
@@ -5777,39 +5777,39 @@ function N_n_9_96_rcvs_0(m) {
 
 
 
-function N_n_16_65_rcvs_0(m) {
-                            
-            N_n_16_57_rcvs_0(G_bangUtils_bang())
-N_n_16_64_rcvs_0(G_bangUtils_bang())
-            return
-        
-                            throw new Error('Node "n_16_65", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_64_rcvs_0(m) {
-                            
-            N_n_16_94_rcvs_0(G_bangUtils_bang())
-N_n_16_93_rcvs_0(G_bangUtils_bang())
-N_n_16_92_rcvs_0(G_bangUtils_bang())
-            return
-        
-                            throw new Error('Node "n_16_64", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
 function N_n_16_92_rcvs_0(m) {
                             
+            N_n_16_88_rcvs_0(G_bangUtils_bang())
+N_n_16_90_rcvs_0(G_bangUtils_bang())
+N_n_16_93_rcvs_0(G_bangUtils_bang())
+            return
+        
+                            throw new Error('Node "n_16_92", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_93_rcvs_0(m) {
+                            
+            N_n_16_89_rcvs_0(G_bangUtils_bang())
+N_n_16_87_rcvs_0(G_bangUtils_bang())
+            return
+        
+                            throw new Error('Node "n_16_93", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_87_rcvs_0(m) {
+                            
             if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-                NT_float_setValue(N_n_16_92_state, G_msg_readFloatToken(m, 0))
-                N_n_16_3_rcvs_0(G_msg_floats([N_n_16_92_state.value]))
+                NT_float_setValue(N_n_16_87_state, G_msg_readFloatToken(m, 0))
+                N_n_16_3_rcvs_0(G_msg_floats([N_n_16_87_state.value]))
                 return 
 
             } else if (G_bangUtils_isBang(m)) {
-                N_n_16_3_rcvs_0(G_msg_floats([N_n_16_92_state.value]))
+                N_n_16_3_rcvs_0(G_msg_floats([N_n_16_87_state.value]))
                 return
                 
             }
         
-                            throw new Error('Node "n_16_92", inlet "0", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_16_87", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
 function N_n_16_3_rcvs_0(m) {
@@ -5915,11 +5915,11 @@ function N_n_16_10_rcvs_0(m) {
                             
                     if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
                         NT_add_setLeft(N_n_16_10_state, G_msg_readFloatToken(m, 0))
-                        N_n_16_16_rcvs_0(G_msg_floats([N_n_16_10_state.leftOp + N_n_16_10_state.rightOp]))
+                        N_n_16_15_rcvs_0(G_msg_floats([N_n_16_10_state.leftOp + N_n_16_10_state.rightOp]))
                         return
                     
                     } else if (G_bangUtils_isBang(m)) {
-                        N_n_16_16_rcvs_0(G_msg_floats([N_n_16_10_state.leftOp + N_n_16_10_state.rightOp]))
+                        N_n_16_15_rcvs_0(G_msg_floats([N_n_16_10_state.leftOp + N_n_16_10_state.rightOp]))
                         return
                     }
                 
@@ -5935,37 +5935,37 @@ function N_n_16_10_rcvs_1(m) {
                             throw new Error('Node "n_16_10", inlet "1", unsupported message : ' + G_msg_display(m))
                         }
 
-function N_n_16_16_rcvs_0(m) {
+function N_n_16_15_rcvs_0(m) {
                             
-            N_n_16_17_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
-N_n_16_14_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+            N_n_16_16_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+N_n_16_13_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
 N_n_16_3_rcvs_1(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
             return
         
-                            throw new Error('Node "n_16_16", inlet "0", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_16_15", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_13_rcvs_0(m) {
+                            
+                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
+                        NT_mul_setLeft(N_n_16_13_state, G_msg_readFloatToken(m, 0))
+                        N_n_16_14_rcvs_1(G_msg_floats([N_n_16_13_state.leftOp * N_n_16_13_state.rightOp]))
+                        return
+                    
+                    } else if (G_bangUtils_isBang(m)) {
+                        N_n_16_14_rcvs_1(G_msg_floats([N_n_16_13_state.leftOp * N_n_16_13_state.rightOp]))
+                        return
+                    }
+                
+                            throw new Error('Node "n_16_13", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
 function N_n_16_14_rcvs_0(m) {
                             
-                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-                        NT_mul_setLeft(N_n_16_14_state, G_msg_readFloatToken(m, 0))
-                        N_n_16_15_rcvs_1(G_msg_floats([N_n_16_14_state.leftOp * N_n_16_14_state.rightOp]))
-                        return
-                    
-                    } else if (G_bangUtils_isBang(m)) {
-                        N_n_16_15_rcvs_1(G_msg_floats([N_n_16_14_state.leftOp * N_n_16_14_state.rightOp]))
-                        return
-                    }
-                
-                            throw new Error('Node "n_16_14", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_15_rcvs_0(m) {
-                            
             if (!G_bangUtils_isBang(m)) {
                 for (let i = 0; i < G_msg_getLength(m); i++) {
-                    N_n_16_15_state.stringValues[i] = G_tokenConversion_toString_(m, i)
-                    N_n_16_15_state.floatValues[i] = G_tokenConversion_toFloat(m, i)
+                    N_n_16_14_state.stringValues[i] = G_tokenConversion_toString_(m, i)
+                    N_n_16_14_state.floatValues[i] = G_tokenConversion_toFloat(m, i)
                 }
             }
     
@@ -5973,31 +5973,31 @@ function N_n_16_15_rcvs_0(m) {
     
             const messageOut = G_msg_create(template)
     
-            G_msg_writeFloatToken(messageOut, 0, N_n_16_15_state.floatValues[0])
-G_msg_writeFloatToken(messageOut, 1, N_n_16_15_state.floatValues[1])
-G_msg_writeFloatToken(messageOut, 2, N_n_16_15_state.floatValues[2])
+            G_msg_writeFloatToken(messageOut, 0, N_n_16_14_state.floatValues[0])
+G_msg_writeFloatToken(messageOut, 1, N_n_16_14_state.floatValues[1])
+G_msg_writeFloatToken(messageOut, 2, N_n_16_14_state.floatValues[2])
     
-            N_n_16_85_rcvs_0(messageOut)
+            N_n_16_80_rcvs_0(messageOut)
             return
         
-                            throw new Error('Node "n_16_15", inlet "0", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_16_14", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
-function N_n_16_15_rcvs_1(m) {
+function N_n_16_14_rcvs_1(m) {
                             
-                        N_n_16_15_state.floatValues[1] = G_tokenConversion_toFloat(m, 0)
+                        N_n_16_14_state.floatValues[1] = G_tokenConversion_toFloat(m, 0)
                         return
                     
-                            throw new Error('Node "n_16_15", inlet "1", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_16_14", inlet "1", unsupported message : ' + G_msg_display(m))
                         }
-function N_n_16_15_rcvs_2(m) {
+function N_n_16_14_rcvs_2(m) {
                             
-                        N_n_16_15_state.floatValues[2] = G_tokenConversion_toFloat(m, 0)
+                        N_n_16_14_state.floatValues[2] = G_tokenConversion_toFloat(m, 0)
                         return
                     
-                            throw new Error('Node "n_16_15", inlet "2", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_16_14", inlet "2", unsupported message : ' + G_msg_display(m))
                         }
 
-function N_n_16_85_rcvs_0(m) {
+function N_n_16_80_rcvs_0(m) {
                             
                 if (
                     G_msg_isStringToken(m, 0) 
@@ -6026,10 +6026,10 @@ function N_n_16_85_rcvs_0(m) {
                         }
                     }
 
-                    N_n_16_85_state.msgSpecs.splice(0, N_n_16_85_state.msgSpecs.length - 1)
-                    N_n_16_85_state.msgSpecs[0] = {
+                    N_n_16_80_state.msgSpecs.splice(0, N_n_16_80_state.msgSpecs.length - 1)
+                    N_n_16_80_state.msgSpecs[0] = {
                         transferFunction: function (m) {
-                            return N_n_16_85_state.msgSpecs[0].outMessage
+                            return N_n_16_80_state.msgSpecs[0].outMessage
                         },
                         outTemplate: outTemplate,
                         outMessage: outMessage,
@@ -6039,20 +6039,20 @@ function N_n_16_85_rcvs_0(m) {
                     return
     
                 } else {
-                    for (let i = 0; i < N_n_16_85_state.msgSpecs.length; i++) {
-                        if (N_n_16_85_state.msgSpecs[i].hasSend) {
-                            G_msgBuses_publish(N_n_16_85_state.msgSpecs[i].send, N_n_16_85_state.msgSpecs[i].transferFunction(m))
+                    for (let i = 0; i < N_n_16_80_state.msgSpecs.length; i++) {
+                        if (N_n_16_80_state.msgSpecs[i].hasSend) {
+                            G_msgBuses_publish(N_n_16_80_state.msgSpecs[i].send, N_n_16_80_state.msgSpecs[i].transferFunction(m))
                         } else {
-                            N_n_16_75_rcvs_0(N_n_16_85_state.msgSpecs[i].transferFunction(m))
+                            N_n_16_70_rcvs_0(N_n_16_80_state.msgSpecs[i].transferFunction(m))
                         }
                     }
                     return
                 }
             
-                            throw new Error('Node "n_16_85", inlet "0", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_16_80", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
-let N_n_16_75_outs_0 = 0
-function N_n_16_75_rcvs_0(m) {
+let N_n_16_70_outs_0 = 0
+function N_n_16_70_rcvs_0(m) {
                             
         if (
             G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])
@@ -6061,45 +6061,45 @@ function N_n_16_75_rcvs_0(m) {
         ) {
             switch (G_msg_getLength(m)) {
                 case 3:
-                    NT_vline_t_setNextDelay(N_n_16_75_state, G_msg_readFloatToken(m, 2))
+                    NT_vline_t_setNextDelay(N_n_16_70_state, G_msg_readFloatToken(m, 2))
                 case 2:
-                    NT_vline_t_setNextDuration(N_n_16_75_state, G_msg_readFloatToken(m, 1))
+                    NT_vline_t_setNextDuration(N_n_16_70_state, G_msg_readFloatToken(m, 1))
                 case 1:
-                    NT_vline_t_setNewLine(N_n_16_75_state, G_msg_readFloatToken(m, 0))
+                    NT_vline_t_setNewLine(N_n_16_70_state, G_msg_readFloatToken(m, 0))
             }
             return
     
         } else if (G_actionUtils_isAction(m, 'stop')) {
-            N_n_16_75_state.points = []
-            N_n_16_75_state.lineSegments = []
+            N_n_16_70_state.points = []
+            N_n_16_70_state.lineSegments = []
             return
         }
         
-                            throw new Error('Node "n_16_75", inlet "0", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_16_70", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
-function N_n_16_17_rcvs_0(m) {
+function N_n_16_16_rcvs_0(m) {
                             
                     if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-                        NT_mul_setLeft(N_n_16_17_state, G_msg_readFloatToken(m, 0))
-                        N_n_16_15_rcvs_2(G_msg_floats([N_n_16_17_state.leftOp * N_n_16_17_state.rightOp]))
+                        NT_mul_setLeft(N_n_16_16_state, G_msg_readFloatToken(m, 0))
+                        N_n_16_14_rcvs_2(G_msg_floats([N_n_16_16_state.leftOp * N_n_16_16_state.rightOp]))
                         return
                     
                     } else if (G_bangUtils_isBang(m)) {
-                        N_n_16_15_rcvs_2(G_msg_floats([N_n_16_17_state.leftOp * N_n_16_17_state.rightOp]))
+                        N_n_16_14_rcvs_2(G_msg_floats([N_n_16_16_state.leftOp * N_n_16_16_state.rightOp]))
                         return
                     }
                 
-                            throw new Error('Node "n_16_17", inlet "0", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_16_16", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
-function N_n_16_17_rcvs_1(m) {
+function N_n_16_16_rcvs_1(m) {
                             
     if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-        NT_mul_setRight(N_n_16_17_state, G_msg_readFloatToken(m, 0))
+        NT_mul_setRight(N_n_16_16_state, G_msg_readFloatToken(m, 0))
         return
     }
 
-                            throw new Error('Node "n_16_17", inlet "1", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_16_16", inlet "1", unsupported message : ' + G_msg_display(m))
                         }
 
 function N_n_16_11_rcvs_0(m) {
@@ -6117,72 +6117,20 @@ function N_n_16_11_rcvs_0(m) {
                             throw new Error('Node "n_16_11", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
-function N_n_16_90_rcvs_0(m) {
+function N_n_16_85_rcvs_0(m) {
                             
             if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-                NT_float_setValue(N_n_16_90_state, G_msg_readFloatToken(m, 0))
-                N_n_16_73_rcvs_0(G_msg_floats([N_n_16_90_state.value]))
+                NT_float_setValue(N_n_16_85_state, G_msg_readFloatToken(m, 0))
+                N_n_16_68_rcvs_0(G_msg_floats([N_n_16_85_state.value]))
                 return 
 
             } else if (G_bangUtils_isBang(m)) {
-                N_n_16_73_rcvs_0(G_msg_floats([N_n_16_90_state.value]))
+                N_n_16_68_rcvs_0(G_msg_floats([N_n_16_85_state.value]))
                 return
                 
             }
         
-                            throw new Error('Node "n_16_90", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_73_rcvs_0(m) {
-                            
-            G_msgBuses_publish(N_n_16_73_state.busName, m)
-            return
-        
-                            throw new Error('Node "n_16_73", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_93_rcvs_0(m) {
-                            
-            if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-                NT_float_setValue(N_n_16_93_state, G_msg_readFloatToken(m, 0))
-                N_n_16_20_rcvs_0(G_msg_floats([N_n_16_93_state.value]))
-                return 
-
-            } else if (G_bangUtils_isBang(m)) {
-                N_n_16_20_rcvs_0(G_msg_floats([N_n_16_93_state.value]))
-                return
-                
-            }
-        
-                            throw new Error('Node "n_16_93", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_20_rcvs_0(m) {
-                            
-            if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-                N_n_16_24_rcvs_0(G_msg_floats([
-                    Math.max(
-                        Math.min(
-                            N_n_16_20_state.maxValue, 
-                            G_msg_readFloatToken(m, 0)
-                        ), 
-                        N_n_16_20_state.minValue
-                    )
-                ]))
-                return
-            }
-        
-                            throw new Error('Node "n_16_20", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_24_rcvs_0(m) {
-                            
-            G_msg_VOID_MESSAGE_RECEIVER(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
-N_n_16_13_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
-N_n_16_68_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
-            return
-        
-                            throw new Error('Node "n_16_24", inlet "0", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_16_85", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
 function N_n_16_68_rcvs_0(m) {
@@ -6193,72 +6141,29 @@ function N_n_16_68_rcvs_0(m) {
                             throw new Error('Node "n_16_68", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
-function N_n_16_13_rcvs_0(m) {
+function N_n_16_89_rcvs_0(m) {
                             
-                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-                        NT_mul_setLeft(N_n_16_13_state, G_msg_readFloatToken(m, 0))
-                        N_n_16_4_rcvs_0(G_msg_floats([N_n_16_13_state.leftOp * N_n_16_13_state.rightOp]))
-                        return
-                    
-                    } else if (G_bangUtils_isBang(m)) {
-                        N_n_16_4_rcvs_0(G_msg_floats([N_n_16_13_state.leftOp * N_n_16_13_state.rightOp]))
-                        return
-                    }
-                
-                            throw new Error('Node "n_16_13", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
+            if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
+                NT_float_setValue(N_n_16_89_state, G_msg_readFloatToken(m, 0))
+                N_n_16_7_rcvs_0(G_msg_floats([N_n_16_89_state.value]))
+                return 
 
-function N_n_16_4_rcvs_0(m) {
-                            
-                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-                        NT_add_setLeft(N_n_16_4_state, G_msg_readFloatToken(m, 0))
-                        N_n_16_66_rcvs_0(G_msg_floats([N_n_16_4_state.leftOp + N_n_16_4_state.rightOp]))
-                        return
-                    
-                    } else if (G_bangUtils_isBang(m)) {
-                        N_n_16_66_rcvs_0(G_msg_floats([N_n_16_4_state.leftOp + N_n_16_4_state.rightOp]))
-                        return
-                    }
-                
-                            throw new Error('Node "n_16_4", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_66_rcvs_0(m) {
-                            
-                if (!G_bangUtils_isBang(m)) {
-                    for (let i = 0; i < G_msg_getLength(m); i++) {
-                        N_n_16_66_state.stringInputs.set(i, G_tokenConversion_toString_(m, i))
-                        N_n_16_66_state.floatInputs.set(i, G_tokenConversion_toFloat(m, i))
-                    }
-                }
-    
-                
-                    N_n_16_66_state.outputs[0] = +((60 / N_n_16_66_state.floatInputs.get(0)) * 1000)
-            
-                    N_n_16_67_rcvs_0(G_msg_floats([N_n_16_66_state.outputs[0]]))
-                
-                
+            } else if (G_bangUtils_isBang(m)) {
+                N_n_16_7_rcvs_0(G_msg_floats([N_n_16_89_state.value]))
                 return
-            
-                            throw new Error('Node "n_16_66", inlet "0", unsupported message : ' + G_msg_display(m))
+                
+            }
+        
+                            throw new Error('Node "n_16_89", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
-function N_n_16_67_rcvs_0(m) {
+function N_n_16_7_rcvs_0(m) {
                             
-            N_n_16_39_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
-N_n_16_8_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+            N_n_16_6_rcvs_1(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+N_n_16_6_rcvs_0(G_bangUtils_bang())
             return
         
-                            throw new Error('Node "n_16_67", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_8_rcvs_0(m) {
-                            
-            N_n_16_6_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
-N_n_16_10_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
-            return
-        
-                            throw new Error('Node "n_16_8", inlet "0", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_16_7", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
 function N_n_16_6_rcvs_0(m) {
@@ -6285,85 +6190,67 @@ function N_n_16_6_rcvs_1(m) {
                             throw new Error('Node "n_16_6", inlet "1", unsupported message : ' + G_msg_display(m))
                         }
 
-function N_n_16_39_rcvs_0(m) {
+function N_n_16_90_rcvs_0(m) {
                             
-            N_n_16_37_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
-N_n_16_41_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+            N_n_16_83_rcvs_0(G_bangUtils_bang())
+N_n_16_86_rcvs_0(G_bangUtils_bang())
             return
         
-                            throw new Error('Node "n_16_39", inlet "0", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_16_90", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
-function N_n_16_41_rcvs_0(m) {
+function N_n_16_86_rcvs_0(m) {
                             
-                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-                        NT_add_setLeft(N_n_16_41_state, G_msg_readFloatToken(m, 0))
-                        N_n_16_46_rcvs_0(G_msg_floats([N_n_16_41_state.leftOp + N_n_16_41_state.rightOp]))
-                        return
-                    
-                    } else if (G_bangUtils_isBang(m)) {
-                        N_n_16_46_rcvs_0(G_msg_floats([N_n_16_41_state.leftOp + N_n_16_41_state.rightOp]))
-                        return
-                    }
+            if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
+                NT_float_setValue(N_n_16_86_state, G_msg_readFloatToken(m, 0))
+                N_n_16_33_rcvs_0(G_msg_floats([N_n_16_86_state.value]))
+                return 
+
+            } else if (G_bangUtils_isBang(m)) {
+                N_n_16_33_rcvs_0(G_msg_floats([N_n_16_86_state.value]))
+                return
                 
-                            throw new Error('Node "n_16_41", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-function N_n_16_41_rcvs_1(m) {
-                            
-    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-        NT_add_setRight(N_n_16_41_state, G_msg_readFloatToken(m, 0))
-        return
-    }
-
-                            throw new Error('Node "n_16_41", inlet "1", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_46_rcvs_0(m) {
-                            
-            N_n_16_47_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
-N_n_16_44_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
-N_n_16_35_rcvs_1(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
-            return
+            }
         
-                            throw new Error('Node "n_16_46", inlet "0", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_16_86", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
-function N_n_16_35_rcvs_0(m) {
+function N_n_16_33_rcvs_0(m) {
                             
             if (G_msg_getLength(m) === 1) {
                 if (
                     (G_msg_isFloatToken(m, 0) && G_msg_readFloatToken(m, 0) === 0)
                     || G_actionUtils_isAction(m, 'stop')
                 ) {
-                    NT_metro_stop(N_n_16_35_state)
+                    NT_metro_stop(N_n_16_33_state)
                     return
     
                 } else if (
                     G_msg_isFloatToken(m, 0)
                     || G_bangUtils_isBang(m)
                 ) {
-                    N_n_16_35_state.realNextTick = toFloat(FRAME)
-                    NT_metro_scheduleNextTick(N_n_16_35_state)
+                    N_n_16_33_state.realNextTick = toFloat(FRAME)
+                    NT_metro_scheduleNextTick(N_n_16_33_state)
                     return
                 }
             }
         
-                            throw new Error('Node "n_16_35", inlet "0", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_16_33", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
-function N_n_16_35_rcvs_1(m) {
+function N_n_16_33_rcvs_1(m) {
                             
     if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-        NT_metro_setRate(N_n_16_35_state, G_msg_readFloatToken(m, 0))
+        NT_metro_setRate(N_n_16_33_state, G_msg_readFloatToken(m, 0))
         return
     }
 
-                            throw new Error('Node "n_16_35", inlet "1", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_16_33", inlet "1", unsupported message : ' + G_msg_display(m))
                         }
 
-function N_n_16_34_rcvs_0(m) {
+function N_n_16_32_rcvs_0(m) {
                             
             if (G_bangUtils_isBang(m)) {
-                N_n_16_36_rcvs_0(G_msg_floats([Math.floor(Math.random() * N_n_16_34_state.maxValue)]))
+                N_n_16_34_rcvs_0(G_msg_floats([Math.floor(Math.random() * N_n_16_32_state.maxValue)]))
                 return
             } else if (
                 G_msg_isMatching(m, [G_msg_STRING_TOKEN, G_msg_FLOAT_TOKEN])
@@ -6373,58 +6260,92 @@ function N_n_16_34_rcvs_0(m) {
                 return
             }
         
-                            throw new Error('Node "n_16_34", inlet "0", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_16_32", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
-function N_n_16_34_rcvs_1(m) {
+function N_n_16_32_rcvs_1(m) {
                             
     if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-        NT_random_setMaxValue(N_n_16_34_state, G_msg_readFloatToken(m, 0))
+        NT_random_setMaxValue(N_n_16_32_state, G_msg_readFloatToken(m, 0))
         return
     }
 
-                            throw new Error('Node "n_16_34", inlet "1", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_16_32", inlet "1", unsupported message : ' + G_msg_display(m))
                         }
 
-function N_n_16_36_rcvs_0(m) {
+function N_n_16_34_rcvs_0(m) {
                             
-            N_n_16_42_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
-N_n_16_43_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+            N_n_16_40_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+N_n_16_41_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
             return
         
-                            throw new Error('Node "n_16_36", inlet "0", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_16_34", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
-function N_n_16_43_rcvs_0(m) {
+function N_n_16_41_rcvs_0(m) {
                             
                     if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-                        NT_sub_setLeft(N_n_16_43_state, G_msg_readFloatToken(m, 0))
-                        N_n_16_40_rcvs_0(G_msg_floats([N_n_16_43_state.leftOp - N_n_16_43_state.rightOp]))
+                        NT_sub_setLeft(N_n_16_41_state, G_msg_readFloatToken(m, 0))
+                        N_n_16_38_rcvs_0(G_msg_floats([N_n_16_41_state.leftOp - N_n_16_41_state.rightOp]))
                         return
                     
                     } else if (G_bangUtils_isBang(m)) {
-                        N_n_16_40_rcvs_0(G_msg_floats([N_n_16_43_state.leftOp - N_n_16_43_state.rightOp]))
+                        N_n_16_38_rcvs_0(G_msg_floats([N_n_16_41_state.leftOp - N_n_16_41_state.rightOp]))
                         return
                     }
                 
-                            throw new Error('Node "n_16_43", inlet "0", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_16_41", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
-function N_n_16_43_rcvs_1(m) {
+function N_n_16_41_rcvs_1(m) {
                             
     if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-        NT_sub_setRight(N_n_16_43_state, G_msg_readFloatToken(m, 0))
+        NT_sub_setRight(N_n_16_41_state, G_msg_readFloatToken(m, 0))
         return
     }
 
-                            throw new Error('Node "n_16_43", inlet "1", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_16_41", inlet "1", unsupported message : ' + G_msg_display(m))
                         }
 
-function N_n_16_40_rcvs_0(m) {
+function N_n_16_38_rcvs_0(m) {
                             
-            N_n_16_41_rcvs_1(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
-N_n_16_41_rcvs_0(G_bangUtils_bang())
+            N_n_16_39_rcvs_1(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+N_n_16_39_rcvs_0(G_bangUtils_bang())
             return
         
-                            throw new Error('Node "n_16_40", inlet "0", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_16_38", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_39_rcvs_0(m) {
+                            
+                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
+                        NT_add_setLeft(N_n_16_39_state, G_msg_readFloatToken(m, 0))
+                        N_n_16_44_rcvs_0(G_msg_floats([N_n_16_39_state.leftOp + N_n_16_39_state.rightOp]))
+                        return
+                    
+                    } else if (G_bangUtils_isBang(m)) {
+                        N_n_16_44_rcvs_0(G_msg_floats([N_n_16_39_state.leftOp + N_n_16_39_state.rightOp]))
+                        return
+                    }
+                
+                            throw new Error('Node "n_16_39", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+function N_n_16_39_rcvs_1(m) {
+                            
+    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
+        NT_add_setRight(N_n_16_39_state, G_msg_readFloatToken(m, 0))
+        return
+    }
+
+                            throw new Error('Node "n_16_39", inlet "1", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_44_rcvs_0(m) {
+                            
+            N_n_16_45_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+N_n_16_42_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+N_n_16_33_rcvs_1(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+            return
+        
+                            throw new Error('Node "n_16_44", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
 function N_n_16_42_rcvs_0(m) {
@@ -6442,12 +6363,12 @@ function N_n_16_42_rcvs_0(m) {
                             throw new Error('Node "n_16_42", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
-function N_n_16_45_rcvs_0(m) {
+function N_n_16_43_rcvs_0(m) {
                             
             if (!G_bangUtils_isBang(m)) {
                 for (let i = 0; i < G_msg_getLength(m); i++) {
-                    N_n_16_45_state.stringValues[i] = G_tokenConversion_toString_(m, i)
-                    N_n_16_45_state.floatValues[i] = G_tokenConversion_toFloat(m, i)
+                    N_n_16_43_state.stringValues[i] = G_tokenConversion_toString_(m, i)
+                    N_n_16_43_state.floatValues[i] = G_tokenConversion_toFloat(m, i)
                 }
             }
     
@@ -6455,662 +6376,28 @@ function N_n_16_45_rcvs_0(m) {
     
             const messageOut = G_msg_create(template)
     
-            G_msg_writeFloatToken(messageOut, 0, N_n_16_45_state.floatValues[0])
-G_msg_writeFloatToken(messageOut, 1, N_n_16_45_state.floatValues[1])
-G_msg_writeFloatToken(messageOut, 2, N_n_16_45_state.floatValues[2])
+            G_msg_writeFloatToken(messageOut, 0, N_n_16_43_state.floatValues[0])
+G_msg_writeFloatToken(messageOut, 1, N_n_16_43_state.floatValues[1])
+G_msg_writeFloatToken(messageOut, 2, N_n_16_43_state.floatValues[2])
     
-            N_n_16_86_rcvs_0(messageOut)
+            N_n_16_81_rcvs_0(messageOut)
             return
         
-                            throw new Error('Node "n_16_45", inlet "0", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_16_43", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
-function N_n_16_45_rcvs_1(m) {
+function N_n_16_43_rcvs_1(m) {
                             
-                        N_n_16_45_state.floatValues[1] = G_tokenConversion_toFloat(m, 0)
+                        N_n_16_43_state.floatValues[1] = G_tokenConversion_toFloat(m, 0)
                         return
                     
-                            throw new Error('Node "n_16_45", inlet "1", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_16_43", inlet "1", unsupported message : ' + G_msg_display(m))
                         }
-function N_n_16_45_rcvs_2(m) {
+function N_n_16_43_rcvs_2(m) {
                             
-                        N_n_16_45_state.floatValues[2] = G_tokenConversion_toFloat(m, 0)
+                        N_n_16_43_state.floatValues[2] = G_tokenConversion_toFloat(m, 0)
                         return
                     
-                            throw new Error('Node "n_16_45", inlet "2", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_86_rcvs_0(m) {
-                            
-                if (
-                    G_msg_isStringToken(m, 0) 
-                    && G_msg_readStringToken(m, 0) === 'set'
-                ) {
-                    const outTemplate = []
-                    for (let i = 1; i < G_msg_getLength(m); i++) {
-                        if (G_msg_isFloatToken(m, i)) {
-                            outTemplate.push(G_msg_FLOAT_TOKEN)
-                        } else {
-                            outTemplate.push(G_msg_STRING_TOKEN)
-                            outTemplate.push(G_msg_readStringToken(m, i).length)
-                        }
-                    }
-
-                    const outMessage = G_msg_create(outTemplate)
-                    for (let i = 1; i < G_msg_getLength(m); i++) {
-                        if (G_msg_isFloatToken(m, i)) {
-                            G_msg_writeFloatToken(
-                                outMessage, i - 1, G_msg_readFloatToken(m, i)
-                            )
-                        } else {
-                            G_msg_writeStringToken(
-                                outMessage, i - 1, G_msg_readStringToken(m, i)
-                            )
-                        }
-                    }
-
-                    N_n_16_86_state.msgSpecs.splice(0, N_n_16_86_state.msgSpecs.length - 1)
-                    N_n_16_86_state.msgSpecs[0] = {
-                        transferFunction: function (m) {
-                            return N_n_16_86_state.msgSpecs[0].outMessage
-                        },
-                        outTemplate: outTemplate,
-                        outMessage: outMessage,
-                        send: "",
-                        hasSend: false,
-                    }
-                    return
-    
-                } else {
-                    for (let i = 0; i < N_n_16_86_state.msgSpecs.length; i++) {
-                        if (N_n_16_86_state.msgSpecs[i].hasSend) {
-                            G_msgBuses_publish(N_n_16_86_state.msgSpecs[i].send, N_n_16_86_state.msgSpecs[i].transferFunction(m))
-                        } else {
-                            N_n_16_76_rcvs_0(N_n_16_86_state.msgSpecs[i].transferFunction(m))
-                        }
-                    }
-                    return
-                }
-            
-                            throw new Error('Node "n_16_86", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-let N_n_16_76_outs_0 = 0
-function N_n_16_76_rcvs_0(m) {
-                            
-        if (
-            G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])
-            || G_msg_isMatching(m, [G_msg_FLOAT_TOKEN, G_msg_FLOAT_TOKEN])
-            || G_msg_isMatching(m, [G_msg_FLOAT_TOKEN, G_msg_FLOAT_TOKEN, G_msg_FLOAT_TOKEN])
-        ) {
-            switch (G_msg_getLength(m)) {
-                case 3:
-                    NT_vline_t_setNextDelay(N_n_16_76_state, G_msg_readFloatToken(m, 2))
-                case 2:
-                    NT_vline_t_setNextDuration(N_n_16_76_state, G_msg_readFloatToken(m, 1))
-                case 1:
-                    NT_vline_t_setNewLine(N_n_16_76_state, G_msg_readFloatToken(m, 0))
-            }
-            return
-    
-        } else if (G_actionUtils_isAction(m, 'stop')) {
-            N_n_16_76_state.points = []
-            N_n_16_76_state.lineSegments = []
-            return
-        }
-        
-                            throw new Error('Node "n_16_76", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_89_rcvs_0(m) {
-                            
-            if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-                NT_float_setValue(N_n_16_89_state, G_msg_readFloatToken(m, 0))
-                N_n_16_74_rcvs_0(G_msg_floats([N_n_16_89_state.value]))
-                return 
-
-            } else if (G_bangUtils_isBang(m)) {
-                N_n_16_74_rcvs_0(G_msg_floats([N_n_16_89_state.value]))
-                return
-                
-            }
-        
-                            throw new Error('Node "n_16_89", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_74_rcvs_0(m) {
-                            
-            G_msgBuses_publish(N_n_16_74_state.busName, m)
-            return
-        
-                            throw new Error('Node "n_16_74", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_44_rcvs_0(m) {
-                            
-                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-                        NT_mul_setLeft(N_n_16_44_state, G_msg_readFloatToken(m, 0))
-                        N_n_16_45_rcvs_1(G_msg_floats([N_n_16_44_state.leftOp * N_n_16_44_state.rightOp]))
-                        return
-                    
-                    } else if (G_bangUtils_isBang(m)) {
-                        N_n_16_45_rcvs_1(G_msg_floats([N_n_16_44_state.leftOp * N_n_16_44_state.rightOp]))
-                        return
-                    }
-                
-                            throw new Error('Node "n_16_44", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_47_rcvs_0(m) {
-                            
-                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-                        NT_mul_setLeft(N_n_16_47_state, G_msg_readFloatToken(m, 0))
-                        N_n_16_45_rcvs_2(G_msg_floats([N_n_16_47_state.leftOp * N_n_16_47_state.rightOp]))
-                        return
-                    
-                    } else if (G_bangUtils_isBang(m)) {
-                        N_n_16_45_rcvs_2(G_msg_floats([N_n_16_47_state.leftOp * N_n_16_47_state.rightOp]))
-                        return
-                    }
-                
-                            throw new Error('Node "n_16_47", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-function N_n_16_47_rcvs_1(m) {
-                            
-    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-        NT_mul_setRight(N_n_16_47_state, G_msg_readFloatToken(m, 0))
-        return
-    }
-
-                            throw new Error('Node "n_16_47", inlet "1", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_37_rcvs_0(m) {
-                            
-                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-                        NT_mul_setLeft(N_n_16_37_state, G_msg_readFloatToken(m, 0))
-                        N_n_16_34_rcvs_1(G_msg_floats([N_n_16_37_state.leftOp * N_n_16_37_state.rightOp]))
-                        return
-                    
-                    } else if (G_bangUtils_isBang(m)) {
-                        N_n_16_34_rcvs_1(G_msg_floats([N_n_16_37_state.leftOp * N_n_16_37_state.rightOp]))
-                        return
-                    }
-                
-                            throw new Error('Node "n_16_37", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-function N_n_16_37_rcvs_1(m) {
-                            
-    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-        NT_mul_setRight(N_n_16_37_state, G_msg_readFloatToken(m, 0))
-        return
-    }
-
-                            throw new Error('Node "n_16_37", inlet "1", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_94_rcvs_0(m) {
-                            
-            if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-                NT_float_setValue(N_n_16_94_state, G_msg_readFloatToken(m, 0))
-                N_n_16_7_rcvs_0(G_msg_floats([N_n_16_94_state.value]))
-                return 
-
-            } else if (G_bangUtils_isBang(m)) {
-                N_n_16_7_rcvs_0(G_msg_floats([N_n_16_94_state.value]))
-                return
-                
-            }
-        
-                            throw new Error('Node "n_16_94", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_7_rcvs_0(m) {
-                            
-            N_n_16_6_rcvs_1(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
-N_n_16_6_rcvs_0(G_bangUtils_bang())
-            return
-        
-                            throw new Error('Node "n_16_7", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_57_rcvs_0(m) {
-                            
-            N_n_16_88_rcvs_0(G_bangUtils_bang())
-G_msg_VOID_MESSAGE_RECEIVER(G_bangUtils_bang())
-N_n_16_91_rcvs_0(G_bangUtils_bang())
-            return
-        
-                            throw new Error('Node "n_16_57", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_91_rcvs_0(m) {
-                            
-            if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-                NT_float_setValue(N_n_16_91_state, G_msg_readFloatToken(m, 0))
-                N_n_16_35_rcvs_0(G_msg_floats([N_n_16_91_state.value]))
-                return 
-
-            } else if (G_bangUtils_isBang(m)) {
-                N_n_16_35_rcvs_0(G_msg_floats([N_n_16_91_state.value]))
-                return
-                
-            }
-        
-                            throw new Error('Node "n_16_91", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_88_rcvs_0(m) {
-                            
-            if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-                NT_float_setValue(N_n_16_88_state, G_msg_readFloatToken(m, 0))
-                N_n_16_38_rcvs_0(G_msg_floats([N_n_16_88_state.value]))
-                return 
-
-            } else if (G_bangUtils_isBang(m)) {
-                N_n_16_38_rcvs_0(G_msg_floats([N_n_16_88_state.value]))
-                return
-                
-            }
-        
-                            throw new Error('Node "n_16_88", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_38_rcvs_0(m) {
-                            
-            N_n_16_37_rcvs_1(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
-N_n_16_37_rcvs_0(G_bangUtils_bang())
-            return
-        
-                            throw new Error('Node "n_16_38", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-
-
-function N_n_16_61_rcvs_0(m) {
-                            
-            N_n_16_38_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
-N_n_16_7_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
-            return
-        
-                            throw new Error('Node "n_16_61", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-
-
-function N_n_16_63_rcvs_0(m) {
-                            
-            N_n_16_87_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
-N_n_16_20_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
-            return
-        
-                            throw new Error('Node "n_16_63", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_87_rcvs_0(m) {
-                            
-            G_msgBuses_publish(N_n_16_87_state.busName, m)
-            return
-        
-                            throw new Error('Node "n_16_87", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-
-
-function N_n_16_70_rcvs_0(m) {
-                            
-            N_n_16_48_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
-N_n_16_18_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
-            return
-        
-                            throw new Error('Node "n_16_70", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_18_rcvs_0(m) {
-                            
-                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-                        NT_sub_setLeft(N_n_16_18_state, G_msg_readFloatToken(m, 0))
-                        N_n_16_19_rcvs_0(G_msg_floats([N_n_16_18_state.leftOp - N_n_16_18_state.rightOp]))
-                        return
-                    
-                    } else if (G_bangUtils_isBang(m)) {
-                        N_n_16_19_rcvs_0(G_msg_floats([N_n_16_18_state.leftOp - N_n_16_18_state.rightOp]))
-                        return
-                    }
-                
-                            throw new Error('Node "n_16_18", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_19_rcvs_0(m) {
-                            
-                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-                        NT_mul_setLeft(N_n_16_19_state, G_msg_readFloatToken(m, 0))
-                        N_n_16_21_rcvs_0(G_msg_floats([N_n_16_19_state.leftOp * N_n_16_19_state.rightOp]))
-                        return
-                    
-                    } else if (G_bangUtils_isBang(m)) {
-                        N_n_16_21_rcvs_0(G_msg_floats([N_n_16_19_state.leftOp * N_n_16_19_state.rightOp]))
-                        return
-                    }
-                
-                            throw new Error('Node "n_16_19", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_21_rcvs_0(m) {
-                            
-                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-                        NT_mul_setLeft(N_n_16_21_state, G_msg_readFloatToken(m, 0))
-                        N_n_16_22_rcvs_0(G_msg_floats([N_n_16_21_state.leftOp * N_n_16_21_state.rightOp]))
-                        return
-                    
-                    } else if (G_bangUtils_isBang(m)) {
-                        N_n_16_22_rcvs_0(G_msg_floats([N_n_16_21_state.leftOp * N_n_16_21_state.rightOp]))
-                        return
-                    }
-                
-                            throw new Error('Node "n_16_21", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_22_rcvs_0(m) {
-                            
-                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-                        NT_add_setLeft(N_n_16_22_state, G_msg_readFloatToken(m, 0))
-                        N_n_16_17_rcvs_1(G_msg_floats([N_n_16_22_state.leftOp + N_n_16_22_state.rightOp]))
-                        return
-                    
-                    } else if (G_bangUtils_isBang(m)) {
-                        N_n_16_17_rcvs_1(G_msg_floats([N_n_16_22_state.leftOp + N_n_16_22_state.rightOp]))
-                        return
-                    }
-                
-                            throw new Error('Node "n_16_22", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_48_rcvs_0(m) {
-                            
-                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-                        NT_sub_setLeft(N_n_16_48_state, G_msg_readFloatToken(m, 0))
-                        N_n_16_49_rcvs_0(G_msg_floats([N_n_16_48_state.leftOp - N_n_16_48_state.rightOp]))
-                        return
-                    
-                    } else if (G_bangUtils_isBang(m)) {
-                        N_n_16_49_rcvs_0(G_msg_floats([N_n_16_48_state.leftOp - N_n_16_48_state.rightOp]))
-                        return
-                    }
-                
-                            throw new Error('Node "n_16_48", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_49_rcvs_0(m) {
-                            
-                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-                        NT_mul_setLeft(N_n_16_49_state, G_msg_readFloatToken(m, 0))
-                        N_n_16_50_rcvs_0(G_msg_floats([N_n_16_49_state.leftOp * N_n_16_49_state.rightOp]))
-                        return
-                    
-                    } else if (G_bangUtils_isBang(m)) {
-                        N_n_16_50_rcvs_0(G_msg_floats([N_n_16_49_state.leftOp * N_n_16_49_state.rightOp]))
-                        return
-                    }
-                
-                            throw new Error('Node "n_16_49", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_50_rcvs_0(m) {
-                            
-                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-                        NT_mul_setLeft(N_n_16_50_state, G_msg_readFloatToken(m, 0))
-                        N_n_16_51_rcvs_0(G_msg_floats([N_n_16_50_state.leftOp * N_n_16_50_state.rightOp]))
-                        return
-                    
-                    } else if (G_bangUtils_isBang(m)) {
-                        N_n_16_51_rcvs_0(G_msg_floats([N_n_16_50_state.leftOp * N_n_16_50_state.rightOp]))
-                        return
-                    }
-                
-                            throw new Error('Node "n_16_50", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_51_rcvs_0(m) {
-                            
-                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-                        NT_add_setLeft(N_n_16_51_state, G_msg_readFloatToken(m, 0))
-                        N_n_16_47_rcvs_1(G_msg_floats([N_n_16_51_state.leftOp + N_n_16_51_state.rightOp]))
-                        return
-                    
-                    } else if (G_bangUtils_isBang(m)) {
-                        N_n_16_47_rcvs_1(G_msg_floats([N_n_16_51_state.leftOp + N_n_16_51_state.rightOp]))
-                        return
-                    }
-                
-                            throw new Error('Node "n_16_51", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-
-
-function N_n_16_72_rcvs_0(m) {
-                            
-            N_n_16_83_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
-N_n_16_54_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
-N_n_16_79_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
-N_n_16_26_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
-            return
-        
-                            throw new Error('Node "n_16_72", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_26_rcvs_0(m) {
-                            
-                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-                        NT_sub_setLeft(N_n_16_26_state, G_msg_readFloatToken(m, 0))
-                        N_n_16_27_rcvs_0(G_msg_floats([N_n_16_26_state.leftOp - N_n_16_26_state.rightOp]))
-                        return
-                    
-                    } else if (G_bangUtils_isBang(m)) {
-                        N_n_16_27_rcvs_0(G_msg_floats([N_n_16_26_state.leftOp - N_n_16_26_state.rightOp]))
-                        return
-                    }
-                
-                            throw new Error('Node "n_16_26", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_27_rcvs_0(m) {
-                            
-                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-                        NT_mul_setLeft(N_n_16_27_state, G_msg_readFloatToken(m, 0))
-                        N_n_16_77_rcvs_0(G_msg_floats([N_n_16_27_state.leftOp * N_n_16_27_state.rightOp]))
-                        return
-                    
-                    } else if (G_bangUtils_isBang(m)) {
-                        N_n_16_77_rcvs_0(G_msg_floats([N_n_16_27_state.leftOp * N_n_16_27_state.rightOp]))
-                        return
-                    }
-                
-                            throw new Error('Node "n_16_27", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_77_rcvs_0(m) {
-                            
-                if (
-                    G_msg_isStringToken(m, 0) 
-                    && G_msg_readStringToken(m, 0) === 'set'
-                ) {
-                    const outTemplate = []
-                    for (let i = 1; i < G_msg_getLength(m); i++) {
-                        if (G_msg_isFloatToken(m, i)) {
-                            outTemplate.push(G_msg_FLOAT_TOKEN)
-                        } else {
-                            outTemplate.push(G_msg_STRING_TOKEN)
-                            outTemplate.push(G_msg_readStringToken(m, i).length)
-                        }
-                    }
-
-                    const outMessage = G_msg_create(outTemplate)
-                    for (let i = 1; i < G_msg_getLength(m); i++) {
-                        if (G_msg_isFloatToken(m, i)) {
-                            G_msg_writeFloatToken(
-                                outMessage, i - 1, G_msg_readFloatToken(m, i)
-                            )
-                        } else {
-                            G_msg_writeStringToken(
-                                outMessage, i - 1, G_msg_readStringToken(m, i)
-                            )
-                        }
-                    }
-
-                    N_n_16_77_state.msgSpecs.splice(0, N_n_16_77_state.msgSpecs.length - 1)
-                    N_n_16_77_state.msgSpecs[0] = {
-                        transferFunction: function (m) {
-                            return N_n_16_77_state.msgSpecs[0].outMessage
-                        },
-                        outTemplate: outTemplate,
-                        outMessage: outMessage,
-                        send: "",
-                        hasSend: false,
-                    }
-                    return
-    
-                } else {
-                    for (let i = 0; i < N_n_16_77_state.msgSpecs.length; i++) {
-                        if (N_n_16_77_state.msgSpecs[i].hasSend) {
-                            G_msgBuses_publish(N_n_16_77_state.msgSpecs[i].send, N_n_16_77_state.msgSpecs[i].transferFunction(m))
-                        } else {
-                            N_n_16_78_rcvs_0(N_n_16_77_state.msgSpecs[i].transferFunction(m))
-                        }
-                    }
-                    return
-                }
-            
-                            throw new Error('Node "n_16_77", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-let N_n_16_78_outs_0 = 0
-function N_n_16_78_rcvs_0(m) {
-                            
-            if (
-                G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])
-                || G_msg_isMatching(m, [G_msg_FLOAT_TOKEN, G_msg_FLOAT_TOKEN])
-            ) {
-                switch (G_msg_getLength(m)) {
-                    case 2:
-                        NT_line_t_setNextDuration(N_n_16_78_state, G_msg_readFloatToken(m, 1))
-                    case 1:
-                        NT_line_t_setNewLine(N_n_16_78_state, G_msg_readFloatToken(m, 0))
-                }
-                return
-    
-            } else if (G_actionUtils_isAction(m, 'stop')) {
-                NT_line_t_stop(N_n_16_78_state)
-                return
-    
-            }
-        
-                            throw new Error('Node "n_16_78", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_79_rcvs_0(m) {
-                            
-                if (
-                    G_msg_isStringToken(m, 0) 
-                    && G_msg_readStringToken(m, 0) === 'set'
-                ) {
-                    const outTemplate = []
-                    for (let i = 1; i < G_msg_getLength(m); i++) {
-                        if (G_msg_isFloatToken(m, i)) {
-                            outTemplate.push(G_msg_FLOAT_TOKEN)
-                        } else {
-                            outTemplate.push(G_msg_STRING_TOKEN)
-                            outTemplate.push(G_msg_readStringToken(m, i).length)
-                        }
-                    }
-
-                    const outMessage = G_msg_create(outTemplate)
-                    for (let i = 1; i < G_msg_getLength(m); i++) {
-                        if (G_msg_isFloatToken(m, i)) {
-                            G_msg_writeFloatToken(
-                                outMessage, i - 1, G_msg_readFloatToken(m, i)
-                            )
-                        } else {
-                            G_msg_writeStringToken(
-                                outMessage, i - 1, G_msg_readStringToken(m, i)
-                            )
-                        }
-                    }
-
-                    N_n_16_79_state.msgSpecs.splice(0, N_n_16_79_state.msgSpecs.length - 1)
-                    N_n_16_79_state.msgSpecs[0] = {
-                        transferFunction: function (m) {
-                            return N_n_16_79_state.msgSpecs[0].outMessage
-                        },
-                        outTemplate: outTemplate,
-                        outMessage: outMessage,
-                        send: "",
-                        hasSend: false,
-                    }
-                    return
-    
-                } else {
-                    for (let i = 0; i < N_n_16_79_state.msgSpecs.length; i++) {
-                        if (N_n_16_79_state.msgSpecs[i].hasSend) {
-                            G_msgBuses_publish(N_n_16_79_state.msgSpecs[i].send, N_n_16_79_state.msgSpecs[i].transferFunction(m))
-                        } else {
-                            N_n_16_80_rcvs_0(N_n_16_79_state.msgSpecs[i].transferFunction(m))
-                        }
-                    }
-                    return
-                }
-            
-                            throw new Error('Node "n_16_79", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-let N_n_16_80_outs_0 = 0
-function N_n_16_80_rcvs_0(m) {
-                            
-            if (
-                G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])
-                || G_msg_isMatching(m, [G_msg_FLOAT_TOKEN, G_msg_FLOAT_TOKEN])
-            ) {
-                switch (G_msg_getLength(m)) {
-                    case 2:
-                        NT_line_t_setNextDuration(N_n_16_80_state, G_msg_readFloatToken(m, 1))
-                    case 1:
-                        NT_line_t_setNewLine(N_n_16_80_state, G_msg_readFloatToken(m, 0))
-                }
-                return
-    
-            } else if (G_actionUtils_isAction(m, 'stop')) {
-                NT_line_t_stop(N_n_16_80_state)
-                return
-    
-            }
-        
-                            throw new Error('Node "n_16_80", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_54_rcvs_0(m) {
-                            
-                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-                        NT_sub_setLeft(N_n_16_54_state, G_msg_readFloatToken(m, 0))
-                        N_n_16_55_rcvs_0(G_msg_floats([N_n_16_54_state.leftOp - N_n_16_54_state.rightOp]))
-                        return
-                    
-                    } else if (G_bangUtils_isBang(m)) {
-                        N_n_16_55_rcvs_0(G_msg_floats([N_n_16_54_state.leftOp - N_n_16_54_state.rightOp]))
-                        return
-                    }
-                
-                            throw new Error('Node "n_16_54", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_16_55_rcvs_0(m) {
-                            
-                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-                        NT_mul_setLeft(N_n_16_55_state, G_msg_readFloatToken(m, 0))
-                        N_n_16_81_rcvs_0(G_msg_floats([N_n_16_55_state.leftOp * N_n_16_55_state.rightOp]))
-                        return
-                    
-                    } else if (G_bangUtils_isBang(m)) {
-                        N_n_16_81_rcvs_0(G_msg_floats([N_n_16_55_state.leftOp * N_n_16_55_state.rightOp]))
-                        return
-                    }
-                
-                            throw new Error('Node "n_16_55", inlet "0", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_16_43", inlet "2", unsupported message : ' + G_msg_display(m))
                         }
 
 function N_n_16_81_rcvs_0(m) {
@@ -7159,7 +6446,7 @@ function N_n_16_81_rcvs_0(m) {
                         if (N_n_16_81_state.msgSpecs[i].hasSend) {
                             G_msgBuses_publish(N_n_16_81_state.msgSpecs[i].send, N_n_16_81_state.msgSpecs[i].transferFunction(m))
                         } else {
-                            N_n_16_82_rcvs_0(N_n_16_81_state.msgSpecs[i].transferFunction(m))
+                            N_n_16_71_rcvs_0(N_n_16_81_state.msgSpecs[i].transferFunction(m))
                         }
                     }
                     return
@@ -7167,31 +6454,478 @@ function N_n_16_81_rcvs_0(m) {
             
                             throw new Error('Node "n_16_81", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
-let N_n_16_82_outs_0 = 0
+let N_n_16_71_outs_0 = 0
+function N_n_16_71_rcvs_0(m) {
+                            
+        if (
+            G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])
+            || G_msg_isMatching(m, [G_msg_FLOAT_TOKEN, G_msg_FLOAT_TOKEN])
+            || G_msg_isMatching(m, [G_msg_FLOAT_TOKEN, G_msg_FLOAT_TOKEN, G_msg_FLOAT_TOKEN])
+        ) {
+            switch (G_msg_getLength(m)) {
+                case 3:
+                    NT_vline_t_setNextDelay(N_n_16_71_state, G_msg_readFloatToken(m, 2))
+                case 2:
+                    NT_vline_t_setNextDuration(N_n_16_71_state, G_msg_readFloatToken(m, 1))
+                case 1:
+                    NT_vline_t_setNewLine(N_n_16_71_state, G_msg_readFloatToken(m, 0))
+            }
+            return
+    
+        } else if (G_actionUtils_isAction(m, 'stop')) {
+            N_n_16_71_state.points = []
+            N_n_16_71_state.lineSegments = []
+            return
+        }
+        
+                            throw new Error('Node "n_16_71", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_45_rcvs_0(m) {
+                            
+                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
+                        NT_mul_setLeft(N_n_16_45_state, G_msg_readFloatToken(m, 0))
+                        N_n_16_43_rcvs_2(G_msg_floats([N_n_16_45_state.leftOp * N_n_16_45_state.rightOp]))
+                        return
+                    
+                    } else if (G_bangUtils_isBang(m)) {
+                        N_n_16_43_rcvs_2(G_msg_floats([N_n_16_45_state.leftOp * N_n_16_45_state.rightOp]))
+                        return
+                    }
+                
+                            throw new Error('Node "n_16_45", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+function N_n_16_45_rcvs_1(m) {
+                            
+    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
+        NT_mul_setRight(N_n_16_45_state, G_msg_readFloatToken(m, 0))
+        return
+    }
+
+                            throw new Error('Node "n_16_45", inlet "1", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_40_rcvs_0(m) {
+                            
+                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
+                        NT_mul_setLeft(N_n_16_40_state, G_msg_readFloatToken(m, 0))
+                        N_n_16_41_rcvs_1(G_msg_floats([N_n_16_40_state.leftOp * N_n_16_40_state.rightOp]))
+                        return
+                    
+                    } else if (G_bangUtils_isBang(m)) {
+                        N_n_16_41_rcvs_1(G_msg_floats([N_n_16_40_state.leftOp * N_n_16_40_state.rightOp]))
+                        return
+                    }
+                
+                            throw new Error('Node "n_16_40", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_84_rcvs_0(m) {
+                            
+            if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
+                NT_float_setValue(N_n_16_84_state, G_msg_readFloatToken(m, 0))
+                N_n_16_69_rcvs_0(G_msg_floats([N_n_16_84_state.value]))
+                return 
+
+            } else if (G_bangUtils_isBang(m)) {
+                N_n_16_69_rcvs_0(G_msg_floats([N_n_16_84_state.value]))
+                return
+                
+            }
+        
+                            throw new Error('Node "n_16_84", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_69_rcvs_0(m) {
+                            
+            G_msgBuses_publish(N_n_16_69_state.busName, m)
+            return
+        
+                            throw new Error('Node "n_16_69", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_83_rcvs_0(m) {
+                            
+            if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
+                NT_float_setValue(N_n_16_83_state, G_msg_readFloatToken(m, 0))
+                N_n_16_36_rcvs_0(G_msg_floats([N_n_16_83_state.value]))
+                return 
+
+            } else if (G_bangUtils_isBang(m)) {
+                N_n_16_36_rcvs_0(G_msg_floats([N_n_16_83_state.value]))
+                return
+                
+            }
+        
+                            throw new Error('Node "n_16_83", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_36_rcvs_0(m) {
+                            
+            N_n_16_35_rcvs_1(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+N_n_16_35_rcvs_0(G_bangUtils_bang())
+            return
+        
+                            throw new Error('Node "n_16_36", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_35_rcvs_0(m) {
+                            
+                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
+                        NT_mul_setLeft(N_n_16_35_state, G_msg_readFloatToken(m, 0))
+                        N_n_16_32_rcvs_1(G_msg_floats([N_n_16_35_state.leftOp * N_n_16_35_state.rightOp]))
+                        return
+                    
+                    } else if (G_bangUtils_isBang(m)) {
+                        N_n_16_32_rcvs_1(G_msg_floats([N_n_16_35_state.leftOp * N_n_16_35_state.rightOp]))
+                        return
+                    }
+                
+                            throw new Error('Node "n_16_35", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+function N_n_16_35_rcvs_1(m) {
+                            
+    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
+        NT_mul_setRight(N_n_16_35_state, G_msg_readFloatToken(m, 0))
+        return
+    }
+
+                            throw new Error('Node "n_16_35", inlet "1", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_88_rcvs_0(m) {
+                            
+            if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
+                NT_float_setValue(N_n_16_88_state, G_msg_readFloatToken(m, 0))
+                N_n_16_19_rcvs_0(G_msg_floats([N_n_16_88_state.value]))
+                return 
+
+            } else if (G_bangUtils_isBang(m)) {
+                N_n_16_19_rcvs_0(G_msg_floats([N_n_16_88_state.value]))
+                return
+                
+            }
+        
+                            throw new Error('Node "n_16_88", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_19_rcvs_0(m) {
+                            
+            if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
+                N_n_16_91_rcvs_0(G_msg_floats([
+                    Math.max(
+                        Math.min(
+                            N_n_16_19_state.maxValue, 
+                            G_msg_readFloatToken(m, 0)
+                        ), 
+                        N_n_16_19_state.minValue
+                    )
+                ]))
+                return
+            }
+        
+                            throw new Error('Node "n_16_19", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_91_rcvs_0(m) {
+                            
+            N_n_16_94_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+N_n_16_63_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+            return
+        
+                            throw new Error('Node "n_16_91", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_63_rcvs_0(m) {
+                            
+            G_msgBuses_publish(N_n_16_63_state.busName, m)
+            return
+        
+                            throw new Error('Node "n_16_63", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_94_rcvs_0(m) {
+                            
+                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
+                        NT_mul_setLeft(N_n_16_94_state, G_msg_readFloatToken(m, 0))
+                        N_n_16_4_rcvs_0(G_msg_floats([N_n_16_94_state.leftOp * N_n_16_94_state.rightOp]))
+                        return
+                    
+                    } else if (G_bangUtils_isBang(m)) {
+                        N_n_16_4_rcvs_0(G_msg_floats([N_n_16_94_state.leftOp * N_n_16_94_state.rightOp]))
+                        return
+                    }
+                
+                            throw new Error('Node "n_16_94", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_4_rcvs_0(m) {
+                            
+                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
+                        NT_add_setLeft(N_n_16_4_state, G_msg_readFloatToken(m, 0))
+                        N_n_16_61_rcvs_0(G_msg_floats([N_n_16_4_state.leftOp + N_n_16_4_state.rightOp]))
+                        return
+                    
+                    } else if (G_bangUtils_isBang(m)) {
+                        N_n_16_61_rcvs_0(G_msg_floats([N_n_16_4_state.leftOp + N_n_16_4_state.rightOp]))
+                        return
+                    }
+                
+                            throw new Error('Node "n_16_4", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_61_rcvs_0(m) {
+                            
+                if (!G_bangUtils_isBang(m)) {
+                    for (let i = 0; i < G_msg_getLength(m); i++) {
+                        N_n_16_61_state.stringInputs.set(i, G_tokenConversion_toString_(m, i))
+                        N_n_16_61_state.floatInputs.set(i, G_tokenConversion_toFloat(m, i))
+                    }
+                }
+    
+                
+                    N_n_16_61_state.outputs[0] = +((60 / N_n_16_61_state.floatInputs.get(0)) * 1000)
+            
+                    N_n_16_62_rcvs_0(G_msg_floats([N_n_16_61_state.outputs[0]]))
+                
+                
+                return
+            
+                            throw new Error('Node "n_16_61", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_62_rcvs_0(m) {
+                            
+            N_n_16_37_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+N_n_16_8_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+            return
+        
+                            throw new Error('Node "n_16_62", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_8_rcvs_0(m) {
+                            
+            N_n_16_6_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+N_n_16_10_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+            return
+        
+                            throw new Error('Node "n_16_8", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_37_rcvs_0(m) {
+                            
+            N_n_16_35_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+N_n_16_39_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+            return
+        
+                            throw new Error('Node "n_16_37", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+
+
+function N_n_16_58_rcvs_0(m) {
+                            
+            N_n_16_36_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+N_n_16_7_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+            return
+        
+                            throw new Error('Node "n_16_58", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+
+
+function N_n_16_60_rcvs_0(m) {
+                            
+            N_n_16_82_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+N_n_16_19_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+            return
+        
+                            throw new Error('Node "n_16_60", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
 function N_n_16_82_rcvs_0(m) {
                             
-            if (
-                G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])
-                || G_msg_isMatching(m, [G_msg_FLOAT_TOKEN, G_msg_FLOAT_TOKEN])
-            ) {
-                switch (G_msg_getLength(m)) {
-                    case 2:
-                        NT_line_t_setNextDuration(N_n_16_82_state, G_msg_readFloatToken(m, 1))
-                    case 1:
-                        NT_line_t_setNewLine(N_n_16_82_state, G_msg_readFloatToken(m, 0))
-                }
-                return
-    
-            } else if (G_actionUtils_isAction(m, 'stop')) {
-                NT_line_t_stop(N_n_16_82_state)
-                return
-    
-            }
+            G_msgBuses_publish(N_n_16_82_state.busName, m)
+            return
         
                             throw new Error('Node "n_16_82", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
-function N_n_16_83_rcvs_0(m) {
+
+
+function N_n_16_65_rcvs_0(m) {
+                            
+            N_n_16_46_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+N_n_16_17_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+            return
+        
+                            throw new Error('Node "n_16_65", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_17_rcvs_0(m) {
+                            
+                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
+                        NT_sub_setLeft(N_n_16_17_state, G_msg_readFloatToken(m, 0))
+                        N_n_16_18_rcvs_0(G_msg_floats([N_n_16_17_state.leftOp - N_n_16_17_state.rightOp]))
+                        return
+                    
+                    } else if (G_bangUtils_isBang(m)) {
+                        N_n_16_18_rcvs_0(G_msg_floats([N_n_16_17_state.leftOp - N_n_16_17_state.rightOp]))
+                        return
+                    }
+                
+                            throw new Error('Node "n_16_17", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_18_rcvs_0(m) {
+                            
+                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
+                        NT_mul_setLeft(N_n_16_18_state, G_msg_readFloatToken(m, 0))
+                        N_n_16_20_rcvs_0(G_msg_floats([N_n_16_18_state.leftOp * N_n_16_18_state.rightOp]))
+                        return
+                    
+                    } else if (G_bangUtils_isBang(m)) {
+                        N_n_16_20_rcvs_0(G_msg_floats([N_n_16_18_state.leftOp * N_n_16_18_state.rightOp]))
+                        return
+                    }
+                
+                            throw new Error('Node "n_16_18", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_20_rcvs_0(m) {
+                            
+                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
+                        NT_mul_setLeft(N_n_16_20_state, G_msg_readFloatToken(m, 0))
+                        N_n_16_21_rcvs_0(G_msg_floats([N_n_16_20_state.leftOp * N_n_16_20_state.rightOp]))
+                        return
+                    
+                    } else if (G_bangUtils_isBang(m)) {
+                        N_n_16_21_rcvs_0(G_msg_floats([N_n_16_20_state.leftOp * N_n_16_20_state.rightOp]))
+                        return
+                    }
+                
+                            throw new Error('Node "n_16_20", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_21_rcvs_0(m) {
+                            
+                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
+                        NT_add_setLeft(N_n_16_21_state, G_msg_readFloatToken(m, 0))
+                        N_n_16_16_rcvs_1(G_msg_floats([N_n_16_21_state.leftOp + N_n_16_21_state.rightOp]))
+                        return
+                    
+                    } else if (G_bangUtils_isBang(m)) {
+                        N_n_16_16_rcvs_1(G_msg_floats([N_n_16_21_state.leftOp + N_n_16_21_state.rightOp]))
+                        return
+                    }
+                
+                            throw new Error('Node "n_16_21", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_46_rcvs_0(m) {
+                            
+                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
+                        NT_sub_setLeft(N_n_16_46_state, G_msg_readFloatToken(m, 0))
+                        N_n_16_47_rcvs_0(G_msg_floats([N_n_16_46_state.leftOp - N_n_16_46_state.rightOp]))
+                        return
+                    
+                    } else if (G_bangUtils_isBang(m)) {
+                        N_n_16_47_rcvs_0(G_msg_floats([N_n_16_46_state.leftOp - N_n_16_46_state.rightOp]))
+                        return
+                    }
+                
+                            throw new Error('Node "n_16_46", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_47_rcvs_0(m) {
+                            
+                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
+                        NT_mul_setLeft(N_n_16_47_state, G_msg_readFloatToken(m, 0))
+                        N_n_16_48_rcvs_0(G_msg_floats([N_n_16_47_state.leftOp * N_n_16_47_state.rightOp]))
+                        return
+                    
+                    } else if (G_bangUtils_isBang(m)) {
+                        N_n_16_48_rcvs_0(G_msg_floats([N_n_16_47_state.leftOp * N_n_16_47_state.rightOp]))
+                        return
+                    }
+                
+                            throw new Error('Node "n_16_47", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_48_rcvs_0(m) {
+                            
+                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
+                        NT_mul_setLeft(N_n_16_48_state, G_msg_readFloatToken(m, 0))
+                        N_n_16_49_rcvs_0(G_msg_floats([N_n_16_48_state.leftOp * N_n_16_48_state.rightOp]))
+                        return
+                    
+                    } else if (G_bangUtils_isBang(m)) {
+                        N_n_16_49_rcvs_0(G_msg_floats([N_n_16_48_state.leftOp * N_n_16_48_state.rightOp]))
+                        return
+                    }
+                
+                            throw new Error('Node "n_16_48", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_49_rcvs_0(m) {
+                            
+                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
+                        NT_add_setLeft(N_n_16_49_state, G_msg_readFloatToken(m, 0))
+                        N_n_16_45_rcvs_1(G_msg_floats([N_n_16_49_state.leftOp + N_n_16_49_state.rightOp]))
+                        return
+                    
+                    } else if (G_bangUtils_isBang(m)) {
+                        N_n_16_45_rcvs_1(G_msg_floats([N_n_16_49_state.leftOp + N_n_16_49_state.rightOp]))
+                        return
+                    }
+                
+                            throw new Error('Node "n_16_49", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+
+
+function N_n_16_67_rcvs_0(m) {
+                            
+            N_n_16_78_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+N_n_16_52_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+N_n_16_74_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+N_n_16_24_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+            return
+        
+                            throw new Error('Node "n_16_67", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_24_rcvs_0(m) {
+                            
+                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
+                        NT_sub_setLeft(N_n_16_24_state, G_msg_readFloatToken(m, 0))
+                        N_n_16_25_rcvs_0(G_msg_floats([N_n_16_24_state.leftOp - N_n_16_24_state.rightOp]))
+                        return
+                    
+                    } else if (G_bangUtils_isBang(m)) {
+                        N_n_16_25_rcvs_0(G_msg_floats([N_n_16_24_state.leftOp - N_n_16_24_state.rightOp]))
+                        return
+                    }
+                
+                            throw new Error('Node "n_16_24", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_25_rcvs_0(m) {
+                            
+                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
+                        NT_mul_setLeft(N_n_16_25_state, G_msg_readFloatToken(m, 0))
+                        N_n_16_72_rcvs_0(G_msg_floats([N_n_16_25_state.leftOp * N_n_16_25_state.rightOp]))
+                        return
+                    
+                    } else if (G_bangUtils_isBang(m)) {
+                        N_n_16_72_rcvs_0(G_msg_floats([N_n_16_25_state.leftOp * N_n_16_25_state.rightOp]))
+                        return
+                    }
+                
+                            throw new Error('Node "n_16_25", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_72_rcvs_0(m) {
                             
                 if (
                     G_msg_isStringToken(m, 0) 
@@ -7220,10 +6954,10 @@ function N_n_16_83_rcvs_0(m) {
                         }
                     }
 
-                    N_n_16_83_state.msgSpecs.splice(0, N_n_16_83_state.msgSpecs.length - 1)
-                    N_n_16_83_state.msgSpecs[0] = {
+                    N_n_16_72_state.msgSpecs.splice(0, N_n_16_72_state.msgSpecs.length - 1)
+                    N_n_16_72_state.msgSpecs[0] = {
                         transferFunction: function (m) {
-                            return N_n_16_83_state.msgSpecs[0].outMessage
+                            return N_n_16_72_state.msgSpecs[0].outMessage
                         },
                         outTemplate: outTemplate,
                         outMessage: outMessage,
@@ -7233,20 +6967,20 @@ function N_n_16_83_rcvs_0(m) {
                     return
     
                 } else {
-                    for (let i = 0; i < N_n_16_83_state.msgSpecs.length; i++) {
-                        if (N_n_16_83_state.msgSpecs[i].hasSend) {
-                            G_msgBuses_publish(N_n_16_83_state.msgSpecs[i].send, N_n_16_83_state.msgSpecs[i].transferFunction(m))
+                    for (let i = 0; i < N_n_16_72_state.msgSpecs.length; i++) {
+                        if (N_n_16_72_state.msgSpecs[i].hasSend) {
+                            G_msgBuses_publish(N_n_16_72_state.msgSpecs[i].send, N_n_16_72_state.msgSpecs[i].transferFunction(m))
                         } else {
-                            N_n_16_84_rcvs_0(N_n_16_83_state.msgSpecs[i].transferFunction(m))
+                            N_n_16_73_rcvs_0(N_n_16_72_state.msgSpecs[i].transferFunction(m))
                         }
                     }
                     return
                 }
             
-                            throw new Error('Node "n_16_83", inlet "0", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_16_72", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
-let N_n_16_84_outs_0 = 0
-function N_n_16_84_rcvs_0(m) {
+let N_n_16_73_outs_0 = 0
+function N_n_16_73_rcvs_0(m) {
                             
             if (
                 G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])
@@ -7254,19 +6988,283 @@ function N_n_16_84_rcvs_0(m) {
             ) {
                 switch (G_msg_getLength(m)) {
                     case 2:
-                        NT_line_t_setNextDuration(N_n_16_84_state, G_msg_readFloatToken(m, 1))
+                        NT_line_t_setNextDuration(N_n_16_73_state, G_msg_readFloatToken(m, 1))
                     case 1:
-                        NT_line_t_setNewLine(N_n_16_84_state, G_msg_readFloatToken(m, 0))
+                        NT_line_t_setNewLine(N_n_16_73_state, G_msg_readFloatToken(m, 0))
                 }
                 return
     
             } else if (G_actionUtils_isAction(m, 'stop')) {
-                NT_line_t_stop(N_n_16_84_state)
+                NT_line_t_stop(N_n_16_73_state)
                 return
     
             }
         
-                            throw new Error('Node "n_16_84", inlet "0", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_16_73", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_74_rcvs_0(m) {
+                            
+                if (
+                    G_msg_isStringToken(m, 0) 
+                    && G_msg_readStringToken(m, 0) === 'set'
+                ) {
+                    const outTemplate = []
+                    for (let i = 1; i < G_msg_getLength(m); i++) {
+                        if (G_msg_isFloatToken(m, i)) {
+                            outTemplate.push(G_msg_FLOAT_TOKEN)
+                        } else {
+                            outTemplate.push(G_msg_STRING_TOKEN)
+                            outTemplate.push(G_msg_readStringToken(m, i).length)
+                        }
+                    }
+
+                    const outMessage = G_msg_create(outTemplate)
+                    for (let i = 1; i < G_msg_getLength(m); i++) {
+                        if (G_msg_isFloatToken(m, i)) {
+                            G_msg_writeFloatToken(
+                                outMessage, i - 1, G_msg_readFloatToken(m, i)
+                            )
+                        } else {
+                            G_msg_writeStringToken(
+                                outMessage, i - 1, G_msg_readStringToken(m, i)
+                            )
+                        }
+                    }
+
+                    N_n_16_74_state.msgSpecs.splice(0, N_n_16_74_state.msgSpecs.length - 1)
+                    N_n_16_74_state.msgSpecs[0] = {
+                        transferFunction: function (m) {
+                            return N_n_16_74_state.msgSpecs[0].outMessage
+                        },
+                        outTemplate: outTemplate,
+                        outMessage: outMessage,
+                        send: "",
+                        hasSend: false,
+                    }
+                    return
+    
+                } else {
+                    for (let i = 0; i < N_n_16_74_state.msgSpecs.length; i++) {
+                        if (N_n_16_74_state.msgSpecs[i].hasSend) {
+                            G_msgBuses_publish(N_n_16_74_state.msgSpecs[i].send, N_n_16_74_state.msgSpecs[i].transferFunction(m))
+                        } else {
+                            N_n_16_75_rcvs_0(N_n_16_74_state.msgSpecs[i].transferFunction(m))
+                        }
+                    }
+                    return
+                }
+            
+                            throw new Error('Node "n_16_74", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+let N_n_16_75_outs_0 = 0
+function N_n_16_75_rcvs_0(m) {
+                            
+            if (
+                G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])
+                || G_msg_isMatching(m, [G_msg_FLOAT_TOKEN, G_msg_FLOAT_TOKEN])
+            ) {
+                switch (G_msg_getLength(m)) {
+                    case 2:
+                        NT_line_t_setNextDuration(N_n_16_75_state, G_msg_readFloatToken(m, 1))
+                    case 1:
+                        NT_line_t_setNewLine(N_n_16_75_state, G_msg_readFloatToken(m, 0))
+                }
+                return
+    
+            } else if (G_actionUtils_isAction(m, 'stop')) {
+                NT_line_t_stop(N_n_16_75_state)
+                return
+    
+            }
+        
+                            throw new Error('Node "n_16_75", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_52_rcvs_0(m) {
+                            
+                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
+                        NT_sub_setLeft(N_n_16_52_state, G_msg_readFloatToken(m, 0))
+                        N_n_16_53_rcvs_0(G_msg_floats([N_n_16_52_state.leftOp - N_n_16_52_state.rightOp]))
+                        return
+                    
+                    } else if (G_bangUtils_isBang(m)) {
+                        N_n_16_53_rcvs_0(G_msg_floats([N_n_16_52_state.leftOp - N_n_16_52_state.rightOp]))
+                        return
+                    }
+                
+                            throw new Error('Node "n_16_52", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_53_rcvs_0(m) {
+                            
+                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
+                        NT_mul_setLeft(N_n_16_53_state, G_msg_readFloatToken(m, 0))
+                        N_n_16_76_rcvs_0(G_msg_floats([N_n_16_53_state.leftOp * N_n_16_53_state.rightOp]))
+                        return
+                    
+                    } else if (G_bangUtils_isBang(m)) {
+                        N_n_16_76_rcvs_0(G_msg_floats([N_n_16_53_state.leftOp * N_n_16_53_state.rightOp]))
+                        return
+                    }
+                
+                            throw new Error('Node "n_16_53", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_76_rcvs_0(m) {
+                            
+                if (
+                    G_msg_isStringToken(m, 0) 
+                    && G_msg_readStringToken(m, 0) === 'set'
+                ) {
+                    const outTemplate = []
+                    for (let i = 1; i < G_msg_getLength(m); i++) {
+                        if (G_msg_isFloatToken(m, i)) {
+                            outTemplate.push(G_msg_FLOAT_TOKEN)
+                        } else {
+                            outTemplate.push(G_msg_STRING_TOKEN)
+                            outTemplate.push(G_msg_readStringToken(m, i).length)
+                        }
+                    }
+
+                    const outMessage = G_msg_create(outTemplate)
+                    for (let i = 1; i < G_msg_getLength(m); i++) {
+                        if (G_msg_isFloatToken(m, i)) {
+                            G_msg_writeFloatToken(
+                                outMessage, i - 1, G_msg_readFloatToken(m, i)
+                            )
+                        } else {
+                            G_msg_writeStringToken(
+                                outMessage, i - 1, G_msg_readStringToken(m, i)
+                            )
+                        }
+                    }
+
+                    N_n_16_76_state.msgSpecs.splice(0, N_n_16_76_state.msgSpecs.length - 1)
+                    N_n_16_76_state.msgSpecs[0] = {
+                        transferFunction: function (m) {
+                            return N_n_16_76_state.msgSpecs[0].outMessage
+                        },
+                        outTemplate: outTemplate,
+                        outMessage: outMessage,
+                        send: "",
+                        hasSend: false,
+                    }
+                    return
+    
+                } else {
+                    for (let i = 0; i < N_n_16_76_state.msgSpecs.length; i++) {
+                        if (N_n_16_76_state.msgSpecs[i].hasSend) {
+                            G_msgBuses_publish(N_n_16_76_state.msgSpecs[i].send, N_n_16_76_state.msgSpecs[i].transferFunction(m))
+                        } else {
+                            N_n_16_77_rcvs_0(N_n_16_76_state.msgSpecs[i].transferFunction(m))
+                        }
+                    }
+                    return
+                }
+            
+                            throw new Error('Node "n_16_76", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+let N_n_16_77_outs_0 = 0
+function N_n_16_77_rcvs_0(m) {
+                            
+            if (
+                G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])
+                || G_msg_isMatching(m, [G_msg_FLOAT_TOKEN, G_msg_FLOAT_TOKEN])
+            ) {
+                switch (G_msg_getLength(m)) {
+                    case 2:
+                        NT_line_t_setNextDuration(N_n_16_77_state, G_msg_readFloatToken(m, 1))
+                    case 1:
+                        NT_line_t_setNewLine(N_n_16_77_state, G_msg_readFloatToken(m, 0))
+                }
+                return
+    
+            } else if (G_actionUtils_isAction(m, 'stop')) {
+                NT_line_t_stop(N_n_16_77_state)
+                return
+    
+            }
+        
+                            throw new Error('Node "n_16_77", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_16_78_rcvs_0(m) {
+                            
+                if (
+                    G_msg_isStringToken(m, 0) 
+                    && G_msg_readStringToken(m, 0) === 'set'
+                ) {
+                    const outTemplate = []
+                    for (let i = 1; i < G_msg_getLength(m); i++) {
+                        if (G_msg_isFloatToken(m, i)) {
+                            outTemplate.push(G_msg_FLOAT_TOKEN)
+                        } else {
+                            outTemplate.push(G_msg_STRING_TOKEN)
+                            outTemplate.push(G_msg_readStringToken(m, i).length)
+                        }
+                    }
+
+                    const outMessage = G_msg_create(outTemplate)
+                    for (let i = 1; i < G_msg_getLength(m); i++) {
+                        if (G_msg_isFloatToken(m, i)) {
+                            G_msg_writeFloatToken(
+                                outMessage, i - 1, G_msg_readFloatToken(m, i)
+                            )
+                        } else {
+                            G_msg_writeStringToken(
+                                outMessage, i - 1, G_msg_readStringToken(m, i)
+                            )
+                        }
+                    }
+
+                    N_n_16_78_state.msgSpecs.splice(0, N_n_16_78_state.msgSpecs.length - 1)
+                    N_n_16_78_state.msgSpecs[0] = {
+                        transferFunction: function (m) {
+                            return N_n_16_78_state.msgSpecs[0].outMessage
+                        },
+                        outTemplate: outTemplate,
+                        outMessage: outMessage,
+                        send: "",
+                        hasSend: false,
+                    }
+                    return
+    
+                } else {
+                    for (let i = 0; i < N_n_16_78_state.msgSpecs.length; i++) {
+                        if (N_n_16_78_state.msgSpecs[i].hasSend) {
+                            G_msgBuses_publish(N_n_16_78_state.msgSpecs[i].send, N_n_16_78_state.msgSpecs[i].transferFunction(m))
+                        } else {
+                            N_n_16_79_rcvs_0(N_n_16_78_state.msgSpecs[i].transferFunction(m))
+                        }
+                    }
+                    return
+                }
+            
+                            throw new Error('Node "n_16_78", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+let N_n_16_79_outs_0 = 0
+function N_n_16_79_rcvs_0(m) {
+                            
+            if (
+                G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])
+                || G_msg_isMatching(m, [G_msg_FLOAT_TOKEN, G_msg_FLOAT_TOKEN])
+            ) {
+                switch (G_msg_getLength(m)) {
+                    case 2:
+                        NT_line_t_setNextDuration(N_n_16_79_state, G_msg_readFloatToken(m, 1))
+                    case 1:
+                        NT_line_t_setNewLine(N_n_16_79_state, G_msg_readFloatToken(m, 0))
+                }
+                return
+    
+            } else if (G_actionUtils_isAction(m, 'stop')) {
+                NT_line_t_stop(N_n_16_79_state)
+                return
+    
+            }
+        
+                            throw new Error('Node "n_16_79", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
 
@@ -7467,7 +7465,7 @@ let N_n_0_45_outs_0 = 0
 
 
 function N_n_0_0_snds_0(m) {
-                        N_n_16_58_rcvs_0(m)
+                        N_n_16_55_rcvs_0(m)
 N_n_ioSnd_n_0_0_0_rcvs_0(m)
                     }
 function N_n_0_1_snds_0(m) {
@@ -7610,13 +7608,13 @@ N_n_9_70_rcvs_0(m)
                     }
 function N_n_16_3_snds_0(m) {
                         N_n_16_2_rcvs_0(m)
-N_n_16_15_rcvs_0(m)
-N_n_16_90_rcvs_0(m)
+N_n_16_14_rcvs_0(m)
+N_n_16_85_rcvs_0(m)
                     }
-function N_n_16_35_snds_0(m) {
-                        N_n_16_34_rcvs_0(m)
-N_n_16_45_rcvs_0(m)
-N_n_16_89_rcvs_0(m)
+function N_n_16_33_snds_0(m) {
+                        N_n_16_32_rcvs_0(m)
+N_n_16_43_rcvs_0(m)
+N_n_16_84_rcvs_0(m)
                     }
 
         function COLD_0(m) {
@@ -7706,13 +7704,13 @@ const IO_snd_n_0_17_0 = (m) => {exports.io.messageSenders['n_0_17']['0'](m)}
 const IO_snd_n_0_18_0 = (m) => {exports.io.messageSenders['n_0_18']['0'](m)}
 
         const exports = {
-            metadata: {"libVersion":"0.2.1","customMetadata":{"pdNodes":{},"graph":{"n_0_3":{"id":"n_0_3","type":"send","args":{"busName":"VX"},"sources":{"0":[{"nodeId":"n_ioRcv_n_0_3_0","portletId":"0"}]},"sinks":{},"inlets":{"0":{"type":"message","id":"0"},"1":{"type":"message","id":"1"}},"outlets":{}},"n_0_4":{"id":"n_0_4","type":"send","args":{"busName":"VY"},"sources":{"0":[{"nodeId":"n_ioRcv_n_0_4_0","portletId":"0"}]},"sinks":{},"inlets":{"0":{"type":"message","id":"0"},"1":{"type":"message","id":"1"}},"outlets":{}},"n_0_5":{"id":"n_0_5","type":"send","args":{"busName":"AX"},"sources":{"0":[{"nodeId":"n_ioRcv_n_0_5_0","portletId":"0"}]},"sinks":{},"inlets":{"0":{"type":"message","id":"0"},"1":{"type":"message","id":"1"}},"outlets":{}},"n_0_6":{"id":"n_0_6","type":"send","args":{"busName":"AY"},"sources":{"0":[{"nodeId":"n_ioRcv_n_0_6_0","portletId":"0"}]},"sinks":{},"inlets":{"0":{"type":"message","id":"0"},"1":{"type":"message","id":"1"}},"outlets":{}},"n_0_0":{"id":"n_0_0","type":"receive","args":{"busName":"AX"},"sources":{},"sinks":{"0":[{"nodeId":"n_16_58","portletId":"0"},{"nodeId":"n_ioSnd_n_0_0_0","portletId":"0"}]},"inlets":{},"outlets":{"0":{"type":"message","id":"0"}},"isPushingMessages":true},"n_0_1":{"id":"n_0_1","type":"receive","args":{"busName":"AY"},"sources":{},"sinks":{"0":[{"nodeId":"n_0_16","portletId":"0"},{"nodeId":"n_ioSnd_n_0_1_0","portletId":"0"}]},"inlets":{},"outlets":{"0":{"type":"message","id":"0"}},"isPushingMessages":true},"n_0_2":{"id":"n_0_2","type":"receive","args":{"busName":"VX"},"sources":{},"sinks":{"0":[{"nodeId":"n_1_8","portletId":"0"},{"nodeId":"n_ioSnd_n_0_2_0","portletId":"0"}]},"inlets":{},"outlets":{"0":{"type":"message","id":"0"}},"isPushingMessages":true},"n_0_9":{"id":"n_0_9","type":"receive","args":{"busName":"VY"},"sources":{},"sinks":{"0":[{"nodeId":"n_0_34","portletId":"0"},{"nodeId":"n_ioSnd_n_0_9_0","portletId":"0"}]},"inlets":{},"outlets":{"0":{"type":"message","id":"0"}},"isPushingMessages":true},"n_0_17":{"id":"n_0_17","type":"receive","args":{"busName":"METRO_1"},"sources":{},"sinks":{"0":[{"nodeId":"n_2_51","portletId":"0"},{"nodeId":"n_ioSnd_n_0_17_0","portletId":"0"}]},"inlets":{},"outlets":{"0":{"type":"message","id":"0"}},"isPushingMessages":true},"n_0_18":{"id":"n_0_18","type":"receive","args":{"busName":"METRO_2"},"sources":{},"sinks":{"0":[{"nodeId":"n_9_51","portletId":"0"},{"nodeId":"n_ioSnd_n_0_18_0","portletId":"0"}]},"inlets":{},"outlets":{"0":{"type":"message","id":"0"}},"isPushingMessages":true}},"pdGui":[]},"settings":{"audio":{"channelCount":{"in":2,"out":2},"bitDepth":64,"sampleRate":0,"blockSize":0},"io":{"messageReceivers":{"n_0_3":["0"],"n_0_4":["0"],"n_0_5":["0"],"n_0_6":["0"]},"messageSenders":{"n_0_0":["0"],"n_0_1":["0"],"n_0_2":["0"],"n_0_9":["0"],"n_0_17":["0"],"n_0_18":["0"]}}},"compilation":{"variableNamesIndex":{"io":{"messageReceivers":{"n_0_3":{"0":"IO_rcv_n_0_3_0"},"n_0_4":{"0":"IO_rcv_n_0_4_0"},"n_0_5":{"0":"IO_rcv_n_0_5_0"},"n_0_6":{"0":"IO_rcv_n_0_6_0"}},"messageSenders":{"n_0_0":{"0":"IO_snd_n_0_0_0"},"n_0_1":{"0":"IO_snd_n_0_1_0"},"n_0_2":{"0":"IO_snd_n_0_2_0"},"n_0_9":{"0":"IO_snd_n_0_9_0"},"n_0_17":{"0":"IO_snd_n_0_17_0"},"n_0_18":{"0":"IO_snd_n_0_18_0"}}},"globals":{"commons":{"getArray":"G_commons_getArray","setArray":"G_commons_setArray"}}}}},
+            metadata: {"libVersion":"0.2.1","customMetadata":{"pdNodes":{},"graph":{"n_0_3":{"id":"n_0_3","type":"send","args":{"busName":"VX"},"sources":{"0":[{"nodeId":"n_ioRcv_n_0_3_0","portletId":"0"}]},"sinks":{},"inlets":{"0":{"type":"message","id":"0"},"1":{"type":"message","id":"1"}},"outlets":{}},"n_0_4":{"id":"n_0_4","type":"send","args":{"busName":"VY"},"sources":{"0":[{"nodeId":"n_ioRcv_n_0_4_0","portletId":"0"}]},"sinks":{},"inlets":{"0":{"type":"message","id":"0"},"1":{"type":"message","id":"1"}},"outlets":{}},"n_0_5":{"id":"n_0_5","type":"send","args":{"busName":"AX"},"sources":{"0":[{"nodeId":"n_ioRcv_n_0_5_0","portletId":"0"}]},"sinks":{},"inlets":{"0":{"type":"message","id":"0"},"1":{"type":"message","id":"1"}},"outlets":{}},"n_0_6":{"id":"n_0_6","type":"send","args":{"busName":"AY"},"sources":{"0":[{"nodeId":"n_ioRcv_n_0_6_0","portletId":"0"}]},"sinks":{},"inlets":{"0":{"type":"message","id":"0"},"1":{"type":"message","id":"1"}},"outlets":{}},"n_0_0":{"id":"n_0_0","type":"receive","args":{"busName":"AX"},"sources":{},"sinks":{"0":[{"nodeId":"n_16_55","portletId":"0"},{"nodeId":"n_ioSnd_n_0_0_0","portletId":"0"}]},"inlets":{},"outlets":{"0":{"type":"message","id":"0"}},"isPushingMessages":true},"n_0_1":{"id":"n_0_1","type":"receive","args":{"busName":"AY"},"sources":{},"sinks":{"0":[{"nodeId":"n_0_16","portletId":"0"},{"nodeId":"n_ioSnd_n_0_1_0","portletId":"0"}]},"inlets":{},"outlets":{"0":{"type":"message","id":"0"}},"isPushingMessages":true},"n_0_2":{"id":"n_0_2","type":"receive","args":{"busName":"VX"},"sources":{},"sinks":{"0":[{"nodeId":"n_1_8","portletId":"0"},{"nodeId":"n_ioSnd_n_0_2_0","portletId":"0"}]},"inlets":{},"outlets":{"0":{"type":"message","id":"0"}},"isPushingMessages":true},"n_0_9":{"id":"n_0_9","type":"receive","args":{"busName":"VY"},"sources":{},"sinks":{"0":[{"nodeId":"n_0_34","portletId":"0"},{"nodeId":"n_ioSnd_n_0_9_0","portletId":"0"}]},"inlets":{},"outlets":{"0":{"type":"message","id":"0"}},"isPushingMessages":true},"n_0_17":{"id":"n_0_17","type":"receive","args":{"busName":"METRO_1"},"sources":{},"sinks":{"0":[{"nodeId":"n_2_51","portletId":"0"},{"nodeId":"n_ioSnd_n_0_17_0","portletId":"0"}]},"inlets":{},"outlets":{"0":{"type":"message","id":"0"}},"isPushingMessages":true},"n_0_18":{"id":"n_0_18","type":"receive","args":{"busName":"METRO_2"},"sources":{},"sinks":{"0":[{"nodeId":"n_9_51","portletId":"0"},{"nodeId":"n_ioSnd_n_0_18_0","portletId":"0"}]},"inlets":{},"outlets":{"0":{"type":"message","id":"0"}},"isPushingMessages":true}},"pdGui":[]},"settings":{"audio":{"channelCount":{"in":2,"out":2},"bitDepth":64,"sampleRate":0,"blockSize":0},"io":{"messageReceivers":{"n_0_3":["0"],"n_0_4":["0"],"n_0_5":["0"],"n_0_6":["0"]},"messageSenders":{"n_0_0":["0"],"n_0_1":["0"],"n_0_2":["0"],"n_0_9":["0"],"n_0_17":["0"],"n_0_18":["0"]}}},"compilation":{"variableNamesIndex":{"io":{"messageReceivers":{"n_0_3":{"0":"IO_rcv_n_0_3_0"},"n_0_4":{"0":"IO_rcv_n_0_4_0"},"n_0_5":{"0":"IO_rcv_n_0_5_0"},"n_0_6":{"0":"IO_rcv_n_0_6_0"}},"messageSenders":{"n_0_0":{"0":"IO_snd_n_0_0_0"},"n_0_1":{"0":"IO_snd_n_0_1_0"},"n_0_2":{"0":"IO_snd_n_0_2_0"},"n_0_9":{"0":"IO_snd_n_0_9_0"},"n_0_17":{"0":"IO_snd_n_0_17_0"},"n_0_18":{"0":"IO_snd_n_0_18_0"}}},"globals":{"commons":{"getArray":"G_commons_getArray","setArray":"G_commons_setArray"}}}}},
             initialize: (sampleRate, blockSize) => {
                 exports.metadata.settings.audio.sampleRate = sampleRate
                 exports.metadata.settings.audio.blockSize = blockSize
-                console.log(exports.io.messageReceivers)
                 SAMPLE_RATE = sampleRate
                 BLOCK_SIZE = blockSize
+                console.log("receivers: ", exports.io.messageReceivers);
 
                 
             G_msgBuses_subscribe("AX", N_n_0_0_snds_0)
@@ -8867,11 +8865,11 @@ G_commons_waitFrame(0, () => N_n_9_60_rcvs_0(G_bangUtils_bang()))
 
             NT_float_setValue(N_n_9_96_state, 72)
         
-G_commons_waitFrame(0, () => N_n_16_65_rcvs_0(G_bangUtils_bang()))
+G_commons_waitFrame(0, () => N_n_16_92_rcvs_0(G_bangUtils_bang()))
 
 
 
-            NT_float_setValue(N_n_16_92_state, 1)
+            NT_float_setValue(N_n_16_87_state, 1)
         
 
             N_n_16_3_state.snd0 = N_n_16_3_snds_0
@@ -8894,12 +8892,12 @@ G_commons_waitFrame(0, () => N_n_16_65_rcvs_0(G_bangUtils_bang()))
         
 
 
-            NT_mul_setLeft(N_n_16_14_state, 0)
-            NT_mul_setRight(N_n_16_14_state, 0.5)
+            NT_mul_setLeft(N_n_16_13_state, 0)
+            NT_mul_setRight(N_n_16_13_state, 0.5)
         
 
 
-            N_n_16_85_state.msgSpecs = [
+            N_n_16_80_state.msgSpecs = [
                 
                     {
                         transferFunction: function (inMessage) {
@@ -8908,29 +8906,29 @@ G_commons_waitFrame(0, () => N_n_16_65_rcvs_0(G_bangUtils_bang()))
         
         let stringMem = []
     
-N_n_16_85_state.msgSpecs[0].outTemplate = []
+N_n_16_80_state.msgSpecs[0].outTemplate = []
 
-                N_n_16_85_state.msgSpecs[0].outTemplate.push(G_msg_FLOAT_TOKEN)
+                N_n_16_80_state.msgSpecs[0].outTemplate.push(G_msg_FLOAT_TOKEN)
             
 
-                N_n_16_85_state.msgSpecs[0].outTemplate.push(G_msg_getTokenType(inMessage, 2))
+                N_n_16_80_state.msgSpecs[0].outTemplate.push(G_msg_getTokenType(inMessage, 2))
                 if (G_msg_isStringToken(inMessage, 2)) {
                     stringMem[0] = G_msg_readStringToken(inMessage, 2)
-                    N_n_16_85_state.msgSpecs[0].outTemplate.push(stringMem[0].length)
+                    N_n_16_80_state.msgSpecs[0].outTemplate.push(stringMem[0].length)
                 }
             
-N_n_16_85_state.msgSpecs[0].outMessage = G_msg_create(N_n_16_85_state.msgSpecs[0].outTemplate)
+N_n_16_80_state.msgSpecs[0].outMessage = G_msg_create(N_n_16_80_state.msgSpecs[0].outTemplate)
 
-                G_msg_writeFloatToken(N_n_16_85_state.msgSpecs[0].outMessage, 0, 1)
+                G_msg_writeFloatToken(N_n_16_80_state.msgSpecs[0].outMessage, 0, 1)
             
 
                 if (G_msg_isFloatToken(inMessage, 2)) {
-                    G_msg_writeFloatToken(N_n_16_85_state.msgSpecs[0].outMessage, 1, G_msg_readFloatToken(inMessage, 2))
+                    G_msg_writeFloatToken(N_n_16_80_state.msgSpecs[0].outMessage, 1, G_msg_readFloatToken(inMessage, 2))
                 } else if (G_msg_isStringToken(inMessage, 2)) {
-                    G_msg_writeStringToken(N_n_16_85_state.msgSpecs[0].outMessage, 1, stringMem[0])
+                    G_msg_writeStringToken(N_n_16_80_state.msgSpecs[0].outMessage, 1, stringMem[0])
                 }
             
-                            return N_n_16_85_state.msgSpecs[0].outMessage
+                            return N_n_16_80_state.msgSpecs[0].outMessage
                         },
                         outTemplate: [],
                         outMessage: G_msg_EMPTY_MESSAGE,
@@ -8945,43 +8943,43 @@ N_n_16_85_state.msgSpecs[0].outMessage = G_msg_create(N_n_16_85_state.msgSpecs[0
         
         let stringMem = []
     
-N_n_16_85_state.msgSpecs[1].outTemplate = []
+N_n_16_80_state.msgSpecs[1].outTemplate = []
 
-                N_n_16_85_state.msgSpecs[1].outTemplate.push(G_msg_FLOAT_TOKEN)
+                N_n_16_80_state.msgSpecs[1].outTemplate.push(G_msg_FLOAT_TOKEN)
             
 
-                N_n_16_85_state.msgSpecs[1].outTemplate.push(G_msg_getTokenType(inMessage, 2))
+                N_n_16_80_state.msgSpecs[1].outTemplate.push(G_msg_getTokenType(inMessage, 2))
                 if (G_msg_isStringToken(inMessage, 2)) {
                     stringMem[0] = G_msg_readStringToken(inMessage, 2)
-                    N_n_16_85_state.msgSpecs[1].outTemplate.push(stringMem[0].length)
+                    N_n_16_80_state.msgSpecs[1].outTemplate.push(stringMem[0].length)
                 }
             
 
-                N_n_16_85_state.msgSpecs[1].outTemplate.push(G_msg_getTokenType(inMessage, 1))
+                N_n_16_80_state.msgSpecs[1].outTemplate.push(G_msg_getTokenType(inMessage, 1))
                 if (G_msg_isStringToken(inMessage, 1)) {
                     stringMem[1] = G_msg_readStringToken(inMessage, 1)
-                    N_n_16_85_state.msgSpecs[1].outTemplate.push(stringMem[1].length)
+                    N_n_16_80_state.msgSpecs[1].outTemplate.push(stringMem[1].length)
                 }
             
-N_n_16_85_state.msgSpecs[1].outMessage = G_msg_create(N_n_16_85_state.msgSpecs[1].outTemplate)
+N_n_16_80_state.msgSpecs[1].outMessage = G_msg_create(N_n_16_80_state.msgSpecs[1].outTemplate)
 
-                G_msg_writeFloatToken(N_n_16_85_state.msgSpecs[1].outMessage, 0, 0)
+                G_msg_writeFloatToken(N_n_16_80_state.msgSpecs[1].outMessage, 0, 0)
             
 
                 if (G_msg_isFloatToken(inMessage, 2)) {
-                    G_msg_writeFloatToken(N_n_16_85_state.msgSpecs[1].outMessage, 1, G_msg_readFloatToken(inMessage, 2))
+                    G_msg_writeFloatToken(N_n_16_80_state.msgSpecs[1].outMessage, 1, G_msg_readFloatToken(inMessage, 2))
                 } else if (G_msg_isStringToken(inMessage, 2)) {
-                    G_msg_writeStringToken(N_n_16_85_state.msgSpecs[1].outMessage, 1, stringMem[0])
+                    G_msg_writeStringToken(N_n_16_80_state.msgSpecs[1].outMessage, 1, stringMem[0])
                 }
             
 
                 if (G_msg_isFloatToken(inMessage, 1)) {
-                    G_msg_writeFloatToken(N_n_16_85_state.msgSpecs[1].outMessage, 2, G_msg_readFloatToken(inMessage, 1))
+                    G_msg_writeFloatToken(N_n_16_80_state.msgSpecs[1].outMessage, 2, G_msg_readFloatToken(inMessage, 1))
                 } else if (G_msg_isStringToken(inMessage, 1)) {
-                    G_msg_writeStringToken(N_n_16_85_state.msgSpecs[1].outMessage, 2, stringMem[1])
+                    G_msg_writeStringToken(N_n_16_80_state.msgSpecs[1].outMessage, 2, stringMem[1])
                 }
             
-                            return N_n_16_85_state.msgSpecs[1].outMessage
+                            return N_n_16_80_state.msgSpecs[1].outMessage
                         },
                         outTemplate: [],
                         outMessage: G_msg_EMPTY_MESSAGE,
@@ -8994,36 +8992,20 @@ N_n_16_85_state.msgSpecs[1].outMessage = G_msg_create(N_n_16_85_state.msgSpecs[1
         
 
 
-            NT_mul_setLeft(N_n_16_17_state, 0)
-            NT_mul_setRight(N_n_16_17_state, 1)
+            NT_mul_setLeft(N_n_16_16_state, 0)
+            NT_mul_setRight(N_n_16_16_state, 1)
         
 
             NT_mul_setLeft(N_n_16_11_state, 0)
             NT_mul_setRight(N_n_16_11_state, 2)
         
 
-            NT_float_setValue(N_n_16_90_state, 1)
+            NT_float_setValue(N_n_16_85_state, 1)
         
 
 
-            NT_float_setValue(N_n_16_93_state, 0)
+            NT_float_setValue(N_n_16_89_state, 0)
         
-
-
-
-
-            NT_mul_setLeft(N_n_16_13_state, 0)
-            NT_mul_setRight(N_n_16_13_state, 70)
-        
-
-            NT_add_setLeft(N_n_16_4_state, 0)
-            NT_add_setRight(N_n_16_4_state, 60)
-        
-
-            N_n_16_66_state.floatInputs.set(0, 0)
-            
-        
-
 
 
             NT_mul_setLeft(N_n_16_6_state, 0)
@@ -9031,306 +9013,33 @@ N_n_16_85_state.msgSpecs[1].outMessage = G_msg_create(N_n_16_85_state.msgSpecs[1
         
 
 
-            NT_add_setLeft(N_n_16_41_state, 0)
-            NT_add_setRight(N_n_16_41_state, 0)
+            NT_float_setValue(N_n_16_86_state, 1)
         
 
-
-            N_n_16_35_state.snd0 = N_n_16_35_snds_0
-            N_n_16_35_state.sampleRatio = computeUnitInSamples(SAMPLE_RATE, 1, "msec")
-            NT_metro_setRate(N_n_16_35_state, 0)
-            N_n_16_35_state.tickCallback = function () {
-                NT_metro_scheduleNextTick(N_n_16_35_state)
+            N_n_16_33_state.snd0 = N_n_16_33_snds_0
+            N_n_16_33_state.sampleRatio = computeUnitInSamples(SAMPLE_RATE, 1, "msec")
+            NT_metro_setRate(N_n_16_33_state, 0)
+            N_n_16_33_state.tickCallback = function () {
+                NT_metro_scheduleNextTick(N_n_16_33_state)
             }
         
 
 
 
-            NT_sub_setLeft(N_n_16_43_state, 0)
-            NT_sub_setRight(N_n_16_43_state, 0)
+            NT_sub_setLeft(N_n_16_41_state, 0)
+            NT_sub_setRight(N_n_16_41_state, 0)
+        
+
+
+            NT_add_setLeft(N_n_16_39_state, 0)
+            NT_add_setRight(N_n_16_39_state, 0)
         
 
 
             NT_mul_setLeft(N_n_16_42_state, 0)
-            NT_mul_setRight(N_n_16_42_state, 2)
+            NT_mul_setRight(N_n_16_42_state, 0.5)
         
 
-
-            N_n_16_86_state.msgSpecs = [
-                
-                    {
-                        transferFunction: function (inMessage) {
-                            
-        
-        
-        let stringMem = []
-    
-N_n_16_86_state.msgSpecs[0].outTemplate = []
-
-                N_n_16_86_state.msgSpecs[0].outTemplate.push(G_msg_FLOAT_TOKEN)
-            
-
-                N_n_16_86_state.msgSpecs[0].outTemplate.push(G_msg_getTokenType(inMessage, 2))
-                if (G_msg_isStringToken(inMessage, 2)) {
-                    stringMem[0] = G_msg_readStringToken(inMessage, 2)
-                    N_n_16_86_state.msgSpecs[0].outTemplate.push(stringMem[0].length)
-                }
-            
-N_n_16_86_state.msgSpecs[0].outMessage = G_msg_create(N_n_16_86_state.msgSpecs[0].outTemplate)
-
-                G_msg_writeFloatToken(N_n_16_86_state.msgSpecs[0].outMessage, 0, 1)
-            
-
-                if (G_msg_isFloatToken(inMessage, 2)) {
-                    G_msg_writeFloatToken(N_n_16_86_state.msgSpecs[0].outMessage, 1, G_msg_readFloatToken(inMessage, 2))
-                } else if (G_msg_isStringToken(inMessage, 2)) {
-                    G_msg_writeStringToken(N_n_16_86_state.msgSpecs[0].outMessage, 1, stringMem[0])
-                }
-            
-                            return N_n_16_86_state.msgSpecs[0].outMessage
-                        },
-                        outTemplate: [],
-                        outMessage: G_msg_EMPTY_MESSAGE,
-                        send: "",
-                        hasSend: false,
-                    },
-
-                    {
-                        transferFunction: function (inMessage) {
-                            
-        
-        
-        let stringMem = []
-    
-N_n_16_86_state.msgSpecs[1].outTemplate = []
-
-                N_n_16_86_state.msgSpecs[1].outTemplate.push(G_msg_FLOAT_TOKEN)
-            
-
-                N_n_16_86_state.msgSpecs[1].outTemplate.push(G_msg_getTokenType(inMessage, 2))
-                if (G_msg_isStringToken(inMessage, 2)) {
-                    stringMem[0] = G_msg_readStringToken(inMessage, 2)
-                    N_n_16_86_state.msgSpecs[1].outTemplate.push(stringMem[0].length)
-                }
-            
-
-                N_n_16_86_state.msgSpecs[1].outTemplate.push(G_msg_getTokenType(inMessage, 1))
-                if (G_msg_isStringToken(inMessage, 1)) {
-                    stringMem[1] = G_msg_readStringToken(inMessage, 1)
-                    N_n_16_86_state.msgSpecs[1].outTemplate.push(stringMem[1].length)
-                }
-            
-N_n_16_86_state.msgSpecs[1].outMessage = G_msg_create(N_n_16_86_state.msgSpecs[1].outTemplate)
-
-                G_msg_writeFloatToken(N_n_16_86_state.msgSpecs[1].outMessage, 0, 0)
-            
-
-                if (G_msg_isFloatToken(inMessage, 2)) {
-                    G_msg_writeFloatToken(N_n_16_86_state.msgSpecs[1].outMessage, 1, G_msg_readFloatToken(inMessage, 2))
-                } else if (G_msg_isStringToken(inMessage, 2)) {
-                    G_msg_writeStringToken(N_n_16_86_state.msgSpecs[1].outMessage, 1, stringMem[0])
-                }
-            
-
-                if (G_msg_isFloatToken(inMessage, 1)) {
-                    G_msg_writeFloatToken(N_n_16_86_state.msgSpecs[1].outMessage, 2, G_msg_readFloatToken(inMessage, 1))
-                } else if (G_msg_isStringToken(inMessage, 1)) {
-                    G_msg_writeStringToken(N_n_16_86_state.msgSpecs[1].outMessage, 2, stringMem[1])
-                }
-            
-                            return N_n_16_86_state.msgSpecs[1].outMessage
-                        },
-                        outTemplate: [],
-                        outMessage: G_msg_EMPTY_MESSAGE,
-                        send: "",
-                        hasSend: false,
-                    },
-            ]
-
-            
-        
-
-
-            NT_float_setValue(N_n_16_89_state, 1)
-        
-
-
-            NT_mul_setLeft(N_n_16_44_state, 0)
-            NT_mul_setRight(N_n_16_44_state, 0.5)
-        
-
-            NT_mul_setLeft(N_n_16_47_state, 0)
-            NT_mul_setRight(N_n_16_47_state, 1)
-        
-
-            NT_mul_setLeft(N_n_16_37_state, 0)
-            NT_mul_setRight(N_n_16_37_state, 1)
-        
-
-            NT_float_setValue(N_n_16_94_state, 0)
-        
-
-
-
-            NT_float_setValue(N_n_16_91_state, 1)
-        
-
-            NT_float_setValue(N_n_16_88_state, 0)
-        
-
-
-            G_msgBuses_subscribe("Ax", N_n_16_61_rcvs_0)
-        
-
-
-            G_msgBuses_subscribe("Ay", N_n_16_63_rcvs_0)
-        
-
-
-
-            G_msgBuses_subscribe("Ay_1", N_n_16_70_rcvs_0)
-        
-
-
-            NT_sub_setLeft(N_n_16_18_state, 0)
-            NT_sub_setRight(N_n_16_18_state, 1)
-        
-
-            NT_mul_setLeft(N_n_16_19_state, 0)
-            NT_mul_setRight(N_n_16_19_state, -1)
-        
-
-            NT_mul_setLeft(N_n_16_21_state, 0)
-            NT_mul_setRight(N_n_16_21_state, 0.99)
-        
-
-            NT_add_setLeft(N_n_16_22_state, 0)
-            NT_add_setRight(N_n_16_22_state, 0.01)
-        
-
-            NT_sub_setLeft(N_n_16_48_state, 0)
-            NT_sub_setRight(N_n_16_48_state, 1)
-        
-
-            NT_mul_setLeft(N_n_16_49_state, 0)
-            NT_mul_setRight(N_n_16_49_state, -1)
-        
-
-            NT_mul_setLeft(N_n_16_50_state, 0)
-            NT_mul_setRight(N_n_16_50_state, 0.99)
-        
-
-            NT_add_setLeft(N_n_16_51_state, 0)
-            NT_add_setRight(N_n_16_51_state, 0.01)
-        
-
-            G_msgBuses_subscribe("Ay_2", N_n_16_72_rcvs_0)
-        
-
-
-            NT_sub_setLeft(N_n_16_26_state, 0)
-            NT_sub_setRight(N_n_16_26_state, 1)
-        
-
-            NT_mul_setLeft(N_n_16_27_state, 0)
-            NT_mul_setRight(N_n_16_27_state, -1)
-        
-
-            N_n_16_77_state.msgSpecs = [
-                
-                    {
-                        transferFunction: function (inMessage) {
-                            
-        
-        
-        let stringMem = []
-    
-N_n_16_77_state.msgSpecs[0].outTemplate = []
-
-                N_n_16_77_state.msgSpecs[0].outTemplate.push(G_msg_getTokenType(inMessage, 0))
-                if (G_msg_isStringToken(inMessage, 0)) {
-                    stringMem[0] = G_msg_readStringToken(inMessage, 0)
-                    N_n_16_77_state.msgSpecs[0].outTemplate.push(stringMem[0].length)
-                }
-            
-
-                N_n_16_77_state.msgSpecs[0].outTemplate.push(G_msg_FLOAT_TOKEN)
-            
-N_n_16_77_state.msgSpecs[0].outMessage = G_msg_create(N_n_16_77_state.msgSpecs[0].outTemplate)
-
-                if (G_msg_isFloatToken(inMessage, 0)) {
-                    G_msg_writeFloatToken(N_n_16_77_state.msgSpecs[0].outMessage, 0, G_msg_readFloatToken(inMessage, 0))
-                } else if (G_msg_isStringToken(inMessage, 0)) {
-                    G_msg_writeStringToken(N_n_16_77_state.msgSpecs[0].outMessage, 0, stringMem[0])
-                }
-            
-
-                G_msg_writeFloatToken(N_n_16_77_state.msgSpecs[0].outMessage, 1, 100)
-            
-                            return N_n_16_77_state.msgSpecs[0].outMessage
-                        },
-                        outTemplate: [],
-                        outMessage: G_msg_EMPTY_MESSAGE,
-                        send: "",
-                        hasSend: false,
-                    },
-            ]
-
-            
-        
-
-
-            N_n_16_79_state.msgSpecs = [
-                
-                    {
-                        transferFunction: function (inMessage) {
-                            
-        
-        
-        let stringMem = []
-    
-N_n_16_79_state.msgSpecs[0].outTemplate = []
-
-                N_n_16_79_state.msgSpecs[0].outTemplate.push(G_msg_getTokenType(inMessage, 0))
-                if (G_msg_isStringToken(inMessage, 0)) {
-                    stringMem[0] = G_msg_readStringToken(inMessage, 0)
-                    N_n_16_79_state.msgSpecs[0].outTemplate.push(stringMem[0].length)
-                }
-            
-
-                N_n_16_79_state.msgSpecs[0].outTemplate.push(G_msg_FLOAT_TOKEN)
-            
-N_n_16_79_state.msgSpecs[0].outMessage = G_msg_create(N_n_16_79_state.msgSpecs[0].outTemplate)
-
-                if (G_msg_isFloatToken(inMessage, 0)) {
-                    G_msg_writeFloatToken(N_n_16_79_state.msgSpecs[0].outMessage, 0, G_msg_readFloatToken(inMessage, 0))
-                } else if (G_msg_isStringToken(inMessage, 0)) {
-                    G_msg_writeStringToken(N_n_16_79_state.msgSpecs[0].outMessage, 0, stringMem[0])
-                }
-            
-
-                G_msg_writeFloatToken(N_n_16_79_state.msgSpecs[0].outMessage, 1, 100)
-            
-                            return N_n_16_79_state.msgSpecs[0].outMessage
-                        },
-                        outTemplate: [],
-                        outMessage: G_msg_EMPTY_MESSAGE,
-                        send: "",
-                        hasSend: false,
-                    },
-            ]
-
-            
-        
-
-
-            NT_sub_setLeft(N_n_16_54_state, 0)
-            NT_sub_setRight(N_n_16_54_state, 1)
-        
-
-            NT_mul_setLeft(N_n_16_55_state, 0)
-            NT_mul_setRight(N_n_16_55_state, -1)
-        
 
             N_n_16_81_state.msgSpecs = [
                 
@@ -9343,27 +9052,78 @@ N_n_16_79_state.msgSpecs[0].outMessage = G_msg_create(N_n_16_79_state.msgSpecs[0
     
 N_n_16_81_state.msgSpecs[0].outTemplate = []
 
-                N_n_16_81_state.msgSpecs[0].outTemplate.push(G_msg_getTokenType(inMessage, 0))
-                if (G_msg_isStringToken(inMessage, 0)) {
-                    stringMem[0] = G_msg_readStringToken(inMessage, 0)
+                N_n_16_81_state.msgSpecs[0].outTemplate.push(G_msg_FLOAT_TOKEN)
+            
+
+                N_n_16_81_state.msgSpecs[0].outTemplate.push(G_msg_getTokenType(inMessage, 2))
+                if (G_msg_isStringToken(inMessage, 2)) {
+                    stringMem[0] = G_msg_readStringToken(inMessage, 2)
                     N_n_16_81_state.msgSpecs[0].outTemplate.push(stringMem[0].length)
                 }
             
-
-                N_n_16_81_state.msgSpecs[0].outTemplate.push(G_msg_FLOAT_TOKEN)
-            
 N_n_16_81_state.msgSpecs[0].outMessage = G_msg_create(N_n_16_81_state.msgSpecs[0].outTemplate)
 
-                if (G_msg_isFloatToken(inMessage, 0)) {
-                    G_msg_writeFloatToken(N_n_16_81_state.msgSpecs[0].outMessage, 0, G_msg_readFloatToken(inMessage, 0))
-                } else if (G_msg_isStringToken(inMessage, 0)) {
-                    G_msg_writeStringToken(N_n_16_81_state.msgSpecs[0].outMessage, 0, stringMem[0])
+                G_msg_writeFloatToken(N_n_16_81_state.msgSpecs[0].outMessage, 0, 1)
+            
+
+                if (G_msg_isFloatToken(inMessage, 2)) {
+                    G_msg_writeFloatToken(N_n_16_81_state.msgSpecs[0].outMessage, 1, G_msg_readFloatToken(inMessage, 2))
+                } else if (G_msg_isStringToken(inMessage, 2)) {
+                    G_msg_writeStringToken(N_n_16_81_state.msgSpecs[0].outMessage, 1, stringMem[0])
+                }
+            
+                            return N_n_16_81_state.msgSpecs[0].outMessage
+                        },
+                        outTemplate: [],
+                        outMessage: G_msg_EMPTY_MESSAGE,
+                        send: "",
+                        hasSend: false,
+                    },
+
+                    {
+                        transferFunction: function (inMessage) {
+                            
+        
+        
+        let stringMem = []
+    
+N_n_16_81_state.msgSpecs[1].outTemplate = []
+
+                N_n_16_81_state.msgSpecs[1].outTemplate.push(G_msg_FLOAT_TOKEN)
+            
+
+                N_n_16_81_state.msgSpecs[1].outTemplate.push(G_msg_getTokenType(inMessage, 2))
+                if (G_msg_isStringToken(inMessage, 2)) {
+                    stringMem[0] = G_msg_readStringToken(inMessage, 2)
+                    N_n_16_81_state.msgSpecs[1].outTemplate.push(stringMem[0].length)
                 }
             
 
-                G_msg_writeFloatToken(N_n_16_81_state.msgSpecs[0].outMessage, 1, 100)
+                N_n_16_81_state.msgSpecs[1].outTemplate.push(G_msg_getTokenType(inMessage, 1))
+                if (G_msg_isStringToken(inMessage, 1)) {
+                    stringMem[1] = G_msg_readStringToken(inMessage, 1)
+                    N_n_16_81_state.msgSpecs[1].outTemplate.push(stringMem[1].length)
+                }
             
-                            return N_n_16_81_state.msgSpecs[0].outMessage
+N_n_16_81_state.msgSpecs[1].outMessage = G_msg_create(N_n_16_81_state.msgSpecs[1].outTemplate)
+
+                G_msg_writeFloatToken(N_n_16_81_state.msgSpecs[1].outMessage, 0, 0)
+            
+
+                if (G_msg_isFloatToken(inMessage, 2)) {
+                    G_msg_writeFloatToken(N_n_16_81_state.msgSpecs[1].outMessage, 1, G_msg_readFloatToken(inMessage, 2))
+                } else if (G_msg_isStringToken(inMessage, 2)) {
+                    G_msg_writeStringToken(N_n_16_81_state.msgSpecs[1].outMessage, 1, stringMem[0])
+                }
+            
+
+                if (G_msg_isFloatToken(inMessage, 1)) {
+                    G_msg_writeFloatToken(N_n_16_81_state.msgSpecs[1].outMessage, 2, G_msg_readFloatToken(inMessage, 1))
+                } else if (G_msg_isStringToken(inMessage, 1)) {
+                    G_msg_writeStringToken(N_n_16_81_state.msgSpecs[1].outMessage, 2, stringMem[1])
+                }
+            
+                            return N_n_16_81_state.msgSpecs[1].outMessage
                         },
                         outTemplate: [],
                         outMessage: G_msg_EMPTY_MESSAGE,
@@ -9376,7 +9136,105 @@ N_n_16_81_state.msgSpecs[0].outMessage = G_msg_create(N_n_16_81_state.msgSpecs[0
         
 
 
-            N_n_16_83_state.msgSpecs = [
+            NT_mul_setLeft(N_n_16_45_state, 0)
+            NT_mul_setRight(N_n_16_45_state, 1)
+        
+
+            NT_mul_setLeft(N_n_16_40_state, 0)
+            NT_mul_setRight(N_n_16_40_state, 2)
+        
+
+            NT_float_setValue(N_n_16_84_state, 1)
+        
+
+
+            NT_float_setValue(N_n_16_83_state, 0)
+        
+
+
+            NT_mul_setLeft(N_n_16_35_state, 0)
+            NT_mul_setRight(N_n_16_35_state, 1)
+        
+
+            NT_float_setValue(N_n_16_88_state, 0)
+        
+
+
+
+
+            NT_mul_setLeft(N_n_16_94_state, 0)
+            NT_mul_setRight(N_n_16_94_state, 200)
+        
+
+            NT_add_setLeft(N_n_16_4_state, 0)
+            NT_add_setRight(N_n_16_4_state, 60)
+        
+
+            N_n_16_61_state.floatInputs.set(0, 0)
+            
+        
+
+
+
+
+            G_msgBuses_subscribe("Ax", N_n_16_58_rcvs_0)
+        
+
+
+            G_msgBuses_subscribe("Ay", N_n_16_60_rcvs_0)
+        
+
+
+
+            G_msgBuses_subscribe("Ay_1", N_n_16_65_rcvs_0)
+        
+
+
+            NT_sub_setLeft(N_n_16_17_state, 0)
+            NT_sub_setRight(N_n_16_17_state, 1)
+        
+
+            NT_mul_setLeft(N_n_16_18_state, 0)
+            NT_mul_setRight(N_n_16_18_state, -1)
+        
+
+            NT_mul_setLeft(N_n_16_20_state, 0)
+            NT_mul_setRight(N_n_16_20_state, 0.99)
+        
+
+            NT_add_setLeft(N_n_16_21_state, 0)
+            NT_add_setRight(N_n_16_21_state, 0.01)
+        
+
+            NT_sub_setLeft(N_n_16_46_state, 0)
+            NT_sub_setRight(N_n_16_46_state, 1)
+        
+
+            NT_mul_setLeft(N_n_16_47_state, 0)
+            NT_mul_setRight(N_n_16_47_state, -1)
+        
+
+            NT_mul_setLeft(N_n_16_48_state, 0)
+            NT_mul_setRight(N_n_16_48_state, 0.99)
+        
+
+            NT_add_setLeft(N_n_16_49_state, 0)
+            NT_add_setRight(N_n_16_49_state, 0.01)
+        
+
+            G_msgBuses_subscribe("Ay_2", N_n_16_67_rcvs_0)
+        
+
+
+            NT_sub_setLeft(N_n_16_24_state, 0)
+            NT_sub_setRight(N_n_16_24_state, 1)
+        
+
+            NT_mul_setLeft(N_n_16_25_state, 0)
+            NT_mul_setRight(N_n_16_25_state, -1)
+        
+
+            N_n_16_72_state.msgSpecs = [
                 
                     {
                         transferFunction: function (inMessage) {
@@ -9385,29 +9243,169 @@ N_n_16_81_state.msgSpecs[0].outMessage = G_msg_create(N_n_16_81_state.msgSpecs[0
         
         let stringMem = []
     
-N_n_16_83_state.msgSpecs[0].outTemplate = []
+N_n_16_72_state.msgSpecs[0].outTemplate = []
 
-                N_n_16_83_state.msgSpecs[0].outTemplate.push(G_msg_getTokenType(inMessage, 0))
+                N_n_16_72_state.msgSpecs[0].outTemplate.push(G_msg_getTokenType(inMessage, 0))
                 if (G_msg_isStringToken(inMessage, 0)) {
                     stringMem[0] = G_msg_readStringToken(inMessage, 0)
-                    N_n_16_83_state.msgSpecs[0].outTemplate.push(stringMem[0].length)
+                    N_n_16_72_state.msgSpecs[0].outTemplate.push(stringMem[0].length)
                 }
             
 
-                N_n_16_83_state.msgSpecs[0].outTemplate.push(G_msg_FLOAT_TOKEN)
+                N_n_16_72_state.msgSpecs[0].outTemplate.push(G_msg_FLOAT_TOKEN)
             
-N_n_16_83_state.msgSpecs[0].outMessage = G_msg_create(N_n_16_83_state.msgSpecs[0].outTemplate)
+N_n_16_72_state.msgSpecs[0].outMessage = G_msg_create(N_n_16_72_state.msgSpecs[0].outTemplate)
 
                 if (G_msg_isFloatToken(inMessage, 0)) {
-                    G_msg_writeFloatToken(N_n_16_83_state.msgSpecs[0].outMessage, 0, G_msg_readFloatToken(inMessage, 0))
+                    G_msg_writeFloatToken(N_n_16_72_state.msgSpecs[0].outMessage, 0, G_msg_readFloatToken(inMessage, 0))
                 } else if (G_msg_isStringToken(inMessage, 0)) {
-                    G_msg_writeStringToken(N_n_16_83_state.msgSpecs[0].outMessage, 0, stringMem[0])
+                    G_msg_writeStringToken(N_n_16_72_state.msgSpecs[0].outMessage, 0, stringMem[0])
                 }
             
 
-                G_msg_writeFloatToken(N_n_16_83_state.msgSpecs[0].outMessage, 1, 100)
+                G_msg_writeFloatToken(N_n_16_72_state.msgSpecs[0].outMessage, 1, 100)
             
-                            return N_n_16_83_state.msgSpecs[0].outMessage
+                            return N_n_16_72_state.msgSpecs[0].outMessage
+                        },
+                        outTemplate: [],
+                        outMessage: G_msg_EMPTY_MESSAGE,
+                        send: "",
+                        hasSend: false,
+                    },
+            ]
+
+            
+        
+
+
+            N_n_16_74_state.msgSpecs = [
+                
+                    {
+                        transferFunction: function (inMessage) {
+                            
+        
+        
+        let stringMem = []
+    
+N_n_16_74_state.msgSpecs[0].outTemplate = []
+
+                N_n_16_74_state.msgSpecs[0].outTemplate.push(G_msg_getTokenType(inMessage, 0))
+                if (G_msg_isStringToken(inMessage, 0)) {
+                    stringMem[0] = G_msg_readStringToken(inMessage, 0)
+                    N_n_16_74_state.msgSpecs[0].outTemplate.push(stringMem[0].length)
+                }
+            
+
+                N_n_16_74_state.msgSpecs[0].outTemplate.push(G_msg_FLOAT_TOKEN)
+            
+N_n_16_74_state.msgSpecs[0].outMessage = G_msg_create(N_n_16_74_state.msgSpecs[0].outTemplate)
+
+                if (G_msg_isFloatToken(inMessage, 0)) {
+                    G_msg_writeFloatToken(N_n_16_74_state.msgSpecs[0].outMessage, 0, G_msg_readFloatToken(inMessage, 0))
+                } else if (G_msg_isStringToken(inMessage, 0)) {
+                    G_msg_writeStringToken(N_n_16_74_state.msgSpecs[0].outMessage, 0, stringMem[0])
+                }
+            
+
+                G_msg_writeFloatToken(N_n_16_74_state.msgSpecs[0].outMessage, 1, 100)
+            
+                            return N_n_16_74_state.msgSpecs[0].outMessage
+                        },
+                        outTemplate: [],
+                        outMessage: G_msg_EMPTY_MESSAGE,
+                        send: "",
+                        hasSend: false,
+                    },
+            ]
+
+            
+        
+
+
+            NT_sub_setLeft(N_n_16_52_state, 0)
+            NT_sub_setRight(N_n_16_52_state, 1)
+        
+
+            NT_mul_setLeft(N_n_16_53_state, 0)
+            NT_mul_setRight(N_n_16_53_state, -1)
+        
+
+            N_n_16_76_state.msgSpecs = [
+                
+                    {
+                        transferFunction: function (inMessage) {
+                            
+        
+        
+        let stringMem = []
+    
+N_n_16_76_state.msgSpecs[0].outTemplate = []
+
+                N_n_16_76_state.msgSpecs[0].outTemplate.push(G_msg_getTokenType(inMessage, 0))
+                if (G_msg_isStringToken(inMessage, 0)) {
+                    stringMem[0] = G_msg_readStringToken(inMessage, 0)
+                    N_n_16_76_state.msgSpecs[0].outTemplate.push(stringMem[0].length)
+                }
+            
+
+                N_n_16_76_state.msgSpecs[0].outTemplate.push(G_msg_FLOAT_TOKEN)
+            
+N_n_16_76_state.msgSpecs[0].outMessage = G_msg_create(N_n_16_76_state.msgSpecs[0].outTemplate)
+
+                if (G_msg_isFloatToken(inMessage, 0)) {
+                    G_msg_writeFloatToken(N_n_16_76_state.msgSpecs[0].outMessage, 0, G_msg_readFloatToken(inMessage, 0))
+                } else if (G_msg_isStringToken(inMessage, 0)) {
+                    G_msg_writeStringToken(N_n_16_76_state.msgSpecs[0].outMessage, 0, stringMem[0])
+                }
+            
+
+                G_msg_writeFloatToken(N_n_16_76_state.msgSpecs[0].outMessage, 1, 100)
+            
+                            return N_n_16_76_state.msgSpecs[0].outMessage
+                        },
+                        outTemplate: [],
+                        outMessage: G_msg_EMPTY_MESSAGE,
+                        send: "",
+                        hasSend: false,
+                    },
+            ]
+
+            
+        
+
+
+            N_n_16_78_state.msgSpecs = [
+                
+                    {
+                        transferFunction: function (inMessage) {
+                            
+        
+        
+        let stringMem = []
+    
+N_n_16_78_state.msgSpecs[0].outTemplate = []
+
+                N_n_16_78_state.msgSpecs[0].outTemplate.push(G_msg_getTokenType(inMessage, 0))
+                if (G_msg_isStringToken(inMessage, 0)) {
+                    stringMem[0] = G_msg_readStringToken(inMessage, 0)
+                    N_n_16_78_state.msgSpecs[0].outTemplate.push(stringMem[0].length)
+                }
+            
+
+                N_n_16_78_state.msgSpecs[0].outTemplate.push(G_msg_FLOAT_TOKEN)
+            
+N_n_16_78_state.msgSpecs[0].outMessage = G_msg_create(N_n_16_78_state.msgSpecs[0].outTemplate)
+
+                if (G_msg_isFloatToken(inMessage, 0)) {
+                    G_msg_writeFloatToken(N_n_16_78_state.msgSpecs[0].outMessage, 0, G_msg_readFloatToken(inMessage, 0))
+                } else if (G_msg_isStringToken(inMessage, 0)) {
+                    G_msg_writeStringToken(N_n_16_78_state.msgSpecs[0].outMessage, 0, stringMem[0])
+                }
+            
+
+                G_msg_writeFloatToken(N_n_16_78_state.msgSpecs[0].outMessage, 1, 100)
+            
+                            return N_n_16_78_state.msgSpecs[0].outMessage
                         },
                         outTemplate: [],
                         outMessage: G_msg_EMPTY_MESSAGE,
@@ -9632,43 +9630,43 @@ N_n_0_40_state.previous = N_n_0_40_outs_0 = N_n_0_40_state.coeff * (G_funcs_pow(
 N_n_0_37_state.previous = N_n_0_37_outs_0 = N_n_0_37_state.coeff * N_m_n_0_37_0_sig_outs_0 + (1 - N_n_0_37_state.coeff) * N_n_0_37_state.previous
 N_n_0_25_outs_0 = ((G_funcs_pow((G_funcs_pow(N_n_0_40_outs_0, (N_m_n_0_28_1_sig_state.currentValue))), N_n_0_37_outs_0)) * N_n_0_43_outs_0) * N_n_2_83_outs_0
 
-        N_n_16_78_outs_0 = N_n_16_78_state.currentValue
-        if (toFloat(FRAME) < N_n_16_78_state.currentLine.p1.x) {
-            N_n_16_78_state.currentValue += N_n_16_78_state.currentLine.dy
-            if (toFloat(FRAME + 1) >= N_n_16_78_state.currentLine.p1.x) {
-                N_n_16_78_state.currentValue = N_n_16_78_state.currentLine.p1.y
+        N_n_16_73_outs_0 = N_n_16_73_state.currentValue
+        if (toFloat(FRAME) < N_n_16_73_state.currentLine.p1.x) {
+            N_n_16_73_state.currentValue += N_n_16_73_state.currentLine.dy
+            if (toFloat(FRAME + 1) >= N_n_16_73_state.currentLine.p1.x) {
+                N_n_16_73_state.currentValue = N_n_16_73_state.currentLine.p1.y
             }
         }
     
 
-        if (N_n_16_75_state.lineSegments.length) {
-            if (toFloat(FRAME) < N_n_16_75_state.lineSegments[0].p0.x) {
+        if (N_n_16_70_state.lineSegments.length) {
+            if (toFloat(FRAME) < N_n_16_70_state.lineSegments[0].p0.x) {
 
             // This should come first to handle vertical lines
-            } else if (toFloat(FRAME) === N_n_16_75_state.lineSegments[0].p1.x) {
-                N_n_16_75_state.currentValue = N_n_16_75_state.lineSegments[0].p1.y
-                N_n_16_75_state.lineSegments.shift()
+            } else if (toFloat(FRAME) === N_n_16_70_state.lineSegments[0].p1.x) {
+                N_n_16_70_state.currentValue = N_n_16_70_state.lineSegments[0].p1.y
+                N_n_16_70_state.lineSegments.shift()
 
-            } else if (toFloat(FRAME) === N_n_16_75_state.lineSegments[0].p0.x) {
-                N_n_16_75_state.currentValue = N_n_16_75_state.lineSegments[0].p0.y
+            } else if (toFloat(FRAME) === N_n_16_70_state.lineSegments[0].p0.x) {
+                N_n_16_70_state.currentValue = N_n_16_70_state.lineSegments[0].p0.y
 
-            } else if (toFloat(FRAME) < N_n_16_75_state.lineSegments[0].p1.x) {
-                N_n_16_75_state.currentValue += N_n_16_75_state.lineSegments[0].dy
+            } else if (toFloat(FRAME) < N_n_16_70_state.lineSegments[0].p1.x) {
+                N_n_16_70_state.currentValue += N_n_16_70_state.lineSegments[0].dy
 
             }
         }
+        N_n_16_70_outs_0 = N_n_16_70_state.currentValue
+    
+
         N_n_16_75_outs_0 = N_n_16_75_state.currentValue
-    
-
-        N_n_16_80_outs_0 = N_n_16_80_state.currentValue
-        if (toFloat(FRAME) < N_n_16_80_state.currentLine.p1.x) {
-            N_n_16_80_state.currentValue += N_n_16_80_state.currentLine.dy
-            if (toFloat(FRAME + 1) >= N_n_16_80_state.currentLine.p1.x) {
-                N_n_16_80_state.currentValue = N_n_16_80_state.currentLine.p1.y
+        if (toFloat(FRAME) < N_n_16_75_state.currentLine.p1.x) {
+            N_n_16_75_state.currentValue += N_n_16_75_state.currentLine.dy
+            if (toFloat(FRAME + 1) >= N_n_16_75_state.currentLine.p1.x) {
+                N_n_16_75_state.currentValue = N_n_16_75_state.currentLine.p1.y
             }
         }
     
-N_n_0_46_state.previous = N_n_0_46_outs_0 = N_n_0_46_state.coeff * ((N_n_0_25_outs_0 * N_n_16_78_outs_0) + ((N_n_0_25_outs_0 * N_n_16_75_outs_0) * N_n_16_80_outs_0)) + (1 - N_n_0_46_state.coeff) * N_n_0_46_state.previous
+N_n_0_46_state.previous = N_n_0_46_outs_0 = N_n_0_46_state.coeff * ((N_n_0_25_outs_0 * N_n_16_73_outs_0) + ((N_n_0_25_outs_0 * N_n_16_70_outs_0) * N_n_16_75_outs_0)) + (1 - N_n_0_46_state.coeff) * N_n_0_46_state.previous
 
         N_n_9_54_state.y = N_n_0_8_outs_0 + N_n_9_54_state.coef1 * N_n_9_54_state.ym1 + N_n_9_54_state.coef2 * N_n_9_54_state.ym2
         N_n_9_54_outs_0 = N_n_9_54_state.gain * N_n_9_54_state.y
@@ -9764,43 +9762,43 @@ N_n_9_83_state.previous = N_n_9_83_outs_0 = N_n_9_83_state.coeff * (((N_n_9_54_o
 N_n_0_41_state.previous = N_n_0_41_outs_0 = N_n_0_41_state.coeff * (G_funcs_pow(N_n_9_83_outs_0, (N_m_n_0_23_1_sig_state.currentValue))) + (1 - N_n_0_41_state.coeff) * N_n_0_41_state.previous
 N_n_0_21_outs_0 = N_n_9_83_outs_0 * ((G_funcs_pow((G_funcs_pow(N_n_0_41_outs_0, (N_m_n_0_24_1_sig_state.currentValue))), N_n_0_37_outs_0)) * N_n_0_43_outs_0)
 
-        N_n_16_82_outs_0 = N_n_16_82_state.currentValue
-        if (toFloat(FRAME) < N_n_16_82_state.currentLine.p1.x) {
-            N_n_16_82_state.currentValue += N_n_16_82_state.currentLine.dy
-            if (toFloat(FRAME + 1) >= N_n_16_82_state.currentLine.p1.x) {
-                N_n_16_82_state.currentValue = N_n_16_82_state.currentLine.p1.y
+        N_n_16_77_outs_0 = N_n_16_77_state.currentValue
+        if (toFloat(FRAME) < N_n_16_77_state.currentLine.p1.x) {
+            N_n_16_77_state.currentValue += N_n_16_77_state.currentLine.dy
+            if (toFloat(FRAME + 1) >= N_n_16_77_state.currentLine.p1.x) {
+                N_n_16_77_state.currentValue = N_n_16_77_state.currentLine.p1.y
             }
         }
     
 
-        if (N_n_16_76_state.lineSegments.length) {
-            if (toFloat(FRAME) < N_n_16_76_state.lineSegments[0].p0.x) {
+        if (N_n_16_71_state.lineSegments.length) {
+            if (toFloat(FRAME) < N_n_16_71_state.lineSegments[0].p0.x) {
 
             // This should come first to handle vertical lines
-            } else if (toFloat(FRAME) === N_n_16_76_state.lineSegments[0].p1.x) {
-                N_n_16_76_state.currentValue = N_n_16_76_state.lineSegments[0].p1.y
-                N_n_16_76_state.lineSegments.shift()
+            } else if (toFloat(FRAME) === N_n_16_71_state.lineSegments[0].p1.x) {
+                N_n_16_71_state.currentValue = N_n_16_71_state.lineSegments[0].p1.y
+                N_n_16_71_state.lineSegments.shift()
 
-            } else if (toFloat(FRAME) === N_n_16_76_state.lineSegments[0].p0.x) {
-                N_n_16_76_state.currentValue = N_n_16_76_state.lineSegments[0].p0.y
+            } else if (toFloat(FRAME) === N_n_16_71_state.lineSegments[0].p0.x) {
+                N_n_16_71_state.currentValue = N_n_16_71_state.lineSegments[0].p0.y
 
-            } else if (toFloat(FRAME) < N_n_16_76_state.lineSegments[0].p1.x) {
-                N_n_16_76_state.currentValue += N_n_16_76_state.lineSegments[0].dy
+            } else if (toFloat(FRAME) < N_n_16_71_state.lineSegments[0].p1.x) {
+                N_n_16_71_state.currentValue += N_n_16_71_state.lineSegments[0].dy
 
             }
         }
-        N_n_16_76_outs_0 = N_n_16_76_state.currentValue
+        N_n_16_71_outs_0 = N_n_16_71_state.currentValue
     
 
-        N_n_16_84_outs_0 = N_n_16_84_state.currentValue
-        if (toFloat(FRAME) < N_n_16_84_state.currentLine.p1.x) {
-            N_n_16_84_state.currentValue += N_n_16_84_state.currentLine.dy
-            if (toFloat(FRAME + 1) >= N_n_16_84_state.currentLine.p1.x) {
-                N_n_16_84_state.currentValue = N_n_16_84_state.currentLine.p1.y
+        N_n_16_79_outs_0 = N_n_16_79_state.currentValue
+        if (toFloat(FRAME) < N_n_16_79_state.currentLine.p1.x) {
+            N_n_16_79_state.currentValue += N_n_16_79_state.currentLine.dy
+            if (toFloat(FRAME + 1) >= N_n_16_79_state.currentLine.p1.x) {
+                N_n_16_79_state.currentValue = N_n_16_79_state.currentLine.p1.y
             }
         }
     
-N_n_0_45_state.previous = N_n_0_45_outs_0 = N_n_0_45_state.coeff * ((N_n_0_21_outs_0 * N_n_16_82_outs_0) + ((N_n_0_21_outs_0 * N_n_16_76_outs_0) * N_n_16_84_outs_0)) + (1 - N_n_0_45_state.coeff) * N_n_0_45_state.previous
+N_n_0_45_state.previous = N_n_0_45_outs_0 = N_n_0_45_state.coeff * ((N_n_0_21_outs_0 * N_n_16_77_outs_0) + ((N_n_0_21_outs_0 * N_n_16_71_outs_0) * N_n_16_79_outs_0)) + (1 - N_n_0_45_state.coeff) * N_n_0_45_state.previous
 OUTPUT[0][IT_FRAME] = (Math.max(Math.min(N_n_0_30_state.maxValue, N_n_0_46_outs_0), N_n_0_30_state.minValue))
 OUTPUT[1][IT_FRAME] = (Math.max(Math.min(N_n_0_31_state.maxValue, N_n_0_45_outs_0), N_n_0_31_state.minValue))
             FRAME++
