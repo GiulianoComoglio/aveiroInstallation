@@ -12,6 +12,11 @@ body {
   box-sizing: border-box;
 }
 
+#footer-links {
+  color:#f1f3f4;
+  font-size: max(16px, 1.5vh);
+}
+
 *, *:before, *:after {
   box-sizing: inherit;
 }
