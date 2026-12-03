@@ -543,12 +543,14 @@
                 sourceNode.connect(inGain);
                 inGain.connect(webpdNode);
 
-                webpdNode.connect(audioContext.destination); // TEMPORARY BUG TRACK FOR REDMI 9T
+                // webpdNode.connect(audioContext.destination); // TEMPORARY BUG TRACK FOR REDMI 9T
 
-                // webpdNode.connect(distLop);
+                webpdNode.connect(dryGain);
+                webpdNode.connect(distLop);
 
-                // webpdNode.connect(dryGain);
+                dryGain.connect(audioContext.destination);
 
+                distLop.connect(audioContext.destination);
                 
                 // distLop.connect(verbNode);
                 // distLop.connect(distDel);
@@ -563,7 +565,6 @@
                 
                 // distDelGain.connect(audioContext.destination);
                 // verbGain.connect(audioContext.destination);
-                // dryGain.connect(audioContext.destination);
 
                 // solo ora il tempo audio può scorrere
                 audioContext.resume();
