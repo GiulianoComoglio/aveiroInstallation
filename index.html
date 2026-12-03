@@ -266,10 +266,47 @@
         const btnRecordOpenUpload = document.getElementById('btn-record-open-upload');
         const btnRecordBack = document.getElementById('btn-record-back');
 
+        const btnRecordGeo = document.getElementById('btn-record-geo');
+        const recordLocationInput = document.getElementById('record-location');    
         const interactMain = document.getElementById('interact-main');
         const interactSubtab = document.getElementById('interact-subtab-upload');
         const btnInteractOpenUpload = document.getElementById('btn-interact-open-upload');
         const btnInteractBack = document.getElementById('btn-interact-back');
+
+        // GEOLOCATION
+        if (btnRecordGeo && recordLocationInput) {
+            btnRecordGeo.addEventListener('click', () => {
+                if (!navigator.geolocation) {
+                    document.getElementById('upload-status').textContent = 'Geolocation is not supported by your browser.';
+                    return;
+                }
+                document.getElementById('upload-status').textContent = 'Detecting location...';
+                navigator.geolocation.getCurrentPosition(
+                    async (pos) => {
+                        const lat = pos.coords.latitude.toFixed(6);
+                        const lon = pos.coords.longitude.toFixed(6);
+                        try {
+                            const res = await fetch(
+                                `https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=${lat}&lon=${lon}`
+                            );
+                            const data = await res.json();
+                            const addr = data.address || {};
+                            const place = addr.suburb || addr.neighbourhood || addr.city || addr.town || addr.village || `${lat}, ${lon}`;
+                            recordLocationInput.value = place;
+                            document.getElementById('upload-status').textContent = '';
+                        } catch (e) {
+                            recordLocationInput.value = `${lat}, ${lon}`;
+                            document.getElementById('upload-status').textContent = '';
+                        }
+                    },
+                    (err) => {
+                        console.warn('Geolocation error:', err);
+                        document.getElementById('upload-status').textContent = 'Unable to get location. You can type it manually.';
+                    },
+                    { enableHighAccuracy: true, timeout: 8000 }
+                );
+            });
+        }
 
         // Icone SVG riutilizzabili
         const playSvg = `<svg width="24" height="24" viewBox="0 0 24 24" fill="#333333"><polygon points="8,5 19,12 8,19"/></svg>`;
@@ -349,6 +386,7 @@
 
         btnRecord.addEventListener('click', () => {
             hideAllTabs();
+            listenAudioPlayer.pause();
             tabRecord.classList.add('active');
         });
 
@@ -600,6 +638,7 @@
         btnInteractTogglePlay.disabled = true;
 
         listenAudioPlayer.addEventListener('play', () => {
+            if(tabRecord.classList.contains('active')) listenAudioPlayer.pause();
             if (!FIRST_START) {
                 sendVxVyToWebPd(0,0); 
                 sendAxAyToWebPd(0,0); 
@@ -613,6 +652,7 @@
             btnHomeTogglePlay.innerHTML = pauseSvg;
             btnHomeTogglePlay.title = "Pause Audio";
             if(!tabInteract.classList.contains('active')) startAutoInteraction();
+            console.log()
         });
         listenAudioPlayer.addEventListener('pause', () => {
             btnInteractTogglePlay.innerHTML = playSvg;
@@ -1051,6 +1091,7 @@
                             document.getElementById('record-location').value = '';
                             preloadedCache = {};
                             audioList = [];
+                            initListenTab(false);
                         }, 1500);
                     } else {
                         uploadStatus.textContent = 'Error: ' + result.error;
@@ -1146,7 +1187,6 @@
                         setTimeout(() => {
                             resetSubtabs();
                             document.getElementById('interact-nickname').value = '';
-                            document.getElementById('interact-location').value = '';
                         }, 1500);
                     } else {
                         interactUploadStatus.textContent = 'Error: ' + result.error;
