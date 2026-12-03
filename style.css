@@ -173,6 +173,31 @@ a:visited {
   align-items: center;     /* centra i figli, anche se sono più larghi del contenitore */
 }
 
+#tab-start {
+  width: 100%;
+  align-items: center;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-image: url("pexels-mtcd-5159775.jpg"); /* Picture by Marcos Túlio: https://www.pexels.com/it-it/foto/edifici-vicolo-marciapiede-lampioni-5159775/ */
+  background-clip: content-box;
+  background-repeat: no-repeat;
+  background-position-x: center;
+  background-position-y: 100%;
+}
+
+#tab-start div {
+  position: fixed;
+  top: 39%;
+  color: #f1f3f4;
+  text-shadow: 0 0 30px #00000050;
+  background-color: #00000050;
+  border-radius: 50%;
+  border-style: hidden;
+  box-shadow:  0px 0px 5vw 20vh #00000050;
+
+}
+
 #tab-home {
   margin-top: 7vh;
 }
