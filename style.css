@@ -12,13 +12,12 @@ body {
   box-sizing: border-box;
 }
 
-#footer-links {
-  display: flex;
+/* #footer-links {
   color:#f1f3f4;
   font-size: max(16px, 1.5vh);
   background-color: #00000050;
-  position: fixed;
-  bottom: 1%;
+  position:relative;
+  margin-top: 5%;
   text-align: center;
   border-radius: 2%;
   border-style: hidden;
@@ -27,7 +26,7 @@ body {
 
 #footer-links a {
   color: #f1f3f4;
-}
+} */
 
 *, *:before, *:after {
   box-sizing: inherit;
