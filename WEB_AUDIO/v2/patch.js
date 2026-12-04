@@ -15583,7 +15583,7 @@ function N_n_1_36_rcvs_0(m) {
                 }
     
                 
-                    N_n_1_36_state.outputs[0] = +(Math.pow(N_n_1_36_state.floatInputs.get(0), 2)),N_n_1_36_state.outputs[1] = +(Math.pow(1 - N_n_1_36_state.floatInputs.get(0) , 0.5))
+                    N_n_1_36_state.outputs[0] = +(Math.pow(1 - N_n_1_36_state.floatInputs.get(0), 2)),N_n_1_36_state.outputs[1] = +(Math.pow(N_n_1_36_state.floatInputs.get(0) , 2))
             
                     N_n_1_23_rcvs_0(G_msg_floats([N_n_1_36_state.outputs[0]])),N_n_1_25_rcvs_0(G_msg_floats([N_n_1_36_state.outputs[1]]))
                 
