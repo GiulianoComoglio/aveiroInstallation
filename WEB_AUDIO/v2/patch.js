@@ -3920,71 +3920,11 @@ const N_n_0_8_state = {
                                 minValue: -1,
 maxValue: 1,
                             }
-const N_m_n_1_38_1_sig_state = {
+const N_m_n_1_31_1_sig_state = {
                                 currentValue: 0,
                             }
 const N_m_n_1_13_1_sig_state = {
                                 currentValue: 0,
-                            }
-const N_m_n_10_16_1_sig_state = {
-                                currentValue: 10,
-                            }
-const N_n_10_16_state = {
-                                previous: 0,
-coeff: 0,
-                            }
-const N_m_n_10_7_1_sig_state = {
-                                currentValue: 0.25,
-                            }
-const N_m_n_10_63_1_sig_state = {
-                                currentValue: 15000,
-                            }
-const N_n_10_63_state = {
-                                previous: 0,
-coeff: 0,
-                            }
-const N_m_n_1_15_1_sig_state = {
-                                currentValue: 0.2,
-                            }
-const N_m_n_17_16_1_sig_state = {
-                                currentValue: 10,
-                            }
-const N_n_17_16_state = {
-                                previous: 0,
-coeff: 0,
-                            }
-const N_m_n_17_7_1_sig_state = {
-                                currentValue: 0.25,
-                            }
-const N_m_n_17_63_1_sig_state = {
-                                currentValue: 15000,
-                            }
-const N_n_17_63_state = {
-                                previous: 0,
-coeff: 0,
-                            }
-const N_m_n_1_16_1_sig_state = {
-                                currentValue: 0.1,
-                            }
-const N_m_n_2_16_1_sig_state = {
-                                currentValue: 10,
-                            }
-const N_n_2_16_state = {
-                                previous: 0,
-coeff: 0,
-                            }
-const N_m_n_2_7_1_sig_state = {
-                                currentValue: 0.25,
-                            }
-const N_m_n_2_63_1_sig_state = {
-                                currentValue: 15000,
-                            }
-const N_n_2_63_state = {
-                                previous: 0,
-coeff: 0,
-                            }
-const N_m_n_1_18_1_sig_state = {
-                                currentValue: 0.4,
                             }
 const N_m_n_24_16_1_sig_state = {
                                 currentValue: 10,
@@ -4003,8 +3943,68 @@ const N_n_24_63_state = {
                                 previous: 0,
 coeff: 0,
                             }
-const N_m_n_1_19_1_sig_state = {
+const N_m_n_1_32_1_sig_state = {
                                 currentValue: 0.5,
+                            }
+const N_m_n_2_16_1_sig_state = {
+                                currentValue: 10,
+                            }
+const N_n_2_16_state = {
+                                previous: 0,
+coeff: 0,
+                            }
+const N_m_n_2_7_1_sig_state = {
+                                currentValue: 0.25,
+                            }
+const N_m_n_2_63_1_sig_state = {
+                                currentValue: 15000,
+                            }
+const N_n_2_63_state = {
+                                previous: 0,
+coeff: 0,
+                            }
+const N_m_n_1_33_1_sig_state = {
+                                currentValue: 0.25,
+                            }
+const N_m_n_10_16_1_sig_state = {
+                                currentValue: 10,
+                            }
+const N_n_10_16_state = {
+                                previous: 0,
+coeff: 0,
+                            }
+const N_m_n_10_7_1_sig_state = {
+                                currentValue: 0.25,
+                            }
+const N_m_n_10_63_1_sig_state = {
+                                currentValue: 15000,
+                            }
+const N_n_10_63_state = {
+                                previous: 0,
+coeff: 0,
+                            }
+const N_m_n_1_34_1_sig_state = {
+                                currentValue: 0.125,
+                            }
+const N_m_n_17_16_1_sig_state = {
+                                currentValue: 10,
+                            }
+const N_n_17_16_state = {
+                                previous: 0,
+coeff: 0,
+                            }
+const N_m_n_17_7_1_sig_state = {
+                                currentValue: 0.25,
+                            }
+const N_m_n_17_63_1_sig_state = {
+                                currentValue: 15000,
+                            }
+const N_n_17_63_state = {
+                                previous: 0,
+coeff: 0,
+                            }
+const N_m_n_1_35_1_sig_state = {
+                                currentValue: 0.125,
                             }
 const N_m_n_0_27_1_sig_state = {
                                 currentValue: 2,
@@ -4091,19 +4091,19 @@ function N_n_ioSnd_n_0_0_0_rcvs_0(m) {
 function N_n_0_16_rcvs_0(m) {
                             
             N_n_59_56_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
-N_n_1_34_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+N_n_1_27_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
             return
         
                             throw new Error('Node "n_0_16", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
-function N_n_1_34_rcvs_0(m) {
+function N_n_1_27_rcvs_0(m) {
                             
-            N_n_1_35_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+            N_n_1_28_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
 N_n_1_11_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
             return
         
-                            throw new Error('Node "n_1_34", inlet "0", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_1_27", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
 function N_n_1_11_rcvs_0(m) {
@@ -9119,7 +9119,7 @@ N_n_18_2_rcvs_1(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
                             throw new Error('Node "n_17_92", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
-function N_n_1_35_rcvs_0(m) {
+function N_n_1_28_rcvs_0(m) {
                             
             N_n_45_89_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
 N_n_38_89_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
@@ -9127,7 +9127,7 @@ N_n_31_89_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
 N_n_52_89_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
             return
         
-                            throw new Error('Node "n_1_35", inlet "0", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_1_28", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
 function N_n_52_89_rcvs_0(m) {
@@ -14150,13 +14150,13 @@ function N_n_ioSnd_n_0_1_0_rcvs_0(m) {
 
 
 
-function N_n_1_20_rcvs_0(m) {
+function N_n_1_16_rcvs_0(m) {
                             
-            N_n_1_21_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+            N_n_1_17_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
 N_n_1_10_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
             return
         
-                            throw new Error('Node "n_1_20", inlet "0", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_1_16", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
 function N_n_1_10_rcvs_0(m) {
@@ -14828,7 +14828,7 @@ N_n_17_45_rcvs_0(G_bangUtils_bang())
                             throw new Error('Node "n_17_46", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
-function N_n_1_21_rcvs_0(m) {
+function N_n_1_17_rcvs_0(m) {
                             
             N_n_45_86_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
 N_n_38_86_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
@@ -14836,7 +14836,7 @@ N_n_31_86_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
 N_n_52_86_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
             return
         
-                            throw new Error('Node "n_1_21", inlet "0", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_1_17", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
 function N_n_52_86_rcvs_0(m) {
@@ -15510,7 +15510,7 @@ function N_n_ioSnd_n_0_2_0_rcvs_0(m) {
 function N_n_0_34_rcvs_0(m) {
                             
             N_n_0_42_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
-N_n_1_31_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+N_n_1_24_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
 N_n_0_13_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
             return
         
@@ -15555,16 +15555,16 @@ function N_m_n_0_43_0_sig_rcvs_0(m) {
                             throw new Error('Node "m_n_0_43_0_sig", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
-function N_n_1_31_rcvs_0(m) {
+function N_n_1_24_rcvs_0(m) {
                             
-            N_n_1_33_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
-N_n_1_32_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+            N_n_1_26_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+N_n_1_25_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
             return
         
-                            throw new Error('Node "n_1_31", inlet "0", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_1_24", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
-function N_n_1_32_rcvs_0(m) {
+function N_n_1_25_rcvs_0(m) {
                             
             N_n_17_87_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
 N_n_10_87_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
@@ -15572,7 +15572,7 @@ N_n_2_87_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
 N_n_24_87_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
             return
         
-                            throw new Error('Node "n_1_32", inlet "0", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_1_25", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
 function N_n_24_87_rcvs_0(m) {
@@ -16447,7 +16447,7 @@ function N_n_17_94_rcvs_0(m) {
                             throw new Error('Node "n_17_94", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
-function N_n_1_33_rcvs_0(m) {
+function N_n_1_26_rcvs_0(m) {
                             
             N_n_45_87_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
 N_n_38_87_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
@@ -16455,7 +16455,7 @@ N_n_31_87_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
 N_n_52_87_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
             return
         
-                            throw new Error('Node "n_1_33", inlet "0", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_1_26", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
 function N_n_52_87_rcvs_0(m) {
@@ -17413,7 +17413,7 @@ function N_n_ioSnd_n_0_9_0_rcvs_0(m) {
 
 
 
-function N_n_1_36_rcvs_0(m) {
+function N_n_1_29_rcvs_0(m) {
                             
             N_n_17_90_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
 N_n_10_90_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
@@ -17421,7 +17421,7 @@ N_n_2_90_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
 N_n_24_90_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
             return
         
-                            throw new Error('Node "n_1_36", inlet "0", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_1_29", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
 function N_n_24_90_rcvs_0(m) {
@@ -17914,7 +17914,7 @@ function N_n_ioSnd_n_0_17_0_rcvs_0(m) {
 
 
 
-function N_n_1_37_rcvs_0(m) {
+function N_n_1_30_rcvs_0(m) {
                             
             N_n_45_90_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
 N_n_38_90_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
@@ -17922,7 +17922,7 @@ N_n_31_90_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
 N_n_52_90_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
             return
         
-                            throw new Error('Node "n_1_37", inlet "0", unsupported message : ' + G_msg_display(m))
+                            throw new Error('Node "n_1_30", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
 function N_n_52_90_rcvs_0(m) {
@@ -21448,47 +21448,9 @@ let N_n_1_13_outs_0 = 0
 
 
 
-let N_m_n_10_16_1_sig_outs_0 = 0
+let N_m_n_24_16_1_sig_outs_0 = 0
 
-let N_n_10_16_outs_0 = 0
-
-
-
-
-
-
-
-
-
-
-
-
-
-let N_m_n_10_63_1_sig_outs_0 = 0
-
-let N_n_10_63_outs_0 = 0
-
-
-
-
-
-
-
-
-
-let N_n_1_15_outs_0 = 0
-
-
-
-
-
-
-
-
-
-let N_m_n_17_16_1_sig_outs_0 = 0
-
-let N_n_17_16_outs_0 = 0
+let N_n_24_16_outs_0 = 0
 
 
 
@@ -21502,11 +21464,9 @@ let N_n_17_16_outs_0 = 0
 
 
 
-let N_m_n_17_63_1_sig_outs_0 = 0
+let N_m_n_24_63_1_sig_outs_0 = 0
 
-let N_n_17_63_outs_0 = 0
-
-
+let N_n_24_63_outs_0 = 0
 
 
 
@@ -21514,7 +21474,9 @@ let N_n_17_63_outs_0 = 0
 
 
 
-let N_n_1_16_outs_0 = 0
+
+
+let N_n_1_32_outs_0 = 0
 
 
 
@@ -21552,7 +21514,7 @@ let N_n_2_63_outs_0 = 0
 
 
 
-let N_n_1_18_outs_0 = 0
+let N_n_1_33_outs_0 = 0
 
 
 
@@ -21562,11 +21524,9 @@ let N_n_1_18_outs_0 = 0
 
 
 
-let N_m_n_24_16_1_sig_outs_0 = 0
+let N_m_n_10_16_1_sig_outs_0 = 0
 
-let N_n_24_16_outs_0 = 0
-
-
+let N_n_10_16_outs_0 = 0
 
 
 
@@ -21578,19 +21538,59 @@ let N_n_24_16_outs_0 = 0
 
 
 
-let N_m_n_24_63_1_sig_outs_0 = 0
-
-let N_n_24_63_outs_0 = 0
 
 
+let N_m_n_10_63_1_sig_outs_0 = 0
 
-
+let N_n_10_63_outs_0 = 0
 
 
 
 
 
-let N_n_1_19_outs_0 = 0
+
+
+
+
+let N_n_1_34_outs_0 = 0
+
+
+
+
+
+
+
+
+
+let N_m_n_17_16_1_sig_outs_0 = 0
+
+let N_n_17_16_outs_0 = 0
+
+
+
+
+
+
+
+
+
+
+
+
+
+let N_m_n_17_63_1_sig_outs_0 = 0
+
+let N_n_17_63_outs_0 = 0
+
+
+
+
+
+
+
+
+
+let N_n_1_35_outs_0 = 0
 
 
 
@@ -21711,7 +21711,7 @@ N_n_24_24_rcvs_0(m)
                     }
 function N_m_n_24_16_0__routemsg_snds_0(m) {
                         N_m_n_24_16_0_sig_rcvs_0(m)
-COLD_13(m)
+COLD_4(m)
                     }
 function N_n_2_58_snds_0(m) {
                         N_n_2_19_rcvs_0(m)
@@ -21746,7 +21746,7 @@ N_n_2_24_rcvs_0(m)
                     }
 function N_m_n_2_16_0__routemsg_snds_0(m) {
                         N_m_n_2_16_0_sig_rcvs_0(m)
-COLD_10(m)
+COLD_7(m)
                     }
 function N_n_10_58_snds_0(m) {
                         N_n_10_19_rcvs_0(m)
@@ -21781,7 +21781,7 @@ N_n_10_24_rcvs_0(m)
                     }
 function N_m_n_10_16_0__routemsg_snds_0(m) {
                         N_m_n_10_16_0_sig_rcvs_0(m)
-COLD_4(m)
+COLD_10(m)
                     }
 function N_n_17_58_snds_0(m) {
                         N_n_17_19_rcvs_0(m)
@@ -21816,7 +21816,7 @@ N_n_17_24_rcvs_0(m)
                     }
 function N_m_n_17_16_0__routemsg_snds_0(m) {
                         N_m_n_17_16_0_sig_rcvs_0(m)
-COLD_7(m)
+COLD_13(m)
                     }
 function N_n_52_58_snds_0(m) {
                         N_n_52_19_rcvs_0(m)
@@ -21943,7 +21943,7 @@ N_n_45_23_rcvs_0(m)
 N_n_45_24_rcvs_0(m)
                     }
 function N_n_0_2_snds_0(m) {
-                        N_n_1_20_rcvs_0(m)
+                        N_n_1_16_rcvs_0(m)
 N_n_ioSnd_n_0_2_0_rcvs_0(m)
                     }
 function N_n_0_9_snds_0(m) {
@@ -21959,7 +21959,7 @@ function N_m_n_0_37_0__routemsg_snds_0(m) {
 COLD_17(m)
                     }
 function N_n_0_17_snds_0(m) {
-                        N_n_1_36_rcvs_0(m)
+                        N_n_1_29_rcvs_0(m)
 N_n_ioSnd_n_0_17_0_rcvs_0(m)
                     }
 function N_n_24_44_snds_0(m) {
@@ -21987,7 +21987,7 @@ N_n_17_56_rcvs_0(m)
 N_n_17_57_rcvs_0(m)
                     }
 function N_n_0_18_snds_0(m) {
-                        N_n_1_37_rcvs_0(m)
+                        N_n_1_30_rcvs_0(m)
 N_n_ioSnd_n_0_18_0_rcvs_0(m)
                     }
 function N_n_52_44_snds_0(m) {
@@ -22045,52 +22045,52 @@ function COLD_3(m) {
                     NT_lop_t_setFreq(N_n_0_43_state, N_m_n_0_43_1_sig_outs_0)
                 }
 function COLD_4(m) {
-                    N_m_n_10_16_0_sig_outs_0 = N_m_n_10_16_0_sig_state.currentValue
-                    
-                }
-function COLD_5(m) {
-                    N_m_n_10_16_1_sig_outs_0 = N_m_n_10_16_1_sig_state.currentValue
-                    NT_lop_t_setFreq(N_n_10_16_state, N_m_n_10_16_1_sig_outs_0)
-                }
-function COLD_6(m) {
-                    N_m_n_10_63_1_sig_outs_0 = N_m_n_10_63_1_sig_state.currentValue
-                    NT_lop_t_setFreq(N_n_10_63_state, N_m_n_10_63_1_sig_outs_0)
-                }
-function COLD_7(m) {
-                    N_m_n_17_16_0_sig_outs_0 = N_m_n_17_16_0_sig_state.currentValue
-                    
-                }
-function COLD_8(m) {
-                    N_m_n_17_16_1_sig_outs_0 = N_m_n_17_16_1_sig_state.currentValue
-                    NT_lop_t_setFreq(N_n_17_16_state, N_m_n_17_16_1_sig_outs_0)
-                }
-function COLD_9(m) {
-                    N_m_n_17_63_1_sig_outs_0 = N_m_n_17_63_1_sig_state.currentValue
-                    NT_lop_t_setFreq(N_n_17_63_state, N_m_n_17_63_1_sig_outs_0)
-                }
-function COLD_10(m) {
-                    N_m_n_2_16_0_sig_outs_0 = N_m_n_2_16_0_sig_state.currentValue
-                    
-                }
-function COLD_11(m) {
-                    N_m_n_2_16_1_sig_outs_0 = N_m_n_2_16_1_sig_state.currentValue
-                    NT_lop_t_setFreq(N_n_2_16_state, N_m_n_2_16_1_sig_outs_0)
-                }
-function COLD_12(m) {
-                    N_m_n_2_63_1_sig_outs_0 = N_m_n_2_63_1_sig_state.currentValue
-                    NT_lop_t_setFreq(N_n_2_63_state, N_m_n_2_63_1_sig_outs_0)
-                }
-function COLD_13(m) {
                     N_m_n_24_16_0_sig_outs_0 = N_m_n_24_16_0_sig_state.currentValue
                     
                 }
-function COLD_14(m) {
+function COLD_5(m) {
                     N_m_n_24_16_1_sig_outs_0 = N_m_n_24_16_1_sig_state.currentValue
                     NT_lop_t_setFreq(N_n_24_16_state, N_m_n_24_16_1_sig_outs_0)
                 }
-function COLD_15(m) {
+function COLD_6(m) {
                     N_m_n_24_63_1_sig_outs_0 = N_m_n_24_63_1_sig_state.currentValue
                     NT_lop_t_setFreq(N_n_24_63_state, N_m_n_24_63_1_sig_outs_0)
+                }
+function COLD_7(m) {
+                    N_m_n_2_16_0_sig_outs_0 = N_m_n_2_16_0_sig_state.currentValue
+                    
+                }
+function COLD_8(m) {
+                    N_m_n_2_16_1_sig_outs_0 = N_m_n_2_16_1_sig_state.currentValue
+                    NT_lop_t_setFreq(N_n_2_16_state, N_m_n_2_16_1_sig_outs_0)
+                }
+function COLD_9(m) {
+                    N_m_n_2_63_1_sig_outs_0 = N_m_n_2_63_1_sig_state.currentValue
+                    NT_lop_t_setFreq(N_n_2_63_state, N_m_n_2_63_1_sig_outs_0)
+                }
+function COLD_10(m) {
+                    N_m_n_10_16_0_sig_outs_0 = N_m_n_10_16_0_sig_state.currentValue
+                    
+                }
+function COLD_11(m) {
+                    N_m_n_10_16_1_sig_outs_0 = N_m_n_10_16_1_sig_state.currentValue
+                    NT_lop_t_setFreq(N_n_10_16_state, N_m_n_10_16_1_sig_outs_0)
+                }
+function COLD_12(m) {
+                    N_m_n_10_63_1_sig_outs_0 = N_m_n_10_63_1_sig_state.currentValue
+                    NT_lop_t_setFreq(N_n_10_63_state, N_m_n_10_63_1_sig_outs_0)
+                }
+function COLD_13(m) {
+                    N_m_n_17_16_0_sig_outs_0 = N_m_n_17_16_0_sig_state.currentValue
+                    
+                }
+function COLD_14(m) {
+                    N_m_n_17_16_1_sig_outs_0 = N_m_n_17_16_1_sig_state.currentValue
+                    NT_lop_t_setFreq(N_n_17_16_state, N_m_n_17_16_1_sig_outs_0)
+                }
+function COLD_15(m) {
+                    N_m_n_17_63_1_sig_outs_0 = N_m_n_17_63_1_sig_state.currentValue
+                    NT_lop_t_setFreq(N_n_17_63_state, N_m_n_17_63_1_sig_outs_0)
                 }
 function COLD_16(m) {
                     N_m_n_0_40_1_sig_outs_0 = N_m_n_0_40_1_sig_state.currentValue
@@ -22140,7 +22140,7 @@ const IO_snd_n_0_17_0 = (m) => {exports.io.messageSenders['n_0_17']['0'](m)}
 const IO_snd_n_0_18_0 = (m) => {exports.io.messageSenders['n_0_18']['0'](m)}
 
         const exports = {
-            metadata: {"libVersion":"0.2.1","customMetadata":{"pdNodes":{},"graph":{"n_0_3":{"id":"n_0_3","type":"send","args":{"busName":"VX"},"sources":{"0":[{"nodeId":"n_ioRcv_n_0_3_0","portletId":"0"}]},"sinks":{},"inlets":{"0":{"type":"message","id":"0"},"1":{"type":"message","id":"1"}},"outlets":{}},"n_0_4":{"id":"n_0_4","type":"send","args":{"busName":"VY"},"sources":{"0":[{"nodeId":"n_ioRcv_n_0_4_0","portletId":"0"}]},"sinks":{},"inlets":{"0":{"type":"message","id":"0"},"1":{"type":"message","id":"1"}},"outlets":{}},"n_0_5":{"id":"n_0_5","type":"send","args":{"busName":"AX"},"sources":{"0":[{"nodeId":"n_ioRcv_n_0_5_0","portletId":"0"}]},"sinks":{},"inlets":{"0":{"type":"message","id":"0"},"1":{"type":"message","id":"1"}},"outlets":{}},"n_0_6":{"id":"n_0_6","type":"send","args":{"busName":"AY"},"sources":{"0":[{"nodeId":"n_ioRcv_n_0_6_0","portletId":"0"}]},"sinks":{},"inlets":{"0":{"type":"message","id":"0"},"1":{"type":"message","id":"1"}},"outlets":{}},"n_0_0":{"id":"n_0_0","type":"receive","args":{"busName":"AX"},"sources":{},"sinks":{"0":[{"nodeId":"n_59_55","portletId":"0"},{"nodeId":"n_ioSnd_n_0_0_0","portletId":"0"}]},"inlets":{},"outlets":{"0":{"type":"message","id":"0"}},"isPushingMessages":true},"n_0_1":{"id":"n_0_1","type":"receive","args":{"busName":"AY"},"sources":{},"sinks":{"0":[{"nodeId":"n_0_16","portletId":"0"},{"nodeId":"n_ioSnd_n_0_1_0","portletId":"0"}]},"inlets":{},"outlets":{"0":{"type":"message","id":"0"}},"isPushingMessages":true},"n_0_2":{"id":"n_0_2","type":"receive","args":{"busName":"VX"},"sources":{},"sinks":{"0":[{"nodeId":"n_1_20","portletId":"0"},{"nodeId":"n_ioSnd_n_0_2_0","portletId":"0"}]},"inlets":{},"outlets":{"0":{"type":"message","id":"0"}},"isPushingMessages":true},"n_0_9":{"id":"n_0_9","type":"receive","args":{"busName":"VY"},"sources":{},"sinks":{"0":[{"nodeId":"n_0_34","portletId":"0"},{"nodeId":"n_ioSnd_n_0_9_0","portletId":"0"}]},"inlets":{},"outlets":{"0":{"type":"message","id":"0"}},"isPushingMessages":true},"n_0_17":{"id":"n_0_17","type":"receive","args":{"busName":"METRO_1"},"sources":{},"sinks":{"0":[{"nodeId":"n_1_36","portletId":"0"},{"nodeId":"n_ioSnd_n_0_17_0","portletId":"0"}]},"inlets":{},"outlets":{"0":{"type":"message","id":"0"}},"isPushingMessages":true},"n_0_18":{"id":"n_0_18","type":"receive","args":{"busName":"METRO_2"},"sources":{},"sinks":{"0":[{"nodeId":"n_1_37","portletId":"0"},{"nodeId":"n_ioSnd_n_0_18_0","portletId":"0"}]},"inlets":{},"outlets":{"0":{"type":"message","id":"0"}},"isPushingMessages":true}},"pdGui":[]},"settings":{"audio":{"channelCount":{"in":2,"out":2},"bitDepth":64,"sampleRate":0,"blockSize":0},"io":{"messageReceivers":{"n_0_3":["0"],"n_0_4":["0"],"n_0_5":["0"],"n_0_6":["0"]},"messageSenders":{"n_0_0":["0"],"n_0_1":["0"],"n_0_2":["0"],"n_0_9":["0"],"n_0_17":["0"],"n_0_18":["0"]}}},"compilation":{"variableNamesIndex":{"io":{"messageReceivers":{"n_0_3":{"0":"IO_rcv_n_0_3_0"},"n_0_4":{"0":"IO_rcv_n_0_4_0"},"n_0_5":{"0":"IO_rcv_n_0_5_0"},"n_0_6":{"0":"IO_rcv_n_0_6_0"}},"messageSenders":{"n_0_0":{"0":"IO_snd_n_0_0_0"},"n_0_1":{"0":"IO_snd_n_0_1_0"},"n_0_2":{"0":"IO_snd_n_0_2_0"},"n_0_9":{"0":"IO_snd_n_0_9_0"},"n_0_17":{"0":"IO_snd_n_0_17_0"},"n_0_18":{"0":"IO_snd_n_0_18_0"}}},"globals":{"commons":{"getArray":"G_commons_getArray","setArray":"G_commons_setArray"}}}}},
+            metadata: {"libVersion":"0.2.1","customMetadata":{"pdNodes":{},"graph":{"n_0_3":{"id":"n_0_3","type":"send","args":{"busName":"VX"},"sources":{"0":[{"nodeId":"n_ioRcv_n_0_3_0","portletId":"0"}]},"sinks":{},"inlets":{"0":{"type":"message","id":"0"},"1":{"type":"message","id":"1"}},"outlets":{}},"n_0_4":{"id":"n_0_4","type":"send","args":{"busName":"VY"},"sources":{"0":[{"nodeId":"n_ioRcv_n_0_4_0","portletId":"0"}]},"sinks":{},"inlets":{"0":{"type":"message","id":"0"},"1":{"type":"message","id":"1"}},"outlets":{}},"n_0_5":{"id":"n_0_5","type":"send","args":{"busName":"AX"},"sources":{"0":[{"nodeId":"n_ioRcv_n_0_5_0","portletId":"0"}]},"sinks":{},"inlets":{"0":{"type":"message","id":"0"},"1":{"type":"message","id":"1"}},"outlets":{}},"n_0_6":{"id":"n_0_6","type":"send","args":{"busName":"AY"},"sources":{"0":[{"nodeId":"n_ioRcv_n_0_6_0","portletId":"0"}]},"sinks":{},"inlets":{"0":{"type":"message","id":"0"},"1":{"type":"message","id":"1"}},"outlets":{}},"n_0_0":{"id":"n_0_0","type":"receive","args":{"busName":"AX"},"sources":{},"sinks":{"0":[{"nodeId":"n_59_55","portletId":"0"},{"nodeId":"n_ioSnd_n_0_0_0","portletId":"0"}]},"inlets":{},"outlets":{"0":{"type":"message","id":"0"}},"isPushingMessages":true},"n_0_1":{"id":"n_0_1","type":"receive","args":{"busName":"AY"},"sources":{},"sinks":{"0":[{"nodeId":"n_0_16","portletId":"0"},{"nodeId":"n_ioSnd_n_0_1_0","portletId":"0"}]},"inlets":{},"outlets":{"0":{"type":"message","id":"0"}},"isPushingMessages":true},"n_0_2":{"id":"n_0_2","type":"receive","args":{"busName":"VX"},"sources":{},"sinks":{"0":[{"nodeId":"n_1_16","portletId":"0"},{"nodeId":"n_ioSnd_n_0_2_0","portletId":"0"}]},"inlets":{},"outlets":{"0":{"type":"message","id":"0"}},"isPushingMessages":true},"n_0_9":{"id":"n_0_9","type":"receive","args":{"busName":"VY"},"sources":{},"sinks":{"0":[{"nodeId":"n_0_34","portletId":"0"},{"nodeId":"n_ioSnd_n_0_9_0","portletId":"0"}]},"inlets":{},"outlets":{"0":{"type":"message","id":"0"}},"isPushingMessages":true},"n_0_17":{"id":"n_0_17","type":"receive","args":{"busName":"METRO_1"},"sources":{},"sinks":{"0":[{"nodeId":"n_1_29","portletId":"0"},{"nodeId":"n_ioSnd_n_0_17_0","portletId":"0"}]},"inlets":{},"outlets":{"0":{"type":"message","id":"0"}},"isPushingMessages":true},"n_0_18":{"id":"n_0_18","type":"receive","args":{"busName":"METRO_2"},"sources":{},"sinks":{"0":[{"nodeId":"n_1_30","portletId":"0"},{"nodeId":"n_ioSnd_n_0_18_0","portletId":"0"}]},"inlets":{},"outlets":{"0":{"type":"message","id":"0"}},"isPushingMessages":true}},"pdGui":[]},"settings":{"audio":{"channelCount":{"in":2,"out":2},"bitDepth":64,"sampleRate":0,"blockSize":0},"io":{"messageReceivers":{"n_0_3":["0"],"n_0_4":["0"],"n_0_5":["0"],"n_0_6":["0"]},"messageSenders":{"n_0_0":["0"],"n_0_1":["0"],"n_0_2":["0"],"n_0_9":["0"],"n_0_17":["0"],"n_0_18":["0"]}}},"compilation":{"variableNamesIndex":{"io":{"messageReceivers":{"n_0_3":{"0":"IO_rcv_n_0_3_0"},"n_0_4":{"0":"IO_rcv_n_0_4_0"},"n_0_5":{"0":"IO_rcv_n_0_5_0"},"n_0_6":{"0":"IO_rcv_n_0_6_0"}},"messageSenders":{"n_0_0":{"0":"IO_snd_n_0_0_0"},"n_0_1":{"0":"IO_snd_n_0_1_0"},"n_0_2":{"0":"IO_snd_n_0_2_0"},"n_0_9":{"0":"IO_snd_n_0_9_0"},"n_0_17":{"0":"IO_snd_n_0_17_0"},"n_0_18":{"0":"IO_snd_n_0_18_0"}}},"globals":{"commons":{"getArray":"G_commons_getArray","setArray":"G_commons_setArray"}}}}},
             initialize: (sampleRate, blockSize) => {
                 exports.metadata.settings.audio.sampleRate = sampleRate
                 exports.metadata.settings.audio.blockSize = blockSize
@@ -27893,340 +27893,7 @@ COLD_22(G_msg_EMPTY_MESSAGE)
         
 N_n_0_39_state.previous = N_n_0_39_outs_0 = N_n_0_39_state.coeff * (G_funcs_pow(N_n_0_19_outs_0, (N_m_n_0_11_1_sig_state.currentValue))) + (1 - N_n_0_39_state.coeff) * N_n_0_39_state.previous
 N_n_0_43_state.previous = N_n_0_43_outs_0 = N_n_0_43_state.coeff * N_m_n_0_43_0_sig_outs_0 + (1 - N_n_0_43_state.coeff) * N_n_0_43_state.previous
-N_n_1_13_outs_0 = ((Math.max(Math.min(N_n_0_8_state.maxValue, (N_n_0_19_outs_0 * ((G_funcs_pow((G_funcs_pow(N_n_0_39_outs_0, (N_m_n_0_12_1_sig_state.currentValue))), (N_m_n_0_44_1_sig_state.currentValue))) * N_n_0_43_outs_0))), N_n_0_8_state.minValue)) + (N_m_n_1_38_1_sig_state.currentValue)) + (N_m_n_1_13_1_sig_state.currentValue)
-
-        N_n_10_77_state.y = N_n_1_13_outs_0 + N_n_10_77_state.coef1 * N_n_10_77_state.ym1 + N_n_10_77_state.coef2 * N_n_10_77_state.ym2
-        N_n_10_77_outs_0 = N_n_10_77_state.gain * N_n_10_77_state.y
-        N_n_10_77_state.ym2 = N_n_10_77_state.ym1
-        N_n_10_77_state.ym1 = N_n_10_77_state.y
-    
-
-        N_n_11_0_outs_0 = N_n_11_0_state.currentValue
-        if (toFloat(FRAME) < N_n_11_0_state.currentLine.p1.x) {
-            N_n_11_0_state.currentValue += N_n_11_0_state.currentLine.dy
-            if (toFloat(FRAME + 1) >= N_n_11_0_state.currentLine.p1.x) {
-                N_n_11_0_state.currentValue = N_n_11_0_state.currentLine.p1.y
-            }
-        }
-    
-
-        N_n_10_78_state.y = N_n_1_13_outs_0 + N_n_10_78_state.coef1 * N_n_10_78_state.ym1 + N_n_10_78_state.coef2 * N_n_10_78_state.ym2
-        N_n_10_78_outs_0 = N_n_10_78_state.gain * N_n_10_78_state.y
-        N_n_10_78_state.ym2 = N_n_10_78_state.ym1
-        N_n_10_78_state.ym1 = N_n_10_78_state.y
-    
-
-        N_n_12_0_outs_0 = N_n_12_0_state.currentValue
-        if (toFloat(FRAME) < N_n_12_0_state.currentLine.p1.x) {
-            N_n_12_0_state.currentValue += N_n_12_0_state.currentLine.dy
-            if (toFloat(FRAME + 1) >= N_n_12_0_state.currentLine.p1.x) {
-                N_n_12_0_state.currentValue = N_n_12_0_state.currentLine.p1.y
-            }
-        }
-    
-
-        N_n_10_79_state.y = N_n_1_13_outs_0 + N_n_10_79_state.coef1 * N_n_10_79_state.ym1 + N_n_10_79_state.coef2 * N_n_10_79_state.ym2
-        N_n_10_79_outs_0 = N_n_10_79_state.gain * N_n_10_79_state.y
-        N_n_10_79_state.ym2 = N_n_10_79_state.ym1
-        N_n_10_79_state.ym1 = N_n_10_79_state.y
-    
-
-        N_n_13_0_outs_0 = N_n_13_0_state.currentValue
-        if (toFloat(FRAME) < N_n_13_0_state.currentLine.p1.x) {
-            N_n_13_0_state.currentValue += N_n_13_0_state.currentLine.dy
-            if (toFloat(FRAME + 1) >= N_n_13_0_state.currentLine.p1.x) {
-                N_n_13_0_state.currentValue = N_n_13_0_state.currentLine.p1.y
-            }
-        }
-    
-
-        N_n_10_80_state.y = N_n_1_13_outs_0 + N_n_10_80_state.coef1 * N_n_10_80_state.ym1 + N_n_10_80_state.coef2 * N_n_10_80_state.ym2
-        N_n_10_80_outs_0 = N_n_10_80_state.gain * N_n_10_80_state.y
-        N_n_10_80_state.ym2 = N_n_10_80_state.ym1
-        N_n_10_80_state.ym1 = N_n_10_80_state.y
-    
-
-        N_n_14_0_outs_0 = N_n_14_0_state.currentValue
-        if (toFloat(FRAME) < N_n_14_0_state.currentLine.p1.x) {
-            N_n_14_0_state.currentValue += N_n_14_0_state.currentLine.dy
-            if (toFloat(FRAME + 1) >= N_n_14_0_state.currentLine.p1.x) {
-                N_n_14_0_state.currentValue = N_n_14_0_state.currentLine.p1.y
-            }
-        }
-    
-N_n_10_16_state.previous = N_n_10_16_outs_0 = N_n_10_16_state.coeff * N_m_n_10_16_0_sig_outs_0 + (1 - N_n_10_16_state.coeff) * N_n_10_16_state.previous
-
-        N_n_10_81_state.y = N_n_1_13_outs_0 + N_n_10_81_state.coef1 * N_n_10_81_state.ym1 + N_n_10_81_state.coef2 * N_n_10_81_state.ym2
-        N_n_10_81_outs_0 = N_n_10_81_state.gain * N_n_10_81_state.y
-        N_n_10_81_state.ym2 = N_n_10_81_state.ym1
-        N_n_10_81_state.ym1 = N_n_10_81_state.y
-    
-
-        N_n_15_0_outs_0 = N_n_15_0_state.currentValue
-        if (toFloat(FRAME) < N_n_15_0_state.currentLine.p1.x) {
-            N_n_15_0_state.currentValue += N_n_15_0_state.currentLine.dy
-            if (toFloat(FRAME + 1) >= N_n_15_0_state.currentLine.p1.x) {
-                N_n_15_0_state.currentValue = N_n_15_0_state.currentLine.p1.y
-            }
-        }
-    
-
-        N_n_10_82_state.y = N_n_1_13_outs_0 + N_n_10_82_state.coef1 * N_n_10_82_state.ym1 + N_n_10_82_state.coef2 * N_n_10_82_state.ym2
-        N_n_10_82_outs_0 = N_n_10_82_state.gain * N_n_10_82_state.y
-        N_n_10_82_state.ym2 = N_n_10_82_state.ym1
-        N_n_10_82_state.ym1 = N_n_10_82_state.y
-    
-
-        N_n_16_0_outs_0 = N_n_16_0_state.currentValue
-        if (toFloat(FRAME) < N_n_16_0_state.currentLine.p1.x) {
-            N_n_16_0_state.currentValue += N_n_16_0_state.currentLine.dy
-            if (toFloat(FRAME + 1) >= N_n_16_0_state.currentLine.p1.x) {
-                N_n_16_0_state.currentValue = N_n_16_0_state.currentLine.p1.y
-            }
-        }
-    
-N_n_10_63_state.previous = N_n_10_63_outs_0 = N_n_10_63_state.coeff * (((N_n_10_77_outs_0 * N_n_11_0_outs_0) + (N_n_10_78_outs_0 * N_n_12_0_outs_0) + (N_n_10_79_outs_0 * N_n_13_0_outs_0) + (N_n_10_80_outs_0 * N_n_14_0_outs_0) + ((N_n_10_16_outs_0 * N_n_10_81_outs_0) * N_n_15_0_outs_0) + (N_n_10_82_outs_0 * N_n_16_0_outs_0)) * (N_m_n_10_7_1_sig_state.currentValue)) + (1 - N_n_10_63_state.coeff) * N_n_10_63_state.previous
-
-        N_n_10_94_outs_0 = N_n_10_94_state.currentValue
-        if (toFloat(FRAME) < N_n_10_94_state.currentLine.p1.x) {
-            N_n_10_94_state.currentValue += N_n_10_94_state.currentLine.dy
-            if (toFloat(FRAME + 1) >= N_n_10_94_state.currentLine.p1.x) {
-                N_n_10_94_state.currentValue = N_n_10_94_state.currentLine.p1.y
-            }
-        }
-    
-
-        N_n_10_96_outs_0 = N_n_10_96_state.currentValue
-        if (toFloat(FRAME) < N_n_10_96_state.currentLine.p1.x) {
-            N_n_10_96_state.currentValue += N_n_10_96_state.currentLine.dy
-            if (toFloat(FRAME + 1) >= N_n_10_96_state.currentLine.p1.x) {
-                N_n_10_96_state.currentValue = N_n_10_96_state.currentLine.p1.y
-            }
-        }
-    
-N_n_1_15_outs_0 = ((N_n_10_63_outs_0 * N_n_10_94_outs_0) + (N_n_1_13_outs_0 * N_n_10_96_outs_0)) * (N_m_n_1_15_1_sig_state.currentValue)
-
-        N_n_17_77_state.y = N_n_1_13_outs_0 + N_n_17_77_state.coef1 * N_n_17_77_state.ym1 + N_n_17_77_state.coef2 * N_n_17_77_state.ym2
-        N_n_17_77_outs_0 = N_n_17_77_state.gain * N_n_17_77_state.y
-        N_n_17_77_state.ym2 = N_n_17_77_state.ym1
-        N_n_17_77_state.ym1 = N_n_17_77_state.y
-    
-
-        N_n_18_0_outs_0 = N_n_18_0_state.currentValue
-        if (toFloat(FRAME) < N_n_18_0_state.currentLine.p1.x) {
-            N_n_18_0_state.currentValue += N_n_18_0_state.currentLine.dy
-            if (toFloat(FRAME + 1) >= N_n_18_0_state.currentLine.p1.x) {
-                N_n_18_0_state.currentValue = N_n_18_0_state.currentLine.p1.y
-            }
-        }
-    
-
-        N_n_17_78_state.y = N_n_1_13_outs_0 + N_n_17_78_state.coef1 * N_n_17_78_state.ym1 + N_n_17_78_state.coef2 * N_n_17_78_state.ym2
-        N_n_17_78_outs_0 = N_n_17_78_state.gain * N_n_17_78_state.y
-        N_n_17_78_state.ym2 = N_n_17_78_state.ym1
-        N_n_17_78_state.ym1 = N_n_17_78_state.y
-    
-
-        N_n_19_0_outs_0 = N_n_19_0_state.currentValue
-        if (toFloat(FRAME) < N_n_19_0_state.currentLine.p1.x) {
-            N_n_19_0_state.currentValue += N_n_19_0_state.currentLine.dy
-            if (toFloat(FRAME + 1) >= N_n_19_0_state.currentLine.p1.x) {
-                N_n_19_0_state.currentValue = N_n_19_0_state.currentLine.p1.y
-            }
-        }
-    
-
-        N_n_17_79_state.y = N_n_1_13_outs_0 + N_n_17_79_state.coef1 * N_n_17_79_state.ym1 + N_n_17_79_state.coef2 * N_n_17_79_state.ym2
-        N_n_17_79_outs_0 = N_n_17_79_state.gain * N_n_17_79_state.y
-        N_n_17_79_state.ym2 = N_n_17_79_state.ym1
-        N_n_17_79_state.ym1 = N_n_17_79_state.y
-    
-
-        N_n_20_0_outs_0 = N_n_20_0_state.currentValue
-        if (toFloat(FRAME) < N_n_20_0_state.currentLine.p1.x) {
-            N_n_20_0_state.currentValue += N_n_20_0_state.currentLine.dy
-            if (toFloat(FRAME + 1) >= N_n_20_0_state.currentLine.p1.x) {
-                N_n_20_0_state.currentValue = N_n_20_0_state.currentLine.p1.y
-            }
-        }
-    
-
-        N_n_17_80_state.y = N_n_1_13_outs_0 + N_n_17_80_state.coef1 * N_n_17_80_state.ym1 + N_n_17_80_state.coef2 * N_n_17_80_state.ym2
-        N_n_17_80_outs_0 = N_n_17_80_state.gain * N_n_17_80_state.y
-        N_n_17_80_state.ym2 = N_n_17_80_state.ym1
-        N_n_17_80_state.ym1 = N_n_17_80_state.y
-    
-
-        N_n_21_0_outs_0 = N_n_21_0_state.currentValue
-        if (toFloat(FRAME) < N_n_21_0_state.currentLine.p1.x) {
-            N_n_21_0_state.currentValue += N_n_21_0_state.currentLine.dy
-            if (toFloat(FRAME + 1) >= N_n_21_0_state.currentLine.p1.x) {
-                N_n_21_0_state.currentValue = N_n_21_0_state.currentLine.p1.y
-            }
-        }
-    
-N_n_17_16_state.previous = N_n_17_16_outs_0 = N_n_17_16_state.coeff * N_m_n_17_16_0_sig_outs_0 + (1 - N_n_17_16_state.coeff) * N_n_17_16_state.previous
-
-        N_n_17_81_state.y = N_n_1_13_outs_0 + N_n_17_81_state.coef1 * N_n_17_81_state.ym1 + N_n_17_81_state.coef2 * N_n_17_81_state.ym2
-        N_n_17_81_outs_0 = N_n_17_81_state.gain * N_n_17_81_state.y
-        N_n_17_81_state.ym2 = N_n_17_81_state.ym1
-        N_n_17_81_state.ym1 = N_n_17_81_state.y
-    
-
-        N_n_22_0_outs_0 = N_n_22_0_state.currentValue
-        if (toFloat(FRAME) < N_n_22_0_state.currentLine.p1.x) {
-            N_n_22_0_state.currentValue += N_n_22_0_state.currentLine.dy
-            if (toFloat(FRAME + 1) >= N_n_22_0_state.currentLine.p1.x) {
-                N_n_22_0_state.currentValue = N_n_22_0_state.currentLine.p1.y
-            }
-        }
-    
-
-        N_n_17_82_state.y = N_n_1_13_outs_0 + N_n_17_82_state.coef1 * N_n_17_82_state.ym1 + N_n_17_82_state.coef2 * N_n_17_82_state.ym2
-        N_n_17_82_outs_0 = N_n_17_82_state.gain * N_n_17_82_state.y
-        N_n_17_82_state.ym2 = N_n_17_82_state.ym1
-        N_n_17_82_state.ym1 = N_n_17_82_state.y
-    
-
-        N_n_23_0_outs_0 = N_n_23_0_state.currentValue
-        if (toFloat(FRAME) < N_n_23_0_state.currentLine.p1.x) {
-            N_n_23_0_state.currentValue += N_n_23_0_state.currentLine.dy
-            if (toFloat(FRAME + 1) >= N_n_23_0_state.currentLine.p1.x) {
-                N_n_23_0_state.currentValue = N_n_23_0_state.currentLine.p1.y
-            }
-        }
-    
-N_n_17_63_state.previous = N_n_17_63_outs_0 = N_n_17_63_state.coeff * (((N_n_17_77_outs_0 * N_n_18_0_outs_0) + (N_n_17_78_outs_0 * N_n_19_0_outs_0) + (N_n_17_79_outs_0 * N_n_20_0_outs_0) + (N_n_17_80_outs_0 * N_n_21_0_outs_0) + ((N_n_17_16_outs_0 * N_n_17_81_outs_0) * N_n_22_0_outs_0) + (N_n_17_82_outs_0 * N_n_23_0_outs_0)) * (N_m_n_17_7_1_sig_state.currentValue)) + (1 - N_n_17_63_state.coeff) * N_n_17_63_state.previous
-
-        N_n_17_94_outs_0 = N_n_17_94_state.currentValue
-        if (toFloat(FRAME) < N_n_17_94_state.currentLine.p1.x) {
-            N_n_17_94_state.currentValue += N_n_17_94_state.currentLine.dy
-            if (toFloat(FRAME + 1) >= N_n_17_94_state.currentLine.p1.x) {
-                N_n_17_94_state.currentValue = N_n_17_94_state.currentLine.p1.y
-            }
-        }
-    
-
-        N_n_17_96_outs_0 = N_n_17_96_state.currentValue
-        if (toFloat(FRAME) < N_n_17_96_state.currentLine.p1.x) {
-            N_n_17_96_state.currentValue += N_n_17_96_state.currentLine.dy
-            if (toFloat(FRAME + 1) >= N_n_17_96_state.currentLine.p1.x) {
-                N_n_17_96_state.currentValue = N_n_17_96_state.currentLine.p1.y
-            }
-        }
-    
-N_n_1_16_outs_0 = ((N_n_17_63_outs_0 * N_n_17_94_outs_0) + (N_n_1_13_outs_0 * N_n_17_96_outs_0)) * (N_m_n_1_16_1_sig_state.currentValue)
-
-        N_n_2_77_state.y = N_n_1_13_outs_0 + N_n_2_77_state.coef1 * N_n_2_77_state.ym1 + N_n_2_77_state.coef2 * N_n_2_77_state.ym2
-        N_n_2_77_outs_0 = N_n_2_77_state.gain * N_n_2_77_state.y
-        N_n_2_77_state.ym2 = N_n_2_77_state.ym1
-        N_n_2_77_state.ym1 = N_n_2_77_state.y
-    
-
-        N_n_3_0_outs_0 = N_n_3_0_state.currentValue
-        if (toFloat(FRAME) < N_n_3_0_state.currentLine.p1.x) {
-            N_n_3_0_state.currentValue += N_n_3_0_state.currentLine.dy
-            if (toFloat(FRAME + 1) >= N_n_3_0_state.currentLine.p1.x) {
-                N_n_3_0_state.currentValue = N_n_3_0_state.currentLine.p1.y
-            }
-        }
-    
-
-        N_n_2_78_state.y = N_n_1_13_outs_0 + N_n_2_78_state.coef1 * N_n_2_78_state.ym1 + N_n_2_78_state.coef2 * N_n_2_78_state.ym2
-        N_n_2_78_outs_0 = N_n_2_78_state.gain * N_n_2_78_state.y
-        N_n_2_78_state.ym2 = N_n_2_78_state.ym1
-        N_n_2_78_state.ym1 = N_n_2_78_state.y
-    
-
-        N_n_4_0_outs_0 = N_n_4_0_state.currentValue
-        if (toFloat(FRAME) < N_n_4_0_state.currentLine.p1.x) {
-            N_n_4_0_state.currentValue += N_n_4_0_state.currentLine.dy
-            if (toFloat(FRAME + 1) >= N_n_4_0_state.currentLine.p1.x) {
-                N_n_4_0_state.currentValue = N_n_4_0_state.currentLine.p1.y
-            }
-        }
-    
-
-        N_n_2_79_state.y = N_n_1_13_outs_0 + N_n_2_79_state.coef1 * N_n_2_79_state.ym1 + N_n_2_79_state.coef2 * N_n_2_79_state.ym2
-        N_n_2_79_outs_0 = N_n_2_79_state.gain * N_n_2_79_state.y
-        N_n_2_79_state.ym2 = N_n_2_79_state.ym1
-        N_n_2_79_state.ym1 = N_n_2_79_state.y
-    
-
-        N_n_5_0_outs_0 = N_n_5_0_state.currentValue
-        if (toFloat(FRAME) < N_n_5_0_state.currentLine.p1.x) {
-            N_n_5_0_state.currentValue += N_n_5_0_state.currentLine.dy
-            if (toFloat(FRAME + 1) >= N_n_5_0_state.currentLine.p1.x) {
-                N_n_5_0_state.currentValue = N_n_5_0_state.currentLine.p1.y
-            }
-        }
-    
-
-        N_n_2_80_state.y = N_n_1_13_outs_0 + N_n_2_80_state.coef1 * N_n_2_80_state.ym1 + N_n_2_80_state.coef2 * N_n_2_80_state.ym2
-        N_n_2_80_outs_0 = N_n_2_80_state.gain * N_n_2_80_state.y
-        N_n_2_80_state.ym2 = N_n_2_80_state.ym1
-        N_n_2_80_state.ym1 = N_n_2_80_state.y
-    
-
-        N_n_6_0_outs_0 = N_n_6_0_state.currentValue
-        if (toFloat(FRAME) < N_n_6_0_state.currentLine.p1.x) {
-            N_n_6_0_state.currentValue += N_n_6_0_state.currentLine.dy
-            if (toFloat(FRAME + 1) >= N_n_6_0_state.currentLine.p1.x) {
-                N_n_6_0_state.currentValue = N_n_6_0_state.currentLine.p1.y
-            }
-        }
-    
-N_n_2_16_state.previous = N_n_2_16_outs_0 = N_n_2_16_state.coeff * N_m_n_2_16_0_sig_outs_0 + (1 - N_n_2_16_state.coeff) * N_n_2_16_state.previous
-
-        N_n_2_81_state.y = N_n_1_13_outs_0 + N_n_2_81_state.coef1 * N_n_2_81_state.ym1 + N_n_2_81_state.coef2 * N_n_2_81_state.ym2
-        N_n_2_81_outs_0 = N_n_2_81_state.gain * N_n_2_81_state.y
-        N_n_2_81_state.ym2 = N_n_2_81_state.ym1
-        N_n_2_81_state.ym1 = N_n_2_81_state.y
-    
-
-        N_n_7_0_outs_0 = N_n_7_0_state.currentValue
-        if (toFloat(FRAME) < N_n_7_0_state.currentLine.p1.x) {
-            N_n_7_0_state.currentValue += N_n_7_0_state.currentLine.dy
-            if (toFloat(FRAME + 1) >= N_n_7_0_state.currentLine.p1.x) {
-                N_n_7_0_state.currentValue = N_n_7_0_state.currentLine.p1.y
-            }
-        }
-    
-
-        N_n_2_82_state.y = N_n_1_13_outs_0 + N_n_2_82_state.coef1 * N_n_2_82_state.ym1 + N_n_2_82_state.coef2 * N_n_2_82_state.ym2
-        N_n_2_82_outs_0 = N_n_2_82_state.gain * N_n_2_82_state.y
-        N_n_2_82_state.ym2 = N_n_2_82_state.ym1
-        N_n_2_82_state.ym1 = N_n_2_82_state.y
-    
-
-        N_n_8_0_outs_0 = N_n_8_0_state.currentValue
-        if (toFloat(FRAME) < N_n_8_0_state.currentLine.p1.x) {
-            N_n_8_0_state.currentValue += N_n_8_0_state.currentLine.dy
-            if (toFloat(FRAME + 1) >= N_n_8_0_state.currentLine.p1.x) {
-                N_n_8_0_state.currentValue = N_n_8_0_state.currentLine.p1.y
-            }
-        }
-    
-N_n_2_63_state.previous = N_n_2_63_outs_0 = N_n_2_63_state.coeff * (((N_n_2_77_outs_0 * N_n_3_0_outs_0) + (N_n_2_78_outs_0 * N_n_4_0_outs_0) + (N_n_2_79_outs_0 * N_n_5_0_outs_0) + (N_n_2_80_outs_0 * N_n_6_0_outs_0) + ((N_n_2_16_outs_0 * N_n_2_81_outs_0) * N_n_7_0_outs_0) + (N_n_2_82_outs_0 * N_n_8_0_outs_0)) * (N_m_n_2_7_1_sig_state.currentValue)) + (1 - N_n_2_63_state.coeff) * N_n_2_63_state.previous
-
-        N_n_2_94_outs_0 = N_n_2_94_state.currentValue
-        if (toFloat(FRAME) < N_n_2_94_state.currentLine.p1.x) {
-            N_n_2_94_state.currentValue += N_n_2_94_state.currentLine.dy
-            if (toFloat(FRAME + 1) >= N_n_2_94_state.currentLine.p1.x) {
-                N_n_2_94_state.currentValue = N_n_2_94_state.currentLine.p1.y
-            }
-        }
-    
-
-        N_n_2_96_outs_0 = N_n_2_96_state.currentValue
-        if (toFloat(FRAME) < N_n_2_96_state.currentLine.p1.x) {
-            N_n_2_96_state.currentValue += N_n_2_96_state.currentLine.dy
-            if (toFloat(FRAME + 1) >= N_n_2_96_state.currentLine.p1.x) {
-                N_n_2_96_state.currentValue = N_n_2_96_state.currentLine.p1.y
-            }
-        }
-    
-N_n_1_18_outs_0 = ((N_n_2_63_outs_0 * N_n_2_94_outs_0) + (N_n_1_13_outs_0 * N_n_2_96_outs_0)) * (N_m_n_1_18_1_sig_state.currentValue)
+N_n_1_13_outs_0 = ((Math.max(Math.min(N_n_0_8_state.maxValue, (N_n_0_19_outs_0 * ((G_funcs_pow((G_funcs_pow(N_n_0_39_outs_0, (N_m_n_0_12_1_sig_state.currentValue))), (N_m_n_0_44_1_sig_state.currentValue))) * N_n_0_43_outs_0))), N_n_0_8_state.minValue)) + (N_m_n_1_31_1_sig_state.currentValue)) + (N_m_n_1_13_1_sig_state.currentValue)
 
         N_n_24_77_state.y = N_n_1_13_outs_0 + N_n_24_77_state.coef1 * N_n_24_77_state.ym1 + N_n_24_77_state.coef2 * N_n_24_77_state.ym2
         N_n_24_77_outs_0 = N_n_24_77_state.gain * N_n_24_77_state.y
@@ -28337,10 +28004,343 @@ N_n_24_63_state.previous = N_n_24_63_outs_0 = N_n_24_63_state.coeff * (((N_n_24_
             }
         }
     
-N_n_1_19_outs_0 = ((N_n_24_63_outs_0 * N_n_24_94_outs_0) + (N_n_1_13_outs_0 * N_n_24_96_outs_0)) * (N_m_n_1_19_1_sig_state.currentValue)
-N_n_0_40_state.previous = N_n_0_40_outs_0 = N_n_0_40_state.coeff * (G_funcs_pow((N_n_1_15_outs_0 + N_n_1_16_outs_0 + N_n_1_18_outs_0 + N_n_1_19_outs_0), (N_m_n_0_27_1_sig_state.currentValue))) + (1 - N_n_0_40_state.coeff) * N_n_0_40_state.previous
+N_n_1_32_outs_0 = ((N_n_24_63_outs_0 * N_n_24_94_outs_0) + (N_n_1_13_outs_0 * N_n_24_96_outs_0)) * (N_m_n_1_32_1_sig_state.currentValue)
+
+        N_n_2_77_state.y = N_n_1_13_outs_0 + N_n_2_77_state.coef1 * N_n_2_77_state.ym1 + N_n_2_77_state.coef2 * N_n_2_77_state.ym2
+        N_n_2_77_outs_0 = N_n_2_77_state.gain * N_n_2_77_state.y
+        N_n_2_77_state.ym2 = N_n_2_77_state.ym1
+        N_n_2_77_state.ym1 = N_n_2_77_state.y
+    
+
+        N_n_3_0_outs_0 = N_n_3_0_state.currentValue
+        if (toFloat(FRAME) < N_n_3_0_state.currentLine.p1.x) {
+            N_n_3_0_state.currentValue += N_n_3_0_state.currentLine.dy
+            if (toFloat(FRAME + 1) >= N_n_3_0_state.currentLine.p1.x) {
+                N_n_3_0_state.currentValue = N_n_3_0_state.currentLine.p1.y
+            }
+        }
+    
+
+        N_n_2_78_state.y = N_n_1_13_outs_0 + N_n_2_78_state.coef1 * N_n_2_78_state.ym1 + N_n_2_78_state.coef2 * N_n_2_78_state.ym2
+        N_n_2_78_outs_0 = N_n_2_78_state.gain * N_n_2_78_state.y
+        N_n_2_78_state.ym2 = N_n_2_78_state.ym1
+        N_n_2_78_state.ym1 = N_n_2_78_state.y
+    
+
+        N_n_4_0_outs_0 = N_n_4_0_state.currentValue
+        if (toFloat(FRAME) < N_n_4_0_state.currentLine.p1.x) {
+            N_n_4_0_state.currentValue += N_n_4_0_state.currentLine.dy
+            if (toFloat(FRAME + 1) >= N_n_4_0_state.currentLine.p1.x) {
+                N_n_4_0_state.currentValue = N_n_4_0_state.currentLine.p1.y
+            }
+        }
+    
+
+        N_n_2_79_state.y = N_n_1_13_outs_0 + N_n_2_79_state.coef1 * N_n_2_79_state.ym1 + N_n_2_79_state.coef2 * N_n_2_79_state.ym2
+        N_n_2_79_outs_0 = N_n_2_79_state.gain * N_n_2_79_state.y
+        N_n_2_79_state.ym2 = N_n_2_79_state.ym1
+        N_n_2_79_state.ym1 = N_n_2_79_state.y
+    
+
+        N_n_5_0_outs_0 = N_n_5_0_state.currentValue
+        if (toFloat(FRAME) < N_n_5_0_state.currentLine.p1.x) {
+            N_n_5_0_state.currentValue += N_n_5_0_state.currentLine.dy
+            if (toFloat(FRAME + 1) >= N_n_5_0_state.currentLine.p1.x) {
+                N_n_5_0_state.currentValue = N_n_5_0_state.currentLine.p1.y
+            }
+        }
+    
+
+        N_n_2_80_state.y = N_n_1_13_outs_0 + N_n_2_80_state.coef1 * N_n_2_80_state.ym1 + N_n_2_80_state.coef2 * N_n_2_80_state.ym2
+        N_n_2_80_outs_0 = N_n_2_80_state.gain * N_n_2_80_state.y
+        N_n_2_80_state.ym2 = N_n_2_80_state.ym1
+        N_n_2_80_state.ym1 = N_n_2_80_state.y
+    
+
+        N_n_6_0_outs_0 = N_n_6_0_state.currentValue
+        if (toFloat(FRAME) < N_n_6_0_state.currentLine.p1.x) {
+            N_n_6_0_state.currentValue += N_n_6_0_state.currentLine.dy
+            if (toFloat(FRAME + 1) >= N_n_6_0_state.currentLine.p1.x) {
+                N_n_6_0_state.currentValue = N_n_6_0_state.currentLine.p1.y
+            }
+        }
+    
+N_n_2_16_state.previous = N_n_2_16_outs_0 = N_n_2_16_state.coeff * N_m_n_2_16_0_sig_outs_0 + (1 - N_n_2_16_state.coeff) * N_n_2_16_state.previous
+
+        N_n_2_81_state.y = N_n_1_13_outs_0 + N_n_2_81_state.coef1 * N_n_2_81_state.ym1 + N_n_2_81_state.coef2 * N_n_2_81_state.ym2
+        N_n_2_81_outs_0 = N_n_2_81_state.gain * N_n_2_81_state.y
+        N_n_2_81_state.ym2 = N_n_2_81_state.ym1
+        N_n_2_81_state.ym1 = N_n_2_81_state.y
+    
+
+        N_n_7_0_outs_0 = N_n_7_0_state.currentValue
+        if (toFloat(FRAME) < N_n_7_0_state.currentLine.p1.x) {
+            N_n_7_0_state.currentValue += N_n_7_0_state.currentLine.dy
+            if (toFloat(FRAME + 1) >= N_n_7_0_state.currentLine.p1.x) {
+                N_n_7_0_state.currentValue = N_n_7_0_state.currentLine.p1.y
+            }
+        }
+    
+
+        N_n_2_82_state.y = N_n_1_13_outs_0 + N_n_2_82_state.coef1 * N_n_2_82_state.ym1 + N_n_2_82_state.coef2 * N_n_2_82_state.ym2
+        N_n_2_82_outs_0 = N_n_2_82_state.gain * N_n_2_82_state.y
+        N_n_2_82_state.ym2 = N_n_2_82_state.ym1
+        N_n_2_82_state.ym1 = N_n_2_82_state.y
+    
+
+        N_n_8_0_outs_0 = N_n_8_0_state.currentValue
+        if (toFloat(FRAME) < N_n_8_0_state.currentLine.p1.x) {
+            N_n_8_0_state.currentValue += N_n_8_0_state.currentLine.dy
+            if (toFloat(FRAME + 1) >= N_n_8_0_state.currentLine.p1.x) {
+                N_n_8_0_state.currentValue = N_n_8_0_state.currentLine.p1.y
+            }
+        }
+    
+N_n_2_63_state.previous = N_n_2_63_outs_0 = N_n_2_63_state.coeff * (((N_n_2_77_outs_0 * N_n_3_0_outs_0) + (N_n_2_78_outs_0 * N_n_4_0_outs_0) + (N_n_2_79_outs_0 * N_n_5_0_outs_0) + (N_n_2_80_outs_0 * N_n_6_0_outs_0) + ((N_n_2_16_outs_0 * N_n_2_81_outs_0) * N_n_7_0_outs_0) + (N_n_2_82_outs_0 * N_n_8_0_outs_0)) * (N_m_n_2_7_1_sig_state.currentValue)) + (1 - N_n_2_63_state.coeff) * N_n_2_63_state.previous
+
+        N_n_2_94_outs_0 = N_n_2_94_state.currentValue
+        if (toFloat(FRAME) < N_n_2_94_state.currentLine.p1.x) {
+            N_n_2_94_state.currentValue += N_n_2_94_state.currentLine.dy
+            if (toFloat(FRAME + 1) >= N_n_2_94_state.currentLine.p1.x) {
+                N_n_2_94_state.currentValue = N_n_2_94_state.currentLine.p1.y
+            }
+        }
+    
+
+        N_n_2_96_outs_0 = N_n_2_96_state.currentValue
+        if (toFloat(FRAME) < N_n_2_96_state.currentLine.p1.x) {
+            N_n_2_96_state.currentValue += N_n_2_96_state.currentLine.dy
+            if (toFloat(FRAME + 1) >= N_n_2_96_state.currentLine.p1.x) {
+                N_n_2_96_state.currentValue = N_n_2_96_state.currentLine.p1.y
+            }
+        }
+    
+N_n_1_33_outs_0 = ((N_n_2_63_outs_0 * N_n_2_94_outs_0) + (N_n_1_13_outs_0 * N_n_2_96_outs_0)) * (N_m_n_1_33_1_sig_state.currentValue)
+
+        N_n_10_77_state.y = N_n_1_13_outs_0 + N_n_10_77_state.coef1 * N_n_10_77_state.ym1 + N_n_10_77_state.coef2 * N_n_10_77_state.ym2
+        N_n_10_77_outs_0 = N_n_10_77_state.gain * N_n_10_77_state.y
+        N_n_10_77_state.ym2 = N_n_10_77_state.ym1
+        N_n_10_77_state.ym1 = N_n_10_77_state.y
+    
+
+        N_n_11_0_outs_0 = N_n_11_0_state.currentValue
+        if (toFloat(FRAME) < N_n_11_0_state.currentLine.p1.x) {
+            N_n_11_0_state.currentValue += N_n_11_0_state.currentLine.dy
+            if (toFloat(FRAME + 1) >= N_n_11_0_state.currentLine.p1.x) {
+                N_n_11_0_state.currentValue = N_n_11_0_state.currentLine.p1.y
+            }
+        }
+    
+
+        N_n_10_78_state.y = N_n_1_13_outs_0 + N_n_10_78_state.coef1 * N_n_10_78_state.ym1 + N_n_10_78_state.coef2 * N_n_10_78_state.ym2
+        N_n_10_78_outs_0 = N_n_10_78_state.gain * N_n_10_78_state.y
+        N_n_10_78_state.ym2 = N_n_10_78_state.ym1
+        N_n_10_78_state.ym1 = N_n_10_78_state.y
+    
+
+        N_n_12_0_outs_0 = N_n_12_0_state.currentValue
+        if (toFloat(FRAME) < N_n_12_0_state.currentLine.p1.x) {
+            N_n_12_0_state.currentValue += N_n_12_0_state.currentLine.dy
+            if (toFloat(FRAME + 1) >= N_n_12_0_state.currentLine.p1.x) {
+                N_n_12_0_state.currentValue = N_n_12_0_state.currentLine.p1.y
+            }
+        }
+    
+
+        N_n_10_79_state.y = N_n_1_13_outs_0 + N_n_10_79_state.coef1 * N_n_10_79_state.ym1 + N_n_10_79_state.coef2 * N_n_10_79_state.ym2
+        N_n_10_79_outs_0 = N_n_10_79_state.gain * N_n_10_79_state.y
+        N_n_10_79_state.ym2 = N_n_10_79_state.ym1
+        N_n_10_79_state.ym1 = N_n_10_79_state.y
+    
+
+        N_n_13_0_outs_0 = N_n_13_0_state.currentValue
+        if (toFloat(FRAME) < N_n_13_0_state.currentLine.p1.x) {
+            N_n_13_0_state.currentValue += N_n_13_0_state.currentLine.dy
+            if (toFloat(FRAME + 1) >= N_n_13_0_state.currentLine.p1.x) {
+                N_n_13_0_state.currentValue = N_n_13_0_state.currentLine.p1.y
+            }
+        }
+    
+
+        N_n_10_80_state.y = N_n_1_13_outs_0 + N_n_10_80_state.coef1 * N_n_10_80_state.ym1 + N_n_10_80_state.coef2 * N_n_10_80_state.ym2
+        N_n_10_80_outs_0 = N_n_10_80_state.gain * N_n_10_80_state.y
+        N_n_10_80_state.ym2 = N_n_10_80_state.ym1
+        N_n_10_80_state.ym1 = N_n_10_80_state.y
+    
+
+        N_n_14_0_outs_0 = N_n_14_0_state.currentValue
+        if (toFloat(FRAME) < N_n_14_0_state.currentLine.p1.x) {
+            N_n_14_0_state.currentValue += N_n_14_0_state.currentLine.dy
+            if (toFloat(FRAME + 1) >= N_n_14_0_state.currentLine.p1.x) {
+                N_n_14_0_state.currentValue = N_n_14_0_state.currentLine.p1.y
+            }
+        }
+    
+N_n_10_16_state.previous = N_n_10_16_outs_0 = N_n_10_16_state.coeff * N_m_n_10_16_0_sig_outs_0 + (1 - N_n_10_16_state.coeff) * N_n_10_16_state.previous
+
+        N_n_10_81_state.y = N_n_1_13_outs_0 + N_n_10_81_state.coef1 * N_n_10_81_state.ym1 + N_n_10_81_state.coef2 * N_n_10_81_state.ym2
+        N_n_10_81_outs_0 = N_n_10_81_state.gain * N_n_10_81_state.y
+        N_n_10_81_state.ym2 = N_n_10_81_state.ym1
+        N_n_10_81_state.ym1 = N_n_10_81_state.y
+    
+
+        N_n_15_0_outs_0 = N_n_15_0_state.currentValue
+        if (toFloat(FRAME) < N_n_15_0_state.currentLine.p1.x) {
+            N_n_15_0_state.currentValue += N_n_15_0_state.currentLine.dy
+            if (toFloat(FRAME + 1) >= N_n_15_0_state.currentLine.p1.x) {
+                N_n_15_0_state.currentValue = N_n_15_0_state.currentLine.p1.y
+            }
+        }
+    
+
+        N_n_10_82_state.y = N_n_1_13_outs_0 + N_n_10_82_state.coef1 * N_n_10_82_state.ym1 + N_n_10_82_state.coef2 * N_n_10_82_state.ym2
+        N_n_10_82_outs_0 = N_n_10_82_state.gain * N_n_10_82_state.y
+        N_n_10_82_state.ym2 = N_n_10_82_state.ym1
+        N_n_10_82_state.ym1 = N_n_10_82_state.y
+    
+
+        N_n_16_0_outs_0 = N_n_16_0_state.currentValue
+        if (toFloat(FRAME) < N_n_16_0_state.currentLine.p1.x) {
+            N_n_16_0_state.currentValue += N_n_16_0_state.currentLine.dy
+            if (toFloat(FRAME + 1) >= N_n_16_0_state.currentLine.p1.x) {
+                N_n_16_0_state.currentValue = N_n_16_0_state.currentLine.p1.y
+            }
+        }
+    
+N_n_10_63_state.previous = N_n_10_63_outs_0 = N_n_10_63_state.coeff * (((N_n_10_77_outs_0 * N_n_11_0_outs_0) + (N_n_10_78_outs_0 * N_n_12_0_outs_0) + (N_n_10_79_outs_0 * N_n_13_0_outs_0) + (N_n_10_80_outs_0 * N_n_14_0_outs_0) + ((N_n_10_16_outs_0 * N_n_10_81_outs_0) * N_n_15_0_outs_0) + (N_n_10_82_outs_0 * N_n_16_0_outs_0)) * (N_m_n_10_7_1_sig_state.currentValue)) + (1 - N_n_10_63_state.coeff) * N_n_10_63_state.previous
+
+        N_n_10_94_outs_0 = N_n_10_94_state.currentValue
+        if (toFloat(FRAME) < N_n_10_94_state.currentLine.p1.x) {
+            N_n_10_94_state.currentValue += N_n_10_94_state.currentLine.dy
+            if (toFloat(FRAME + 1) >= N_n_10_94_state.currentLine.p1.x) {
+                N_n_10_94_state.currentValue = N_n_10_94_state.currentLine.p1.y
+            }
+        }
+    
+
+        N_n_10_96_outs_0 = N_n_10_96_state.currentValue
+        if (toFloat(FRAME) < N_n_10_96_state.currentLine.p1.x) {
+            N_n_10_96_state.currentValue += N_n_10_96_state.currentLine.dy
+            if (toFloat(FRAME + 1) >= N_n_10_96_state.currentLine.p1.x) {
+                N_n_10_96_state.currentValue = N_n_10_96_state.currentLine.p1.y
+            }
+        }
+    
+N_n_1_34_outs_0 = ((N_n_10_63_outs_0 * N_n_10_94_outs_0) + (N_n_1_13_outs_0 * N_n_10_96_outs_0)) * (N_m_n_1_34_1_sig_state.currentValue)
+
+        N_n_17_77_state.y = N_n_1_13_outs_0 + N_n_17_77_state.coef1 * N_n_17_77_state.ym1 + N_n_17_77_state.coef2 * N_n_17_77_state.ym2
+        N_n_17_77_outs_0 = N_n_17_77_state.gain * N_n_17_77_state.y
+        N_n_17_77_state.ym2 = N_n_17_77_state.ym1
+        N_n_17_77_state.ym1 = N_n_17_77_state.y
+    
+
+        N_n_18_0_outs_0 = N_n_18_0_state.currentValue
+        if (toFloat(FRAME) < N_n_18_0_state.currentLine.p1.x) {
+            N_n_18_0_state.currentValue += N_n_18_0_state.currentLine.dy
+            if (toFloat(FRAME + 1) >= N_n_18_0_state.currentLine.p1.x) {
+                N_n_18_0_state.currentValue = N_n_18_0_state.currentLine.p1.y
+            }
+        }
+    
+
+        N_n_17_78_state.y = N_n_1_13_outs_0 + N_n_17_78_state.coef1 * N_n_17_78_state.ym1 + N_n_17_78_state.coef2 * N_n_17_78_state.ym2
+        N_n_17_78_outs_0 = N_n_17_78_state.gain * N_n_17_78_state.y
+        N_n_17_78_state.ym2 = N_n_17_78_state.ym1
+        N_n_17_78_state.ym1 = N_n_17_78_state.y
+    
+
+        N_n_19_0_outs_0 = N_n_19_0_state.currentValue
+        if (toFloat(FRAME) < N_n_19_0_state.currentLine.p1.x) {
+            N_n_19_0_state.currentValue += N_n_19_0_state.currentLine.dy
+            if (toFloat(FRAME + 1) >= N_n_19_0_state.currentLine.p1.x) {
+                N_n_19_0_state.currentValue = N_n_19_0_state.currentLine.p1.y
+            }
+        }
+    
+
+        N_n_17_79_state.y = N_n_1_13_outs_0 + N_n_17_79_state.coef1 * N_n_17_79_state.ym1 + N_n_17_79_state.coef2 * N_n_17_79_state.ym2
+        N_n_17_79_outs_0 = N_n_17_79_state.gain * N_n_17_79_state.y
+        N_n_17_79_state.ym2 = N_n_17_79_state.ym1
+        N_n_17_79_state.ym1 = N_n_17_79_state.y
+    
+
+        N_n_20_0_outs_0 = N_n_20_0_state.currentValue
+        if (toFloat(FRAME) < N_n_20_0_state.currentLine.p1.x) {
+            N_n_20_0_state.currentValue += N_n_20_0_state.currentLine.dy
+            if (toFloat(FRAME + 1) >= N_n_20_0_state.currentLine.p1.x) {
+                N_n_20_0_state.currentValue = N_n_20_0_state.currentLine.p1.y
+            }
+        }
+    
+
+        N_n_17_80_state.y = N_n_1_13_outs_0 + N_n_17_80_state.coef1 * N_n_17_80_state.ym1 + N_n_17_80_state.coef2 * N_n_17_80_state.ym2
+        N_n_17_80_outs_0 = N_n_17_80_state.gain * N_n_17_80_state.y
+        N_n_17_80_state.ym2 = N_n_17_80_state.ym1
+        N_n_17_80_state.ym1 = N_n_17_80_state.y
+    
+
+        N_n_21_0_outs_0 = N_n_21_0_state.currentValue
+        if (toFloat(FRAME) < N_n_21_0_state.currentLine.p1.x) {
+            N_n_21_0_state.currentValue += N_n_21_0_state.currentLine.dy
+            if (toFloat(FRAME + 1) >= N_n_21_0_state.currentLine.p1.x) {
+                N_n_21_0_state.currentValue = N_n_21_0_state.currentLine.p1.y
+            }
+        }
+    
+N_n_17_16_state.previous = N_n_17_16_outs_0 = N_n_17_16_state.coeff * N_m_n_17_16_0_sig_outs_0 + (1 - N_n_17_16_state.coeff) * N_n_17_16_state.previous
+
+        N_n_17_81_state.y = N_n_1_13_outs_0 + N_n_17_81_state.coef1 * N_n_17_81_state.ym1 + N_n_17_81_state.coef2 * N_n_17_81_state.ym2
+        N_n_17_81_outs_0 = N_n_17_81_state.gain * N_n_17_81_state.y
+        N_n_17_81_state.ym2 = N_n_17_81_state.ym1
+        N_n_17_81_state.ym1 = N_n_17_81_state.y
+    
+
+        N_n_22_0_outs_0 = N_n_22_0_state.currentValue
+        if (toFloat(FRAME) < N_n_22_0_state.currentLine.p1.x) {
+            N_n_22_0_state.currentValue += N_n_22_0_state.currentLine.dy
+            if (toFloat(FRAME + 1) >= N_n_22_0_state.currentLine.p1.x) {
+                N_n_22_0_state.currentValue = N_n_22_0_state.currentLine.p1.y
+            }
+        }
+    
+
+        N_n_17_82_state.y = N_n_1_13_outs_0 + N_n_17_82_state.coef1 * N_n_17_82_state.ym1 + N_n_17_82_state.coef2 * N_n_17_82_state.ym2
+        N_n_17_82_outs_0 = N_n_17_82_state.gain * N_n_17_82_state.y
+        N_n_17_82_state.ym2 = N_n_17_82_state.ym1
+        N_n_17_82_state.ym1 = N_n_17_82_state.y
+    
+
+        N_n_23_0_outs_0 = N_n_23_0_state.currentValue
+        if (toFloat(FRAME) < N_n_23_0_state.currentLine.p1.x) {
+            N_n_23_0_state.currentValue += N_n_23_0_state.currentLine.dy
+            if (toFloat(FRAME + 1) >= N_n_23_0_state.currentLine.p1.x) {
+                N_n_23_0_state.currentValue = N_n_23_0_state.currentLine.p1.y
+            }
+        }
+    
+N_n_17_63_state.previous = N_n_17_63_outs_0 = N_n_17_63_state.coeff * (((N_n_17_77_outs_0 * N_n_18_0_outs_0) + (N_n_17_78_outs_0 * N_n_19_0_outs_0) + (N_n_17_79_outs_0 * N_n_20_0_outs_0) + (N_n_17_80_outs_0 * N_n_21_0_outs_0) + ((N_n_17_16_outs_0 * N_n_17_81_outs_0) * N_n_22_0_outs_0) + (N_n_17_82_outs_0 * N_n_23_0_outs_0)) * (N_m_n_17_7_1_sig_state.currentValue)) + (1 - N_n_17_63_state.coeff) * N_n_17_63_state.previous
+
+        N_n_17_94_outs_0 = N_n_17_94_state.currentValue
+        if (toFloat(FRAME) < N_n_17_94_state.currentLine.p1.x) {
+            N_n_17_94_state.currentValue += N_n_17_94_state.currentLine.dy
+            if (toFloat(FRAME + 1) >= N_n_17_94_state.currentLine.p1.x) {
+                N_n_17_94_state.currentValue = N_n_17_94_state.currentLine.p1.y
+            }
+        }
+    
+
+        N_n_17_96_outs_0 = N_n_17_96_state.currentValue
+        if (toFloat(FRAME) < N_n_17_96_state.currentLine.p1.x) {
+            N_n_17_96_state.currentValue += N_n_17_96_state.currentLine.dy
+            if (toFloat(FRAME + 1) >= N_n_17_96_state.currentLine.p1.x) {
+                N_n_17_96_state.currentValue = N_n_17_96_state.currentLine.p1.y
+            }
+        }
+    
+N_n_1_35_outs_0 = ((N_n_17_63_outs_0 * N_n_17_94_outs_0) + (N_n_1_13_outs_0 * N_n_17_96_outs_0)) * (N_m_n_1_35_1_sig_state.currentValue)
+N_n_0_40_state.previous = N_n_0_40_outs_0 = N_n_0_40_state.coeff * (G_funcs_pow((N_n_1_32_outs_0 + N_n_1_33_outs_0 + N_n_1_34_outs_0 + N_n_1_35_outs_0), (N_m_n_0_27_1_sig_state.currentValue))) + (1 - N_n_0_40_state.coeff) * N_n_0_40_state.previous
 N_n_0_37_state.previous = N_n_0_37_outs_0 = N_n_0_37_state.coeff * N_m_n_0_37_0_sig_outs_0 + (1 - N_n_0_37_state.coeff) * N_n_0_37_state.previous
-N_n_0_25_outs_0 = ((G_funcs_pow((G_funcs_pow(N_n_0_40_outs_0, (N_m_n_0_28_1_sig_state.currentValue))), N_n_0_37_outs_0)) * N_n_0_43_outs_0) * (N_n_1_15_outs_0 + N_n_1_16_outs_0 + N_n_1_18_outs_0 + N_n_1_19_outs_0)
+N_n_0_25_outs_0 = ((G_funcs_pow((G_funcs_pow(N_n_0_40_outs_0, (N_m_n_0_28_1_sig_state.currentValue))), N_n_0_37_outs_0)) * N_n_0_43_outs_0) * (N_n_1_32_outs_0 + N_n_1_33_outs_0 + N_n_1_34_outs_0 + N_n_1_35_outs_0)
 
         N_n_59_73_outs_0 = N_n_59_73_state.currentValue
         if (toFloat(FRAME) < N_n_59_73_state.currentLine.p1.x) {
