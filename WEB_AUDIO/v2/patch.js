@@ -2857,6 +2857,10 @@ rightOp: 0,
 const N_m_n_0_43_0_sig_state = {
                                 currentValue: 0,
                             }
+const N_n_0_48_state = {
+                                leftOp: 0,
+rightOp: 0,
+                            }
 const N_n_1_25_state = {
                                 msgSpecs: [],
                             }
@@ -15528,7 +15532,7 @@ function N_n_ioSnd_n_0_2_0_rcvs_0(m) {
 function N_n_0_34_rcvs_0(m) {
                             
             N_n_0_42_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
-N_n_1_15_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+N_n_0_48_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
 N_n_0_13_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
             return
         
@@ -15571,6 +15575,21 @@ function N_m_n_0_43_0_sig_rcvs_0(m) {
     }
 
                             throw new Error('Node "m_n_0_43_0_sig", inlet "0", unsupported message : ' + G_msg_display(m))
+                        }
+
+function N_n_0_48_rcvs_0(m) {
+                            
+                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
+                        NT_pow_setLeft(N_n_0_48_state, G_msg_readFloatToken(m, 0))
+                        N_n_1_15_rcvs_0(G_msg_floats([G_funcs_pow(N_n_0_48_state.leftOp, N_n_0_48_state.rightOp)]))
+                        return
+                    
+                    } else if (G_bangUtils_isBang(m)) {
+                        N_n_1_15_rcvs_0(G_msg_floats([G_funcs_pow(N_n_0_48_state.leftOp, N_n_0_48_state.rightOp)]))
+                        return
+                    }
+                
+                            throw new Error('Node "n_0_48", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
 function N_n_1_15_rcvs_0(m) {
@@ -24660,6 +24679,10 @@ N_n_58_1_state.msgSpecs[0].outMessage = G_msg_create(N_n_58_1_state.msgSpecs[0].
         
 
 
+
+            NT_pow_setLeft(N_n_0_48_state, 0)
+            NT_pow_setRight(N_n_0_48_state, 2)
+        
 
 
             N_n_1_25_state.msgSpecs = [
