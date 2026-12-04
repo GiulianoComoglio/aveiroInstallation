@@ -472,7 +472,7 @@
         VAGain.gain.value = 1;
 
         const distDel = audioContext.createDelay();
-        distDel.delayTime = 0;
+        distDel.delayTime = 0.3; // initialized at 300ms and not altered, only wet and dry
 
         const delFeedback = audioContext.createGain();
         delFeedback.gain.value = 0;
@@ -1224,7 +1224,7 @@
             if (id === 'graph-3') {
                 distLop.frequency.setTargetAtTime(20000 - ((1 - py) * (1 - py) * 19000), audioContext.currentTime, SHORT_RAMP_TIME);
 
-                distDel.delayTime.setTargetAtTime(0.1 * Math.pow(1 - py, 3), audioContext.currentTime, LONG_RAMP_TIME);
+                // distDel.delayTime.setTargetAtTime(0.1 * Math.pow(1 - py, 3), audioContext.currentTime, LONG_RAMP_TIME);
                 
                 delFeedback.gain.setTargetAtTime(Math.pow(1 - px , 2) * 0.5 + 0.2, audioContext.currentTime, SHORT_RAMP_TIME);
 
