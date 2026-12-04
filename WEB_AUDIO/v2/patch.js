@@ -24681,7 +24681,7 @@ N_n_58_1_state.msgSpecs[0].outMessage = G_msg_create(N_n_58_1_state.msgSpecs[0].
 
 
             NT_pow_setLeft(N_n_0_48_state, 0)
-            NT_pow_setRight(N_n_0_48_state, 2)
+            NT_pow_setRight(N_n_0_48_state, 4)
         
 
 

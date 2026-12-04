@@ -2801,7 +2801,7 @@
 #X obj 539 779 lop~ 10000;
 #X obj 259 779 lop~ 10000;
 #X obj 359 559 float -1;
-#X obj 459 179 pow 2;
+#X obj 459 179 pow 4;
 #X connect 0 0 15 2;
 #X connect 1 0 16 0;
 #X connect 2 0 14 1;
