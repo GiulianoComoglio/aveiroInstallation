@@ -472,7 +472,7 @@
         VAGain.gain.value = 1;
 
         const distDel = audioContext.createDelay();
-        distDel.delayTime = 0.3; // initialized at 300ms and not altered, only wet and dry
+        distDel.delayTime.value = 0.3; // initialized at 300ms and not altered, only wet and dry
 
         const delFeedback = audioContext.createGain();
         delFeedback.gain.value = 0;
