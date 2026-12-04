@@ -24701,7 +24701,7 @@ N_n_58_1_state.msgSpecs[0].outMessage = G_msg_create(N_n_58_1_state.msgSpecs[0].
 
 
             NT_pow_setLeft(N_n_1_38_state, 0)
-            NT_pow_setRight(N_n_1_38_state, 0.125)
+            NT_pow_setRight(N_n_1_38_state, 0.5)
         
 
             N_n_1_25_state.msgSpecs = [
@@ -24753,7 +24753,7 @@ N_n_1_25_state.msgSpecs[0].outMessage = G_msg_create(N_n_1_25_state.msgSpecs[0].
         
 
             NT_pow_setLeft(N_n_1_39_state, 0)
-            NT_pow_setRight(N_n_1_39_state, 8)
+            NT_pow_setRight(N_n_1_39_state, 2)
         
 
             N_n_1_27_state.msgSpecs = [

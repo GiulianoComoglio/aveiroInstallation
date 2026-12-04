@@ -13,7 +13,7 @@
 #X obj 239 99 pow~ 2;
 #X obj 239 139 pow~ 0.5;
 #X obj 339 179 max 0.0125;
-#N canvas 733 172 450 300 valence 0;
+#N canvas 733 172 450 300 valence 1;
 #X obj 819 19 inlet Vx;
 #X obj 959 19 inlet Vy;
 #X obj 659 719 outlet~ L;
@@ -2486,8 +2486,8 @@
 #X connect 91 0 80 1;
 #X connect 92 0 61 0;
 #X restore 1499 419 pd NEW_VALENCE_15_R;
-#X obj 979 519 pow 0.125;
-#X obj 1039 519 pow 8;
+#X obj 979 519 pow 0.5;
+#X obj 1039 519 pow 2;
 #X connect 0 0 13 0;
 #X connect 1 0 15 0;
 #X connect 3 0 16 0;
