@@ -464,8 +464,8 @@
 
         const sourceNode = audioContext.createMediaElementSource(listenAudioPlayer);
 
-        const dryGain = audioContext.createGain();
-        dryGain.gain.value = 1;
+        const VAGain = audioContext.createGain();
+        VAGain.gain.value = 1;
 
         const distDel = audioContext.createDelay();
         distDel.delayTime = 0;
@@ -585,15 +585,15 @@
                 });
 
                 sourceNode.connect(inGain);
+
                 inGain.connect(webpdNode);
 
                 // webpdNode.connect(audioContext.destination); // TEMPORARY BUG TRACK FOR REDMI 9T
 
-                webpdNode.connect(dryGain);
+                webpdNode.connect(VAGain);
+                VAGain.connect(audioContext.destination);
+
                 webpdNode.connect(distLop);
-
-                dryGain.connect(audioContext.destination);
-
                 // distLop.connect(audioContext.destination); // TEMPORARY BUG TRACK FOR REDMI 9T
                 
                 // distLop.connect(verbNode);
@@ -607,7 +607,7 @@
                 // delFeedback.connect(verbNode);
                 delFeedback.connect(distLop);
                 
-                distDelGain.connect(audioContext.destination);
+                delFeedback.connect(audioContext.destination);
                 // verbGain.connect(audioContext.destination);
 
                 // solo ora il tempo audio può scorrere
@@ -1219,7 +1219,7 @@
                 
                 delFeedback.gain.setTargetAtTime(Math.pow(px , 2) * 0.5 + 0.2, audioContext.currentTime, SHORT_RAMP_TIME);
 
-                dryGain.gain.setTargetAtTime(Math.pow(1 - px, 2) * Math.pow(py, 2), audioContext.currentTime, LONG_RAMP_TIME);
+                VAGain.gain.setTargetAtTime(Math.pow(1 - px, 2) * Math.pow(py, 2), audioContext.currentTime, LONG_RAMP_TIME);
                 distDelGain.gain.setTargetAtTime(Math.pow(1 - py, 2), audioContext.currentTime, LONG_RAMP_TIME);
                 verbGain.gain.setTargetAtTime(Math.pow(px, 2), audioContext.currentTime, LONG_RAMP_TIME);
             }
