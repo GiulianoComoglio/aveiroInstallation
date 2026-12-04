@@ -243,7 +243,7 @@
 
         let FIRST_START = false;
 
-        const GAS_URL = 'https://script.google.com/macros/s/AKfycbzhPIEVQMn7WcpWjYvfQ8uq8ojvI5FLJMp43sufkaf-sxUdDKSXdgQzoLm-hUjI16xI/exec';
+        const GAS_URL = 'https://script.google.com/macros/s/AKfycbx83OoHNnApRrcSZDrRyJCMJAPnPGcvIXYXFMqyMZJ3l6-SshuTf6LSBY-Rkk5MqevKKg/exec';
 
         const tabStart = document.getElementById('tab-start');
         const motherDiv = document.getElementsByClassName('mother-div')[0];
@@ -1215,7 +1215,7 @@
             if (id === 'graph-3') {
                 distLop.frequency.setTargetAtTime(20000 - ((1 - py) * (1 - py) * 19000), audioContext.currentTime, SHORT_RAMP_TIME);
 
-                distDel.delayTime.setTargetAtTime(0.06 * Math.pow(1 - py, 3), audioContext.currentTime, LONG_RAMP_TIME);
+                distDel.delayTime.setTargetAtTime(0.1 * Math.pow(1 - py, 3), audioContext.currentTime, LONG_RAMP_TIME);
                 
                 delFeedback.gain.setTargetAtTime(Math.pow(px , 2) * 0.5 + 0.2, audioContext.currentTime, SHORT_RAMP_TIME);
 
