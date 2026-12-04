@@ -2857,10 +2857,6 @@ rightOp: 0,
 const N_m_n_0_43_0_sig_state = {
                                 currentValue: 0,
                             }
-const N_n_1_38_state = {
-                                leftOp: 0,
-rightOp: 0,
-                            }
 const N_n_1_25_state = {
                                 msgSpecs: [],
                             }
@@ -2873,10 +2869,6 @@ const N_n_1_23_state = {
                                 floatInputs: new Map(),
 stringInputs: new Map(),
 outputs: new Array(1),
-                            }
-const N_n_1_39_state = {
-                                leftOp: 0,
-rightOp: 0,
                             }
 const N_n_1_27_state = {
                                 msgSpecs: [],
@@ -15584,25 +15576,10 @@ function N_m_n_0_43_0_sig_rcvs_0(m) {
 function N_n_1_15_rcvs_0(m) {
                             
             N_n_1_23_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
-N_n_1_38_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
+N_n_1_25_rcvs_0(G_msg_floats([G_tokenConversion_toFloat(m, 0)]))
             return
         
                             throw new Error('Node "n_1_15", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_1_38_rcvs_0(m) {
-                            
-                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-                        NT_pow_setLeft(N_n_1_38_state, G_msg_readFloatToken(m, 0))
-                        N_n_1_25_rcvs_0(G_msg_floats([G_funcs_pow(N_n_1_38_state.leftOp, N_n_1_38_state.rightOp)]))
-                        return
-                    
-                    } else if (G_bangUtils_isBang(m)) {
-                        N_n_1_25_rcvs_0(G_msg_floats([G_funcs_pow(N_n_1_38_state.leftOp, N_n_1_38_state.rightOp)]))
-                        return
-                    }
-                
-                            throw new Error('Node "n_1_38", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
 function N_n_1_25_rcvs_0(m) {
@@ -15695,27 +15672,12 @@ function N_n_1_23_rcvs_0(m) {
                 
                     N_n_1_23_state.outputs[0] = +(1 - N_n_1_23_state.floatInputs.get(0))
             
-                    N_n_1_39_rcvs_0(G_msg_floats([N_n_1_23_state.outputs[0]]))
+                    N_n_1_27_rcvs_0(G_msg_floats([N_n_1_23_state.outputs[0]]))
                 
                 
                 return
             
                             throw new Error('Node "n_1_23", inlet "0", unsupported message : ' + G_msg_display(m))
-                        }
-
-function N_n_1_39_rcvs_0(m) {
-                            
-                    if (G_msg_isMatching(m, [G_msg_FLOAT_TOKEN])) {
-                        NT_pow_setLeft(N_n_1_39_state, G_msg_readFloatToken(m, 0))
-                        N_n_1_27_rcvs_0(G_msg_floats([G_funcs_pow(N_n_1_39_state.leftOp, N_n_1_39_state.rightOp)]))
-                        return
-                    
-                    } else if (G_bangUtils_isBang(m)) {
-                        N_n_1_27_rcvs_0(G_msg_floats([G_funcs_pow(N_n_1_39_state.leftOp, N_n_1_39_state.rightOp)]))
-                        return
-                    }
-                
-                            throw new Error('Node "n_1_39", inlet "0", unsupported message : ' + G_msg_display(m))
                         }
 
 function N_n_1_27_rcvs_0(m) {
@@ -24700,10 +24662,6 @@ N_n_58_1_state.msgSpecs[0].outMessage = G_msg_create(N_n_58_1_state.msgSpecs[0].
 
 
 
-            NT_pow_setLeft(N_n_1_38_state, 0)
-            NT_pow_setRight(N_n_1_38_state, 0.5)
-        
-
             N_n_1_25_state.msgSpecs = [
                 
                     {
@@ -24750,10 +24708,6 @@ N_n_1_25_state.msgSpecs[0].outMessage = G_msg_create(N_n_1_25_state.msgSpecs[0].
 
             N_n_1_23_state.floatInputs.set(0, 0)
             
-        
-
-            NT_pow_setLeft(N_n_1_39_state, 0)
-            NT_pow_setRight(N_n_1_39_state, 2)
         
 
             N_n_1_27_state.msgSpecs = [
