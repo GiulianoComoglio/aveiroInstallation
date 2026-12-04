@@ -26480,7 +26480,7 @@ N_n_0_25_outs_0 = ((G_funcs_pow((G_funcs_pow(N_n_0_40_outs_0, (N_m_n_0_28_1_sig_
     
 N_n_0_46_state.previous = N_n_0_46_outs_0 = N_n_0_46_state.coeff * ((N_n_0_25_outs_0 * N_n_59_73_outs_0) + ((N_n_0_25_outs_0 * N_n_59_70_outs_0) * N_n_59_75_outs_0)) + (1 - N_n_0_46_state.coeff) * N_n_0_46_state.previous
 N_n_1_11_outs_0 = N_n_1_20_outs_0 + (N_m_n_1_11_1_sig_state.currentValue)
-N_n_1_35_outs_0 = N_n_1_11_outs_0 * N_n_1_28_outs_0
+N_n_1_35_outs_0 = N_n_1_11_outs_0 * N_n_1_30_outs_0
 
         N_n_31_76_state.y = N_n_1_11_outs_0 + N_n_31_76_state.coef1 * N_n_31_76_state.ym1 + N_n_31_76_state.coef2 * N_n_31_76_state.ym2
         N_n_31_76_outs_0 = N_n_31_76_state.gain * N_n_31_76_state.y
@@ -26849,7 +26849,7 @@ N_n_52_15_state.previous = N_n_52_15_outs_0 = N_n_52_15_state.coeff * N_m_n_52_1
         }
     
 N_n_52_62_state.previous = N_n_52_62_outs_0 = N_n_52_62_state.coeff * (((N_n_52_76_outs_0 * N_n_53_0_outs_0) + (N_n_52_77_outs_0 * N_n_54_0_outs_0) + (N_n_52_78_outs_0 * N_n_55_0_outs_0) + (N_n_52_79_outs_0 * N_n_56_0_outs_0) + ((N_n_52_15_outs_0 * N_n_52_80_outs_0) * N_n_57_0_outs_0) + (N_n_52_81_outs_0 * N_n_58_0_outs_0)) * (N_m_n_52_7_1_sig_state.currentValue)) + (1 - N_n_52_62_state.coeff) * N_n_52_62_state.previous
-N_n_1_36_outs_0 = ((N_n_31_62_outs_0 * (N_m_n_1_38_1_sig_state.currentValue)) + (N_n_38_62_outs_0 * (N_m_n_1_39_1_sig_state.currentValue)) + (N_n_45_62_outs_0 * (N_m_n_1_40_1_sig_state.currentValue)) + (N_n_52_62_outs_0 * (N_m_n_1_41_1_sig_state.currentValue))) * N_n_1_30_outs_0
+N_n_1_36_outs_0 = ((N_n_31_62_outs_0 * (N_m_n_1_38_1_sig_state.currentValue)) + (N_n_38_62_outs_0 * (N_m_n_1_39_1_sig_state.currentValue)) + (N_n_45_62_outs_0 * (N_m_n_1_40_1_sig_state.currentValue)) + (N_n_52_62_outs_0 * (N_m_n_1_41_1_sig_state.currentValue))) * N_n_1_28_outs_0
 N_n_0_41_state.previous = N_n_0_41_outs_0 = N_n_0_41_state.coeff * (G_funcs_pow((N_n_1_35_outs_0 + N_n_1_36_outs_0), (N_m_n_0_23_1_sig_state.currentValue))) + (1 - N_n_0_41_state.coeff) * N_n_0_41_state.previous
 N_n_0_21_outs_0 = (N_n_1_35_outs_0 + N_n_1_36_outs_0) * ((G_funcs_pow((G_funcs_pow(N_n_0_41_outs_0, (N_m_n_0_24_1_sig_state.currentValue))), N_n_0_37_outs_0)) * N_n_0_43_outs_0)
 

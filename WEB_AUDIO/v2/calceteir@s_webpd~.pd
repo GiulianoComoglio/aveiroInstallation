@@ -347,11 +347,11 @@
 #X obj 899 459 *~ 0.125;
 #X obj 719 639 *~;
 #X obj 659 639 *~;
-#X obj 1059 539 expr 1 - $f1;
+#X obj 1039 539 expr 1 - $f1;
 #X obj 979 599 line~;
 #X msg 979 579 \$1 50;
-#X obj 1059 599 line~;
-#X msg 1059 579 \$1 50;
+#X obj 1039 599 line~;
+#X msg 1039 579 \$1 50;
 #N canvas 733 172 450 300 NEW_VALENCE_8_L 0;
 #X obj 59 19 inlet~;
 #X obj 79 439 mtof;
@@ -2551,10 +2551,10 @@
 #X connect 26 0 2 0;
 #X connect 27 0 31 0;
 #X connect 28 0 25 1;
-#X connect 28 0 35 1;
+#X connect 28 0 36 1;
 #X connect 29 0 28 0;
 #X connect 30 0 26 1;
-#X connect 30 0 36 1;
+#X connect 30 0 35 1;
 #X connect 31 0 30 0;
 #X connect 32 0 23 0;
 #X connect 33 0 22 0;
