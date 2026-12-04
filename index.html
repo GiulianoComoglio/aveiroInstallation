@@ -1217,7 +1217,7 @@
 
                 distDel.delayTime.setTargetAtTime(0.1 * Math.pow(1 - py, 3), audioContext.currentTime, LONG_RAMP_TIME);
                 
-                delFeedback.gain.setTargetAtTime(0.4 - (Math.pow(1 - px , 2) * 0.4), audioContext.currentTime, SHORT_RAMP_TIME);
+                delFeedback.gain.setTargetAtTime(Math.pow(px , 2) * 0.6), audioContext.currentTime, SHORT_RAMP_TIME);
 
                 dryGain.gain.setTargetAtTime(Math.pow(1 - px, 2) * Math.pow(py, 2), audioContext.currentTime, LONG_RAMP_TIME);
                 distDelGain.gain.setTargetAtTime(Math.pow(1 - py, 2), audioContext.currentTime, LONG_RAMP_TIME);
