@@ -176,19 +176,19 @@
                     <div class="interact-container">
                         <div class="triangle-graph" id="graph-1">
                             <svg viewBox="0 0 100 100" preserveAspectRatio="none">
-                                <polygon points="0,0 100,0 0,100" fill="#cccccc" />
+                                <polygon id="poly-graph-1" points="0,0 100,0 0,100" fill="rgb(241, 243, 244)"/>
                             </svg>
                             <div class="triangle-cursor"></div>
                         </div>
                         <div class="triangle-graph" id="graph-2">
                             <svg viewBox="0 0 100 100" preserveAspectRatio="none">
-                                <polygon points="0,0 100,0 0,100" fill="#cccccc" />
+                                <polygon id="poly-graph-2" points="0,0 100,0 0,100" fill="rgb(241, 243, 244)"/>
                             </svg>
                             <div class="triangle-cursor"></div>
                         </div>
                         <div class="triangle-graph" id="graph-3">
                             <svg viewBox="0 0 100 100" preserveAspectRatio="none">
-                                <polygon points="0,0 100,0 0,100" fill="#cccccc" />
+                                <polygon id="poly-graph-3" points="0,0 100,0 0,100" fill="rgb(241, 243, 244)"/>
                             </svg>
                             <div class="triangle-cursor"></div>
                         </div>
@@ -275,6 +275,10 @@
         const interactSubtab = document.getElementById('interact-subtab-upload');
         const btnInteractOpenUpload = document.getElementById('btn-interact-open-upload');
         const btnInteractBack = document.getElementById('btn-interact-back');
+
+        const polyGraph1 = document.getElementById('poly-graph-1');
+        const polyGraph2 = document.getElementById('poly-graph-2');
+        const polyGraph3 = document.getElementById('poly-graph-3');
 
         // GEOLOCATION
         if (btnRecordGeo && recordLocationInput) {
@@ -1208,10 +1212,15 @@
         // --- INTERACTIONS CAROUSEL (tab listen) ---
         const SHORT_RAMP_TIME = 0.2;
         const LONG_RAMP_TIME = 2;
+
         
         function applyGraph(id, px, py) {
-            if (id === 'graph-1') { sendVxVyToWebPd(px, 1 - py); }
-            if (id === 'graph-2') { sendAxAyToWebPd(px, 1 - py); }
+            if (id === 'graph-1') {
+                sendVxVyToWebPd(px, 1 - py); 
+            }
+            if (id === 'graph-2') {
+                sendAxAyToWebPd(px, 1 - py); 
+            }
             if (id === 'graph-3') {
                 distLop.frequency.setTargetAtTime(20000 - ((1 - py) * (1 - py) * 19000), audioContext.currentTime, SHORT_RAMP_TIME);
 
